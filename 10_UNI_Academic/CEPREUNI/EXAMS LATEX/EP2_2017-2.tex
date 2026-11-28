@@ -1,0 +1,1545 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{babel} % Prevents '>' conflict between Spanish babel and TikZ arrows
+\usepackage{enumitem}
+
+% High-fidelity CEPRE-UNI margins
+\geometry{top=2.0cm, bottom=2.5cm, left=2.0cm, right=2.0cm, columnsep=1.2cm, footskip=1.0cm}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.2}
+
+% Authentic CEPRE-UNI Footer with Horizontal Rule and Boxed Page Number
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.8pt}
+\fancyfoot[L]{\textit{\small Segundo Examen Parcial Cepre UNI 2017-2}}
+\fancyfoot[R]{\fbox{\makebox[0.55cm][c]{\textbf{\thepage}}}}
+
+\begin{document}
+\setcounter{page}{1}
+\raggedbottom
+
+{\centering\textbf{FÍSICA}\par}
+\vspace{0.15cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{01.}] Una esfera pequeña rueda sin deslizarse por una rampa desde una altura de $2\text{ m}$ hasta la superficie del suelo. Determine con que velocidad llega al suelo en $\text{m/s}$, si parte del reposo. $(9,81\text{ m/s}^2)$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 2,32 & D) 8,32 \\
+B) 4,84 & E) 10,99 \\
+C) 6,26 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{02.}] Un pez de $18\text{ kg}$ que avanza horizontalmente hacia la derecha a $3,2\text{ m/s}$ se traga un pez de $2\text{ kg}$ que nada hacia la izquierda a $7,4\text{ m/s}$. Calcule la rapidez del pez grande justo después de comerse al pequeño, en $\text{m/s}$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0,14 & D) 3,14 \\
+B) 1,14 & E) 4,14 \\
+C) 2,14 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{03.}] Un resorte ideal de masa despreciable y constante elástica $981\text{ N/m}$ se cuelga verticalmente de un extremo. Una masa de $10\text{ kg}$ se une el extremo libre del resorte sin estirar y se deja caer. Determine la amplitud de oscilación del sistema (en $\text{cm}$).
+
+{\vspace{0.15cm}\centering
+\begin{tikzpicture}[scale=0.65]
+% Techo con achurado
+\draw[thick] (-0.2, 0) -- (4.6, 0);
+\foreach \x in {-0.1, 0.2, ..., 4.4} {
+    \draw (\x, 0) -- (\x+0.15, 0.20);
+}
+% Resorte izquierdo (sin estirar)
+\draw[thick] (1.1, 0) -- (0.7, -0.18) -- (1.5, -0.36) -- (0.7, -0.54) -- (1.5, -0.72) -- (0.7, -0.90) -- (1.5, -1.08) -- (0.7, -1.26) -- (1.1, -1.45);
+% Resorte derecho (estirado)
+\draw[thick] (3.4, 0) -- (3.0, -0.27) -- (3.8, -0.54) -- (3.0, -0.81) -- (3.8, -1.08) -- (3.0, -1.35) -- (3.8, -1.62) -- (3.0, -1.89) -- (3.4, -2.15);
+% Lineas horizontales punteadas
+\draw[dashed] (0.0, -1.45) -- (4.4, -1.45);
+\draw[dashed] (0.0, -2.15) -- (4.4, -2.15);
+% Bloque de 10 Kg
+\draw[thick] (2.8, -2.15) rectangle (4.0, -2.90);
+\node at (3.4, -2.525) {\footnotesize $10\text{ Kg}$};
+\end{tikzpicture}
+\par}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 5 & D) 20 \\
+B) 10 & E) 25 \\
+C) 15 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{04.}] En la figura se muestra las ondas en una cuerda en los instantes $t_1 = 0$ y $t_2 = 2\text{ ms}$ ($t_2 < T$ siendo $T$ el periodo de la onda). Determine la aceleración máxima transversal de un punto de la cuerda en $x = 6,5\text{ cm}$. (exprese su respuesta en $10^3\text{ m/s}^2$)
+
+{\vspace{0.15cm}\centering
+\begin{tikzpicture}[scale=0.65]
+% Grafico 1: t1 = 0
+\begin{scope}[yshift=0cm]
+\draw[->] (0, -1.15) -- (0, 1.38) node[right] {\scriptsize $Y\,(\text{mm})$};
+\draw[->] (-0.25, 0) -- (8.05, 0) node[above] {\scriptsize $X\,(\text{cm})$};
+\node[left] at (0, 0.92) {\scriptsize $2,0$};
+\node[left] at (0, -0.92) {\scriptsize $-2,0$};
+\draw (0, 0.92) -- (7.45, 0.92);
+\draw (0, -0.92) -- (7.45, -0.92);
+\foreach \x in {1.2, 2.4, 3.6, 4.8, 6.0, 7.2} {
+    \draw (\x, 0.07) -- (\x, -0.07);
+}
+\node[below] at (1.2, -0.06) {\scriptsize $2$};
+\node[below left, inner sep=1pt] at (2.4, -0.06) {\scriptsize $4$};
+\node[below right, inner sep=1pt] at (3.6, -0.05) {\scriptsize $6$};
+\node[below right, inner sep=1pt] at (4.8, -0.06) {\scriptsize $8$};
+\node[below] at (6.0, -0.06) {\scriptsize $10$};
+\node[below right, inner sep=1pt] at (7.2, -0.05) {\scriptsize $12$};
+\draw[dashed] (1.2, 0) -- (1.2, 0.92);
+\draw[dashed] (3.6, 0) -- (3.6, -0.92);
+\draw[dashed] (6.0, 0) -- (6.0, 0.92);
+\draw[dashed] (7.2, 0.92) -- (7.2, -0.92);
+\draw[thick, samples=100, smooth, domain=0:7.2] plot (\x, {0.92*sin(75*\x)});
+\node[right] at (7.38, 0.85) {\scriptsize $t_1 = 0$};
+\end{scope}
+
+% Grafico 2: t2 = 2 ms
+\begin{scope}[yshift=-2.85cm]
+\draw[->] (0, -1.15) -- (0, 1.38) node[right] {\scriptsize $Y\,(\text{mm})$};
+\draw[->] (-0.25, 0) -- (8.05, 0) node[above] {\scriptsize $X\,(\text{cm})$};
+\node[left] at (0, 0.92) {\scriptsize $2,0$};
+\node[left] at (0, -0.92) {\scriptsize $-2,0$};
+\draw (0, 0.92) -- (7.45, 0.92);
+\draw (0, -0.92) -- (7.45, -0.92);
+\foreach \x in {1.2, 2.4, 3.6, 4.8, 6.0, 7.2} {
+    \draw (\x, 0.07) -- (\x, -0.07);
+}
+\node[below right, inner sep=1pt] at (1.2, -0.06) {\scriptsize $2$};
+\node[below] at (2.4, -0.06) {\scriptsize $4$};
+\node[below left, inner sep=1pt] at (3.6, -0.06) {\scriptsize $6$};
+\node[below right, inner sep=1pt] at (4.8, -0.05) {\scriptsize $8$};
+\node[below right, inner sep=1pt] at (6.0, -0.06) {\scriptsize $10$};
+\node[below right, inner sep=1pt] at (7.2, -0.05) {\scriptsize $12$};
+\draw[dashed] (2.4, 0) -- (2.4, 0.92);
+\draw[dashed] (4.8, 0) -- (4.8, -0.92);
+\draw[dashed] (7.2, 0.92) -- (7.2, -0.92);
+\draw[thick, samples=100, smooth, domain=0:7.2] plot (\x, {-0.92*cos(75*\x)});
+\node[right] at (7.38, 0.85) {\scriptsize $t_2 = 2\text{ ms}$};
+\end{scope}
+\end{tikzpicture}
+\par}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 15,7 & D) 6,4 \\
+B) 12,8 & E) 1,23 \\
+C) 10,5 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{05.}] Un cubo se sumerge completamente, primero en petróleo (densidad del petróleo $0,8\text{ g/cm}^3$) y luego en alcohol (densidad del alcohol $0,79\text{ g/cm}^3$). Calcule el volumen del cubo (en $\text{cm}^3$) si la diferencia de los pesos aparentes es de $0,05\text{ N}$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 125,6 & D) 509,6 \\
+B) 216,3 & E) 729,1 \\
+C) 343,1 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{06.}] Una muestra de hierro a la temperatura de $340\,^\circ\text{C}$ se introduce en un recipiente (aislante térmico perfecto), que contiene $800\text{ g}$ de hielo a $0\,^\circ\text{C}$. Si la temperatura de equilibrio del sistema resulta ser $20\,^\circ\text{C}$, calcule la masa de hierro (en $\text{kg}$)
+
+\vspace{0.15cm}
+$C_{\text{H}_2\text{O}} = 4190\,\dfrac{\text{J}}{\text{kg }^\circ\text{C}} \qquad L_F = 334\times 10^3\,\dfrac{\text{J}}{\text{kg}}$
+
+\vspace{0.12cm}
+$C_{\text{hierro}} = 470\,\dfrac{\text{J}}{\text{kg }^\circ\text{C}}$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 1,11 & D) 4,50 \\
+B) 2,22 & E) 5,00 \\
+C) 3,30 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+{\centering\textbf{QUÍMICA}\par}
+\vspace{0.15cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{07.}] Respecto a las fuerzas intermoleculares, señale la alternativa que presenta la secuencia correcta, después de determinar si la proposición es verdadera (V) o falsa (F):
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item Entre las moléculas polares, que presentan fuerzas dipolo-dipolo, también existen fuerzas de dispersión de London.
+\item Entre las moléculas polares, sólo predominan las atracciones puentes de hidrógeno.
+\item Las fuerzas de atracción dipolo-dipolo dependen de la polaridad de la molécula.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V V V & D) F V V \\
+B) V F V & E) V V F \\
+C) V F F &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{08.}] La fermentación de la glucosa ($\text{C}_6\text{H}_{12}\text{O}_6$) produce etanol y dióxido de carbono mediante la reacción:
+\[
+\text{C}_6\text{H}_{12}\text{O}_{6(\text{ac})} \longrightarrow \text{C}_2\text{H}_5\text{OH}_{(\text{ac})} + \text{CO}_{2(\text{g})} \quad [\text{sin balancear}]
+\]
+Calcule la masa de glucosa (en $\text{kg}$) que se necesita para producir $1,50\text{ L}$ de etanol puro (densidad $0,789\text{ g/mL}$)
+
+\vspace{0.1cm}
+Masas atómicas: $\text{H}=1$; $\text{C}=12$; $\text{O}=16$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 1,31 & D) 4,63 \\
+B) 2,31 & E) 9,26 \\
+C) 3,63 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{09.}] Se obtiene gas hidrógeno de acuerdo a la reacción y diagramas mostrados:
+
+\vspace{0.15cm}
+$P_{\text{barométrica}} = 755\text{ mm Hg}$ \\
+$T_{\text{ambiente}} = 20\,^\circ\text{C}$ \\
+$P_{\text{v}_{\text{H}_2\text{O}}}^{20\,^\circ\text{C}} = 17,5\text{ mmHg}$
+
+\vspace{0.15cm}\centering
+\begin{tikzpicture}[scale=0.68]
+% Tubo de ensayo inclinado hacia la derecha
+\begin{scope}[shift={(0,0)}, rotate=-45]
+    % Líquido HCl
+    \fill[gray!20] (-0.30, 0.78) -- (-0.30, 0.30) arc (180:360:0.30) -- (0.30, 0.78) -- cycle;
+    \draw (-0.30, 0.78) -- (0.30, 0.78);
+    
+    % Trozo de Zn
+    \draw[fill=gray!65] (-0.16, 0.22) -- (-0.02, 0.36) -- (0.14, 0.28) -- (0.08, 0.14) -- (-0.10, 0.14) -- cycle;
+    
+    % Paredes del tubo y borde superior
+    \draw[thick] (-0.30, 2.35) -- (-0.30, 0.30) arc (180:360:0.30) -- (0.30, 2.35);
+    \draw[thick] (-0.36, 2.35) -- (0.36, 2.35);
+    
+    % Tapón
+    \draw[thick, fill=white] (-0.25, 2.05) rectangle (0.25, 2.45);
+\end{scope}
+
+% Etiquetas y líneas indicadoras de Zn y HCl (a la derecha, como en la imagen)
+\draw (0.14, 0.25) -- (0.65, 0.45) -- (1.15, 0.32);
+\node[right] at (1.12, 0.32) {\footnotesize $\mathrm{Zn}$};
+
+\draw (0.4, 0.12) -- (0.62, -0.08) -- (1.15, -0.08);
+\node[right] at (1.05, -0.08) {\footnotesize $\mathrm{HCl}$};
+
+% Cuba con agua (esquinas inferiores redondeadas)
+\fill[gray!15] (3.35, 1.38) -- (3.35, 0.60) arc (180:270:0.25) -- (6.60, 0.35) arc (270:360:0.25) -- (6.85, 1.38) -- cycle;
+% Agua dentro de la probeta por encima del nivel exterior
+\fill[gray!15] (5.00, 1.38) rectangle (5.90, 1.88);
+
+% Líneas discontinuas de textura de agua
+\foreach \y in {0.55, 0.78, 1.00, 1.22} {
+    \draw[gray!65, dashed] (3.48, \y) -- (6.72, \y);
+}
+\draw[gray!65, dashed] (5.06, 1.62) -- (5.84, 1.62);
+
+% Superficie libre del agua exterior e interior
+\draw[thick] (3.35, 1.38) -- (5.00, 1.38);
+\draw[thick] (5.90, 1.38) -- (6.85, 1.38);
+\draw[thick] (5.00, 1.88) -- (5.90, 1.88);
+
+% Paredes de la cuba
+\draw[thick] (3.35, 1.85) -- (3.35, 0.60) arc (180:270:0.25) -- (6.60, 0.35) arc (270:360:0.25) -- (6.85, 1.85);
+
+% Probeta invertida
+\draw[thick] (5.00, 0.82) -- (5.00, 3.00) arc (180:0:0.45) -- (5.90, 0.82);
+\node at (5.45, 2.65) {\footnotesize $\mathrm{H_2(g)}$};
+
+% Tubo de desprendimiento (doble línea entrando por arriba de la cuba hasta pasar el menisco)
+\draw[thick, double, double distance=1.4pt] (1.58, 1.58) -- (2.12, 2.12) -- (3.12, 2.12) -- (4.42, 0.65) -- (5.45, 0.65) -- (5.45, 2.08);
+
+% Flecha de flujo de H2
+\draw[->, thick] (2.25, 2.32) -- (2.98, 2.32);
+\node[above] at (2.62, 2.32) {\footnotesize $\mathrm{H_2}$};
+
+% Cota 5 cm (pegada a la probeta)
+\draw (6.00, 1.88) -- (6.22, 1.88);
+\draw (6.00, 1.38) -- (6.22, 1.38);
+\draw (6.11, 1.38) -- (6.11, 1.88);
+\node[right] at (6.35, 1.63) {\footnotesize $5\text{ cm}$};
+
+% Cota 25 mL (más a la derecha, hasta el tope de la probeta)
+\draw (6.32, 3.45) -- (6.58, 3.45);
+\draw (6.32, 1.88) -- (6.58, 1.88);
+\draw (6.45, 1.88) -- (6.45, 3.45);
+\node[right] at (6.52, 2.66) {\footnotesize $25\text{ mL}$};
+\end{tikzpicture}
+
+
+\vspace{0.15cm}
+Determine la masa (en $\text{mg}$) de $\text{H}_2$ formado. \\
+Equivalencia: $1\text{ atm} = 10,33\text{ mH}_2\text{O}$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0,5 & D) 2,5 \\
+B) 1,0 & E) 3,0 \\
+C) 2,0 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{10.}] Dadas las siguientes sustancias en las cantidades señaladas:
+
+{\vspace{0.15cm}\centering
+\begin{tikzpicture}[scale=0.68]
+% Globo CH4
+\draw[thick] (0.85, 1.0) ellipse (0.82 and 1.05);
+\draw[thick] (0.76, -0.05) -- (0.94, -0.05) -- (0.85, -0.20) -- cycle;
+\draw[thick] (0.85, -0.20) .. controls (0.58, -0.42) and (1.05, -0.62) .. (0.68, -0.82);
+\node[align=center] at (0.85, 1.02) {\footnotesize $0,20\text{ mol}$\\ \footnotesize $\text{CH}_{4(\text{g})}$};
+
+% Recipiente graduado H2O
+\draw[thick] (2.65, 1.35) -- (2.65, -0.25) -- (3.55, -0.25) -- (3.55, 1.35);
+\draw[thick] (3.10, 1.35) ellipse (0.45 and 0.11);
+\draw (2.65, 0.58) .. controls (2.88, 0.65) and (3.32, 0.50) .. (3.55, 0.58);
+\foreach \y in {-0.05, 0.15, 0.35, 0.55, 0.75, 0.95, 1.15} {
+    \draw (2.65, \y) -- (2.84, \y);
+}
+\draw[thick] (3.62, 0.58) -- (3.74, 0.58) -- (3.74, -0.25) -- (3.62, -0.25);
+\node[right, align=left] at (3.76, 0.16) {\footnotesize $1/3\text{ mol}$\\ \footnotesize $\text{H}_2\text{O}_{(\text{l})}$};
+
+% Pieza de Cu
+\draw[thick] (5.55, 0.10) -- (6.15, 0.10) -- (7.25, 1.55) -- (6.65, 1.55) -- cycle;
+\draw[thick] (5.55, 0.10) -- (5.55, -0.10) -- (6.15, -0.10) -- (7.25, 1.35) -- (7.25, 1.55);
+\draw[thick] (6.15, 0.10) -- (6.15, -0.10);
+\node[below] at (6.15, -0.20) {\footnotesize $1\text{ mol Cu}_{(\text{s})}$};
+\end{tikzpicture}
+\par}
+
+\vspace{0.15cm}
+Indique el valor de verdad de cada una de las siguientes proposiciones:
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item En cada caso el número de especies químicas es el mismo.
+\item En todos los casos hay igual número de átomos.
+\item El número de moléculas de $\text{CH}_{4(\text{g})}$ en el globo es mayor al número de átomos de cobre en la pieza metálica.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V V V & D) F F V \\
+B) V F V & E) F V F \\
+C) F V V &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{11.}] Una muestra de gas neón, $\text{Ne}_{(\text{g})}$, ocupa un volumen de $4,48\text{ L}$ a condiciones normales. Esta muestra de gas se comprime hasta un volumen de $1,6\text{ L}$, lo que genera un cambio en su presión y temperatura. Calcule la densidad (en $\text{g/L}$) del gas neón a estas nuevas condiciones.
+
+\vspace{0.1cm}
+Masa atómica: $\text{Ne} = 20$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 2,5 & D) 5,5 \\
+B) 3,5 & E) 6,5 \\
+C) 4,5 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{12.}] La piedra caliza es utilizada como fuente de obtención de la cal viva ($\text{CaO}$), utilizada en la industria de los cementos, ya que contiene como principal componente carbonato de calcio ($\text{CaCO}_3$), el cual se descompone según la reacción:
+\[
+\text{CaCO}_{3(\text{s})} \xrightarrow{\text{calor}} \text{CaO}_{(\text{s})} + \text{CO}_{2(\text{g})}
+\]
+Partiendo de $5,0$ toneladas de caliza, se obtuvieron $2,3$ toneladas de óxido de calcio, en un reactor que tiene una eficiencia de conversión del $90\%$. Determine el contenido de $\text{CaCO}_3$ (en $\%$) en la muestra de caliza.
+
+\vspace{0.1cm}
+Masas atómicas: $\text{C}=12$; $\text{O}=16$; $\text{Ca}=40$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 108,0 & D) 82,1 \\
+B) 97,1 & E) 72,8 \\
+C) 91,3 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+{\centering\textbf{MATEMÁTICA}\par}
+\vspace{0.15cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{13.}] Los siguientes datos son los puntajes de una muestra de adolescentes al realizar un test de agudeza visual:
+\[
+25\;;\;12\;;\;15\;;\;23\;;\;24\;;\;39\;;\;13\;;\;31\;;\;19\;;\;16
+\]
+Determine la diferencia en módulo de su promedio y de su respectiva mediana.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0,7 & D) 1,3 \\
+B) 0,9 & E) 2,7 \\
+C) 1,0 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{14.}] Sean $A_1, A_2$ y $A_3$ eventos tales que $A_1 \cup A_2 \cup A_3 = \Omega$ (espacio muestral) y $A_1 \cap A_2 = A_1 \cap A_3 = A_2 \cap A_3$.
+
+\vspace{0.1cm}
+Sabiendo que $A_1$ y $A_2$ son eventos independientes con
+\[
+P(A_1) = \frac{1}{4} \quad\text{y}\quad P(A_2) = \frac{1}{2}.
+\]
+Calcule $P(A_3)$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0,4 & D) 0,7 \\
+B) 0,5 & E) 0,8 \\
+C) 0,6 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{15.}] Si se cumple que $\overline{abab}_{(n)} = 221$
+
+\vspace{0.1cm}
+Halle el valor de: $(a+b+n)$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 6 & D) 9 \\
+B) 7 & E) 10 \\
+C) 8 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{16.}] Al completar los datos que faltan en la siguiente tabla estadística
+
+{\vspace{0.15cm}\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\begin{tabular}{@{}c@{}}DATOS\\[-2pt]$X_i$\end{tabular} &
+\begin{tabular}{@{}c@{}}FRECUENCIA\\[-2pt]ABSOLUTA\\[-2pt]$f_i$\end{tabular} &
+\begin{tabular}{@{}c@{}}FRECUENCIA\\[-2pt]ABSOLUTA\\[-2pt]ACUMULADA\\[-2pt]$F_i$\end{tabular} &
+\begin{tabular}{@{}c@{}}FRECUENCIA\\[-2pt]ABSOLUTA\\[-2pt]RELATIVA\\[-2pt]$h_i$\end{tabular} \\
+\hline
+1 & 4 & $x$ & 0,08 \\
+\hline
+2 & 4 & $y$ & \\
+\hline
+3 & $z$ & 16 & 0,16 \\
+\hline
+4 & 7 & $q$ & 0,14 \\
+\hline
+5 & 5 & 28 & \\
+\hline
+6 & & 38 & \\
+\hline
+7 & 7 & 45 & \\
+\hline
+8 & $p$ & $w$ & \\
+\hline
+\end{tabular}
+\par}
+
+\vspace{0.15cm}
+Luego el valor de $x + y + z + w + p + q$ es:
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 94 & D) 97 \\
+B) 95 & E) 98 \\
+C) 96 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{17.}] Dada la función de distribución de probabilidad de una variable aleatoria $X$.
+
+{\vspace{0.15cm}\centering
+\footnotesize
+\begin{tabular}{|c|c|}
+\hline
+$X$ & $f(X)$ \\
+\hline
+$-2$ & $1/8$ \\
+\hline
+$-1$ & $1/4$ \\
+\hline
+$0$ & $1/8$ \\
+\hline
+$1$ & $1/4$ \\
+\hline
+$2$ & $k$ \\
+\hline
+\end{tabular}
+\par}
+
+\vspace{0.15cm}
+Determine el valor esperado o esperanza matemática de la variable aleatoria $X$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-0,50$ & D) $0,25$ \\
+B) $-0,25$ & E) $0,50$ \\
+C) $0$ &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{18.}] El número de páginas de un libro está entre $1\,200$ y $1\,500$. Si la numeración de sus páginas, fuese en base $6$, las últimas seis páginas tendrían $1$ dígito más que en la numeración decimal.
+
+\vspace{0.1cm}
+¿Cuántas páginas tiene el libro?
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 1 298 & D) 1 306 \\
+B) 1 301 & E) 1 308 \\
+C) 1 304 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{19.}] Dadas las siguientes proposiciones donde $f$ es una función cuyo dominio es $[a, b]$ y cuya gráfica es una curva continua dibujada de un solo trazo.
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item Si $f$ es creciente, entonces $\text{Ran}(f) = [f(a), f(b)]$.
+\item Si $f$ es decreciente, entonces $\text{Ran}(f) = [f(b), f(a)\rangle$.
+\item Si $f$ es creciente, entonces no hay ningún valor $c \in [a, b\rangle$ tal que:
+\[
+f(x) \le f(c)\;\;\forall\, x \in [a, b\rangle
+\]
+\end{enumerate}
+Son correctas:
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) I y III \\
+B) Solo II & E) I, II y III \\
+C) Solo III &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{20.}] Al simplificar
+\[
+W = \dfrac{\dfrac{\overline{z} - i}{z + i} + \dfrac{\overline{z + i}}{\overline{z} - i} - \dfrac{z - i}{z + i}}{\dfrac{\overline{z - i}}{z + i}}
+\]
+Obtenemos que $W$ es:
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0$ & D) $2$ \\
+B) $\dfrac{1}{2}$ & E) $2,5$ \\[4pt]
+C) $1$ &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{21.}] Sea $p(x) = x^4 + x^2 - 1$.
+
+\vspace{0.1cm}
+Determine el número de raíces reales del polinomio dado.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0 & D) 3 \\
+B) 1 & E) 4 \\
+C) 2 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{22.}] Sea el polinomio lineal $p(x) = ax + b$ tal que
+\[
+\underbrace{p(p(\dots(p(x))\dots))}_{n\text{ veces}} = 32x + 93.
+\]
+Halle $a + b + n$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 8 & D) 11 \\
+B) 9 & E) 12 \\
+C) 10 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{23.}] Sea $x > 0$, y las funciones polinomiales $p(x) = x^2 + 9$, $q(x) = x$. Se define la función $h(x) = \dfrac{p(x)}{q(x)}$. ¿Cuál es el menor valor de $h(x)$?
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 6 & D) 10 \\
+B) 7 & E) 11 \\
+C) 8 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{24.}] Dada la función $p(x) = (x - a)^2 (x - b)(x - c)$ donde $a < b < 0 < c$. Determine el conjunto $\{x / p(x) > 0\}$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\langle -\infty, a \rangle \cup \langle c, \infty \rangle$ \\[3pt]
+B) $\langle -\infty, a \rangle \cup \langle a, c \rangle$ \\[3pt]
+C) $\langle -\infty, a] \cup [a, b] \cup \langle c, \infty \rangle$ \\[3pt]
+D) $\langle -\infty, a \rangle \cup \langle a, b \rangle \cup \langle c, \infty \rangle$ \\[3pt]
+E) $\langle -\infty, b \rangle \cup \langle b, c \rangle \cup \langle c, \infty \rangle$ \\[3pt]
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+
+\usetikzlibrary{patterns}
+
+
+\noindent \textbf{25.} En el gráfico $M$, $N$, $P$ y $Q$ son puntos de tangencia; si $BC = 2\sqrt{2}$. Calcule la suma de las áreas sombreadas (en $\text{u}^2$).
+
+\begin{center}
+\begin{tikzpicture}[scale=1.1, line cap=round, line join=round]
+
+    % --- Coordinates ---
+    % Circle center O at (0,0) with radius R = 2
+    \coordinate (O) at (0,0);
+    \def\R{2}
+
+    % Tangency points N (top) and P (right)
+    \coordinate (N) at (0, \R);
+    \coordinate (P) at (\R, 0);
+
+    % Intersection H of top horizontal tangent (y = 2) and right vertical tangent (x = 2)
+    \coordinate (H) at (\R, \R);
+
+    % Vertices A, B, C, D
+    \coordinate (A) at (-1.8, \R);
+    \coordinate (B) at (\R, 3.6);
+    \coordinate (C) at (3.8, \R);
+    \coordinate (D) at (\R, -2.5);
+
+    % Tangency points M (on line from A) and Q (on line from D)
+    % Calculated precisely so lines AM and DQ are tangent to the circle of radius 2
+    \coordinate (M) at (-1.995, 0.140);
+    \coordinate (Q) at (-0.436, -1.952);
+
+    % Extensions of tangent lines past A, M, Q to match the drawing
+    \coordinate (A_ext) at (-2.4, \R);
+    \coordinate (M_ext) at (-2.05, -0.5);
+    \coordinate (Q_ext) at (-2.2, -1.55);
+
+    % --- Shaded Regions ---
+    % Shaded triangle ABN
+    \fill[pattern=north east lines, pattern color=gray!85] (A) -- (B) -- (N) -- cycle;
+    % Shaded triangle CPD
+    \fill[pattern=north east lines, pattern color=gray!85] (C) -- (P) -- (D) -- cycle;
+
+    % --- Circle ---
+    \draw[thick] (O) circle (\R);
+
+    % --- Main Geometric Lines ---
+    % Horizontal line through A, N, H, C (with slight extension left of A)
+    \draw[thick] (A_ext) -- (C);
+    
+    % Vertical line through B, H, P, D
+    \draw[thick] (B) -- (D);
+    
+    % Tangent line from A through M
+    \draw[thick] (A) -- (M_ext);
+    
+    % Tangent line from D through Q
+    \draw[thick] (D) -- (Q_ext);
+
+    % Triangle/Polygon connecting segments
+    \draw[thick] (A) -- (B) -- (C) -- (P);
+    \draw[thick] (C) -- (D);
+    \draw[thick] (M) -- (N);
+
+    % --- Dashed Radii & Right Angle ---
+    \draw[dashed, thick] (O) -- (N);
+    \draw[dashed, thick] (O) -- (P);
+    
+    % Radius arrow to the lower-left arc
+    \draw[->, thick] (O) -- (195:\R);
+
+    % Right angle symbol at H (bottom-left quadrant of intersection)
+    \draw[thick] (\R, \R-0.25) -- (\R-0.25, \R-0.25) -- (\R-0.25, \R);
+
+    % --- Labels ---
+    \node[above left] at (A) {$A$};
+    \node[above] at (B) {$B$};
+    \node[right] at (C) {$C$};
+    \node[below right] at (D) {$D$};
+    \node[above right] at (H) {$H$};
+    \node[left] at (M) {$M$};
+    \node[below left] at (N) {$N$};
+    \node[below] at (O) {$O$};
+    \node[above left] at (P) {$P$};
+    \node[below] at (Q) {$Q$};
+
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[label=\Alph*)]
+    \item $4$
+    \item $2$
+    \item $8$
+    \item $12$
+    \item $1$
+\end{enumerate}
+
+
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{26.}] En la figura mostrada, $O_3, O_2$ y $O_1$ son centros de los arcos $\widehat{AB}, \widehat{BC}$ y $\widehat{CD}$ respectivamente. Calcule la longitud (en $\text{cm}$.) de la curva $ABCD$.
+
+{\vspace{0.15cm}\centering
+\begin{tikzpicture}[scale=0.68]
+% Coordenadas
+\coordinate (O3) at (0, 0);
+\coordinate (A) at (3.947, 1.436);
+\coordinate (B) at (4.2, 0);
+\coordinate (O2) at (1.8, 0);
+\coordinate (C) at (3.639, -1.543);
+\coordinate (O1) at (2.566, -0.643);
+\coordinate (D) at (3.158, -1.912);
+
+% Arcos
+\draw[thick] (A) arc (20:0:4.2);
+\draw[thick] (B) arc (0:-40:2.4);
+\draw[thick] (C) arc (-40:-65:1.4);
+
+% Radios
+\draw (O3) -- (A);
+\draw (O3) -- (B);
+\draw (O2) -- (C);
+\draw (O1) -- (D);
+
+% Arcos de angulos
+\draw (0.75, 0) arc (0:20:0.75);
+\node[right] at (0.72, 0.14) {\scriptsize $20^\circ$};
+
+\draw (2.40, 0) arc (0:-40:0.60);
+\node[right] at (2.32, -0.22) {\scriptsize $40^\circ$};
+
+\draw (O1) ++(-40:0.48) arc (-40:-65:0.48);
+\node[below] at (2.82, -1.04) {\scriptsize $25^\circ$};
+
+% Etiquetas de longitudes y puntos
+\node[above left, inner sep=1pt] at (1.97, 0.72) {\scriptsize $64\text{ cm}$};
+\node[above] at (3.0, 0.02) {\scriptsize $36\text{ cm}$};
+\node[above right, inner sep=1pt] at (3.10, -1.08) {\scriptsize $20\text{ cm}$};
+
+\node[below left, inner sep=1pt] at (O3) {\scriptsize $O_3$};
+\node[below left, inner sep=1pt] at (O2) {\scriptsize $O_2$};
+\node[below left, inner sep=1pt] at (O1) {\scriptsize $O_1$};
+\node[above right, inner sep=1pt] at (A) {\scriptsize $A$};
+\node[right] at (B) {\scriptsize $B$};
+\node[right] at (C) {\scriptsize $C$};
+\node[below] at (D) {\scriptsize $D$};
+\end{tikzpicture}
+\par}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $15\pi$ & D) $17\pi$ \\
+B) $16,5\pi$ & E) $18\pi$ \\
+C) $\dfrac{161}{9}\pi$ & \\[4pt]
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\usetikzlibrary{calc, intersections, angles}
+
+
+\noindent \textbf{27.} En la figura, $\overline{BC}$ es el lado de un exágono regular inscrito en una circunferencia de centro $O$. Si $BH = 3(PQ)$ y $\overline{PA} \parallel \overline{BC}$. Calcule $\dfrac{MN}{NC}$.
+
+\begin{center}
+\begin{tikzpicture}[scale=1.2, line cap=round, line join=round]
+
+    % --- Coordinates ---
+    \coordinate (O) at (0,0);
+    \def\R{3}
+
+    % Regular hexagon side BC: central angle BOC = 60 deg, symmetric so BC is strictly vertical
+    \coordinate (B) at (30:\R);
+    \coordinate (C) at (-30:\R);
+
+    % Exact position of A so that OP = R/3 (which guarantees BH = 3*PQ)
+    % x-coordinate of AP is R/3 = 1 -> cos(theta) = 1/3 -> theta = 70.5288 degrees
+    \coordinate (A) at (70.53:\R);
+
+    % Intersection M on OB and P on OC (vertical line through A)
+    \path[name path=lineOB] (O) -- (B);
+    \path[name path=lineOC] (O) -- (C);
+    \path[name path=lineAP] (A) -- ++(0, -2*\R);
+
+    \path[name intersections={of=lineOB and lineAP, by=M}];
+    \path[name intersections={of=lineOC and lineAP, by=P}];
+
+    % Q is the foot of the perpendicular from P to OB
+    \coordinate (Q) at ($(O)!(P)!(B)$);
+
+    % H is the foot of the perpendicular from B to OC
+    \coordinate (H) at ($(O)!(B)!(C)$);
+
+    % N is the intersection of segments MC and BH
+    \path[name path=lineMC] (M) -- (C);
+    \path[name path=lineBH] (B) -- (H);
+    \path[name intersections={of=lineMC and lineBH, by=N}];
+
+    % --- Circle & Center ---
+    \draw[thick] (O) circle (\R);
+    \draw[thick, fill=white] (O) circle (1.5pt);
+
+    % --- Geometric Segments ---
+    \draw[thick] (O) -- (B);
+    \draw[thick] (O) -- (C);
+    \draw[thick] (B) -- (C);
+    \draw[thick] (A) -- (P);
+    \draw[thick] (P) -- (Q);
+    \draw[thick] (B) -- (H);
+    \draw[thick] (M) -- (C);
+
+    % --- Right Angle Symbols ---
+    \pic[draw, thick, angle radius=4.5pt] {right angle = P--Q--O};
+    \pic[draw, thick, angle radius=4.5pt] {right angle = B--H--O};
+
+    % --- Labels ---
+    \node[left=2pt] at (O) {$O$};
+    \node[above] at (A) {$A$};
+    \node[above right] at (B) {$B$};
+    \node[below right] at (C) {$C$};
+    \node[above right=-1pt] at (M) {$M$};
+    \node[below] at (P) {$P$};
+    \node[above left=-1pt] at (Q) {$Q$};
+    \node[above=1pt] at (N) {$N$};
+    \node[below left=-1pt] at (H) {$H$};
+
+\end{tikzpicture}
+\end{center}
+\begin{enumerate}[label=\Alph*)]
+    \item $\dfrac{2}{3}$
+    \item $1$
+    \item $\dfrac{3}{2}$
+    \item $\dfrac{5}{2}$
+    \item $3$
+\end{enumerate}
+
+
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{28.}] Desde un punto $P$, se trazan rectas secantes $L_1$ y $L_2$ a una circunferencia $\mathcal{C}$. $L_1$ corta a $\mathcal{C}$ en $A$ y $B$, ($AP > BP$) y $L_2$ corta a $\mathcal{C}$ en $C$ y $D$, ($CP > DP$). Si $AB = 10\text{ cm}$, $CD = 8\text{ cm}$ y $BP + DP = 6$, determine la longitud (en $\text{cm}$.) de $BP$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 2,8 & D) 3,1 \\
+B) 2,9 & E) 3,2 \\
+C) 3,0 &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{29.}] Después de simplificar la expresión
+\[
+E = 1 - \dfrac{2}{1 - \dfrac{1}{1 - \dfrac{1}{\cos^2(x)}}}
+\]
+determine $E$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\text{sen}(2x)$ & D) $\cos(x)$ \\
+B) $\text{sen}(x)$ & E) $\text{sen}^2(2x)$ \\
+C) $\cos(2x)$ &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{30.}] Si $\text{arcsen}\left(\dfrac{2x}{1 + x^2}\right) + 2\text{arctan}(x) = \dfrac{2\pi}{3}$, con $x \in \langle 0, 1 \rangle$. Calcule el valor de $\text{sen}(\sqrt{3}\pi x) + \cos(\sqrt{3}\pi x)$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-1$ & D) $\dfrac{1}{2}$ \\[6pt]
+B) $-\dfrac{1}{2}$ & E) $1$ \\[6pt]
+C) $0$ &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{31.}] Determine el rango de la función definida por:
+\[
+f(x) = 2 - 3\text{sen}\left(|x| - \frac{\pi}{6}\right),
+\]
+y cuyo dominio es $\left[-\dfrac{5\pi}{6},\,\dfrac{7\pi}{6}\right]$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\left[1;\,\dfrac{5}{2}\right]$ & D) $\left[-\dfrac{1}{2};\,4\right]$ \\[8pt]
+B) $\left[-1;\,\dfrac{7}{2}\right]$ & E) $\left[-\dfrac{1}{2};\,\dfrac{7}{2}\right]$ \\[8pt]
+C) $\left[-\dfrac{1}{2};\,3\right]$ &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{32.}] En la figura se tiene $BE = 2EA$ y $3AB = 4BC$. Determine $\tan(\theta)$.
+
+{\vspace{0.15cm}\centering
+\begin{tikzpicture}[scale=0.70]
+\coordinate (C) at (0, 0);
+\coordinate (A) at (3.60, 0);
+\coordinate (B) at (1.25, 1.95);
+\coordinate (E) at (2.817, 0.650);
+
+% Triangulo y ceviana
+\draw[thick] (C) -- (B) -- (A) -- cycle;
+\draw[thick] (C) -- (E);
+
+% Arco del angulo theta
+\draw (0.95, 0) arc (0:13:0.95);
+\node at (1.18, 0.13) {\scriptsize $\theta$};
+
+% Etiquetas
+\node[left] at (C) {\scriptsize $C$};
+\node[right] at (A) {\scriptsize $A$};
+\node[above] at (B) {\scriptsize $B$};
+\node[above right, inner sep=1pt] at (E) {\scriptsize $E$};
+\end{tikzpicture}
+\par}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{10}{59}$ & D) $\dfrac{59}{12}$ \\[8pt]
+B) $\dfrac{11}{59}$ & E) $\dfrac{59}{11}$ \\[8pt]
+C) $\dfrac{12}{59}$ &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+{\centering\textbf{RAZONAMIENTO VERBAL}\par}
+\vspace{0.15cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{PRECISIÓN LÉXICA EN CONTEXTO}\\[3pt]
+Elija la alternativa que, al sustituir la palabra subrayada, precise mejor el sentido del texto.\par
+\vspace{0.2cm}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{33.}] Karla \underline{puso} la televisión para ver el noticiero de la mañana.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) activó & D) prendió \\
+B) apretó & E) manipuló \\
+C) revisó &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{34.}] El artista \underline{estampó} sus sentimientos en su última obra de arte.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) colocó & D) estableció \\
+B) plasmó & E) afianzó \\
+C) consolidó &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{ANTONIMIA CONTEXTUAL}\\[3pt]
+Elija la alternativa cuya palabra expresa lo contrario del término subrayado.\par
+\vspace{0.2cm}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{35.}] Los organizadores de esa festividad han \underline{adelantado} la presentación de ese grupo musical.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) denegado & D) señalado \\
+B) cambiado & E) pospuesto \\
+C) postergado &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{CONECTORES LÓGICO - TEXTUALES}\\[3pt]
+Elija la alternativa que, al insertarse en los espacios dejados, dé sentido coherente y preciso al texto.\par
+\vspace{0.2cm}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{36.}] \underline{\hspace{0.9cm}} tenía vinculación sanguínea con Augusto, Nerón parecía todo, \underline{\hspace{0.9cm}} menos romano, \underline{\hspace{0.9cm}} que no poseía destreza bélica.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Aun cuando - ergo - ya que \\[3pt]
+B) A pesar de que - porque - esto es \\[3pt]
+C) Como - no obstante - luego \\[3pt]
+D) Si - sin embargo - pues \\[3pt]
+E) Pese a que - pero - debido a \\[3pt]
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{37.}] \underline{\hspace{0.9cm}} sigas manteniendo esa ilusión, \underline{\hspace{0.9cm}} ella tiene otro proyecto, \underline{\hspace{0.9cm}} hacer tanto esfuerzo para esa pretensión, \underline{\hspace{0.9cm}} Sandra, no es atractivo \underline{\hspace{0.9cm}} conlleva mucho riesgo.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Así - pero - es decir - según como - aunque \\[3pt]
+B) Ni bien - entonces - esto es - aunque - puesto que \\[3pt]
+C) Dado que - no obstante - y - es decir - pues \\[3pt]
+D) Aun cuando - al parecer - pues - según - porque \\[3pt]
+E) Aunque - también - vale decir - conforme a - ni \\[3pt]
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{INFORMACIÓN ELIMINADA}\\[3pt]
+Elija la alternativa que no es pertinente con el tema desarrollado en el párrafo.\par
+\vspace{0.2cm}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{38.}] I. Los babilonios y los antiguos egipcios conocían ya las técnicas de medición de la superficie terrestre. II. Con estos conocimientos, podían determinar el tamaño y la forma de una extensión de terreno. III. Para levantar un mapa topográfico, se divide la superficie terrestre en triángulos. IV. Las primeras técnicas topográficas se basaron estrictamente en la geometría, cuyo significado etimológico es precisamente ``medición de la tierra''. V. Posteriormente, estas técnicas conocieron un desarrollo espectacular, ya que estaban vinculadas a la propiedad de la tierra.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I & D) IV \\
+B) II & E) V \\
+C) III &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{PLAN DE REDACCIÓN}\\[3pt]
+Elija la alternativa que presenta la secuencia correcta que deben seguir los enunciados para que el sentido global del texto sea coherente.\par
+\vspace{0.2cm}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{39.}] \textbf{HABITABILIDAD EN UN PLANETA}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item Un grupo de astrobiólogos refutan esta antigua teoría.
+\item Para estos estudiosos, un planeta aumenta su temperatura a más profundidad.
+\item Esta región vital se extiende en el sistema solar desde Venus hasta Marte.
+\item La zona de habitabilidad en un sistema planetario es muy pequeña.
+\item Los astrobiólogos sugieren la existencia de vida bajo la superficie de un planeta.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V\,-\,II\,-\,III\,-\,I\,-\,IV & D) I\,-\,V\,-\,IV\,-\,II\,-\,III \\
+B) IV\,-\,III\,-\,II\,-\,V\,-\,I & E) I\,-\,II\,-\,IV\,-\,V\,-\,III \\
+C) IV\,-\,III\,-\,I\,-\,V\,-\,II &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{40.}] \textbf{LOS CIENTÍFICOS}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item Los gobiernos manipulan a los comités de consulta científica para sus intereses.
+\item El científico es libre y debe ser libre para hacer cualquier pregunta o aseveración.
+\item La capacidad de obrar, según su propia voluntad, es mancillada en algunos países.
+\item Los científicos, en estas circunstancias, son títeres de intereses particulares.
+\item Parece que esa libertad científica hoy en día no interesa.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I\,-\,IV\,-\,III\,-\,V\,-\,II & D) I\,-\,III\,-\,II\,-\,V\,-\,IV \\
+B) II\,-\,V\,-\,III\,-\,I\,-\,IV & E) IV\,-\,II\,-\,I\,-\,V\,-\,III \\
+C) II\,-\,I\,-\,IV\,-\,III\,-\,V &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+\noindent\begin{minipage}{\linewidth}
+\textbf{INCLUSIÓN DE ENUNCIADO}\\[3pt]
+Elija la alternativa que, al insertarse en el espacio dejado, completa adecuadamente el sentido del texto.\par
+\vspace{0.2cm}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{41.}] I. La ciencia política como disciplina nace en Europa a finales del siglo XIX. II. Esta disciplina encuentra su desarrollo mas consistente en los Estados Unidos. III. \textit{Elementi di scienza politica}, escrito por Gaetano Mosca, es el texto clásico que marca el nacimiento de la ciencia política. IV.~\underline{\hspace{2.5cm}} V. Mosca pertenece a la tradición realista de la política según la cual es posible estudiar las funciones que desempeñan los grupos dirigentes.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Las reflexiones de Mosca fueron retomadas y desarrolladas más tarde por otros autores. \\[3pt]
+B) V. Pareto y R. Michels son quienes contribuyen a formar el estatuto científico de la disciplina. \\[3pt]
+C) Hasta nuestros días, mucho se ha dicho acerca del estatuto científico de la ciencia política. \\[3pt]
+D) En esta obra, G. Mosca formula uno de los conceptos más representativos de la ciencia política. \\[3pt]
+E) Debemos recordar el accidentado camino que la ciencia política ha recorrido desde sus orígenes. \\[3pt]
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{42.}] I. El gusto es uno de los cinco sentidos principales. II.~\underline{\hspace{2.5cm}} III. Algunos animales acuáticos primitivos tienen el sentido del gusto en la piel. IV. En cambio, los animales superiores poseen un órgano específico para el gusto.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) En el hombre, el gusto está constituido por más células especiales. \\[3pt]
+B) En la superficie de la lengua, cada zona papilar reacciona ante un sabor. \\[3pt]
+C) La zona central de la lengua, esto es, paladar es insensible al sabor. \\[3pt]
+D) Las sensaciones gustativas, se complementan por medio de olfato. \\[3pt]
+E) Su función es registrar el sabor de las sustancias solubles en la saliva. \\[3pt]
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{43.}] I. Un oasis es un sitio con vegetación y, a veces, con manantiales que se encuentra aislado en los desiertos arenosos. II.~\underline{\hspace{2.5cm}} III. Aunque esta descripción puede sugerir la idea de un lugar de pequeñas dimensiones, los hay también con grandes extensiones. IV. Desde luego, el término oasis se aplica también a las estrechas franjas de vegetación que bordean las orillas de los ríos. V. Los oasis naturales surgen, por lo general, en depresiones del terreno donde emergen las aguas subterráneas.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Un oasis, en este sentido, es una zona fértil, aislada en medio del desierto y originada por la presencia de agua. \\[3pt]
+B) El agua es vital para los pueblos que habitan en el desierto, los cuales observan tradiciones relativas a su conservación. \\[3pt]
+C) Un lugar para reposar, descansar y beber es el significado original de la antigua palabra \textit{egipcia oueh}. \\[3pt]
+D) En otras zonas del mundo, los oasis no suelen ser habitados de forma que su flora y su fauna han permanecido. \\[3pt]
+E) Todo parece indicar que, con el tiempo, los oasis artificiales contribuirán al mantenimiento de las poblaciones. \\[3pt]
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{COHERENCIA Y COHESIÓN TEXTUAL}\\[3pt]
+Elija el orden correcto que deben seguir los enunciados para que el texto tenga una cohesión adecuada.\par
+\vspace{0.2cm}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{44.}] I. La erosión desgasta, por su parte, las rocas de las regiones más expuestas a ella y luego transporta esos materiales a otras regiones donde se acumulan. II. En la formación de las montañas, intervienen fenómenos volcánicos y erosivos. III. Los volcanes, generalmente, dan lugar a formaciones de montañas, porque acumulan lava proveniente a través del cráter. IV. Las montañas son el resultado de una serie de movimientos de elevación y hundimiento que tienen lugar en la corteza terrestre. V. El agua y el viento son dos elementos principales que realizan dicha acción erosiva y que dan lugar la formación de montañas.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) II\,-\,III\,-\,I\,-\,V\,-\,IV & D) IV\,-\,II\,-\,III\,-\,I\,-\,V \\
+B) III\,-\,I\,-\,IV\,-\,V\,-\,II & E) I\,-\,II\,-\,III\,-\,IV\,-\,V \\
+C) V\,-\,IV\,-\,III\,-\,II\,-\,I &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{45.}] I. La región paleártica abarca Europa, gran parte de Asia y el norte de África. II. La Tierra se ha dividido en una serie de regiones que se diferencian entre sí por poseer una fauna muy similar y de características diferentes a las de otros lugares del planeta. III. La región neártica comprende América del Norte, excepto México. IV. En estas regiones, denominadas zoogeográficas, más importantes tenemos la paleártica, la neártica, oriental, neotropical, etiópica y australiana. V. La región oriental se extiende por el sur de Asia y agrupa a una fauna de selva tropical.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) II\,-\,IV\,-\,I\,-\,III\,-\,V & D) II\,-\,I\,-\,IV\,-\,III\,-\,V \\
+B) II\,-\,IV\,-\,V\,-\,III\,-\,I & E) II\,-\,III\,-\,IV\,-\,I\,-\,V \\
+C) II\,-\,IV\,-\,III\,-\,I\,-\,V &
+\end{tabular}
+\end{list}
+\end{minipage}
+\vspace{0.45cm}
+\noindent\begin{minipage}{\linewidth}
+\begin{list}{}{\setlength{\leftmargin}{0.65cm}\setlength{\labelwidth}{0.55cm}\setlength{\labelsep}{0.1cm}\setlength{\topsep}{0pt}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}\setlength{\itemsep}{0pt}}
+\item[\textbf{46.}] I. Tienen un cuerpo muy flexible y están dotados de poderosos músculos y terribles armas para capturar a sus presas. II. Entre los felinos más conocidos está el puma, que habita en las montañas rocosas norteamericanas y, a veces, frecuenta la pradera. III. Los felinos, cazan al atardecer o por la noche; la precisión de sus movimientos y las almohadillas que amortiguan su paso al andar les hacen ser animales extremadamente silenciosos. IV. Otro de los felinos conocidos es el león, el ``rey'' de las sabanas y selvas tropicales africanas. V. Los félidos o felinos son una familia de mamíferos carnívoros de aspecto semejante al gato.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V\,-\,I\,-\,IV\,-\,II\,-\,III & D) V\,-\,IV\,-\,II\,-\,III\,-\,I \\
+B) V\,-\,I\,-\,II\,-\,III\,-\,IV & E) V\,-\,II\,-\,IV\,-\,III\,-\,I \\
+C) V\,-\,I\,-\,III\,-\,II\,-\,IV &
+\end{tabular}
+\end{list}
+\end{minipage}
+\begin{center}
+\textbf{COMPRENSIÓN DE LECTURA}
+\end{center}
+Lea los textos y responda las preguntas de acuerdo a lo comprendido.
+
+\vspace{0.25cm}
+\textbf{Texto 1}
+
+Durante los últimos tiempos, los lingüistas y los
+filósofos del lenguaje se han afanado en la
+búsqueda de universales lingüísticos, es decir, de
+las características comunes a todas las lenguas.
+Y, aunque se ha descubierto una serie de rasgos
+que comparten todos los lenguajes verbales, este
+ha resultado ser un campo de estudio
+especialmente resbaladizo. Y es tan resbaladizo
+que más de un filósofo ha dado algún que otro
+patinazo por generalizar, apresuradamente, como
+aquel simpático caso que contaba John Allen
+Paulos en su libro Pienso, luego río, sobre un
+filósofo que pronunciaba una conferencia a
+propósito del lenguaje. Este filósofo afirmaba
+que, mientras que existen lenguas donde la doble
+negación tiene un sentido positivo y otras lenguas
+en las que tienen un sentido negativo, no hay, sin
+embargo, ninguna lengua en que la doble
+afirmación tenga un sentido negativo. Al
+escuchar esto, uno de los oyentes repuso de
+manera buriona: "Si, s!".
+
+\vspace{0.25cm}
+\noindent\begin{minipage}{\linewidth}
+\textbf{47.} Se infiere que la tesis de la inexistencia de la doble afirmación en sentido negativo
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) fue corroborada con la participación del auditorio. \\[3pt]
+B) ha sido apoyada por la mayoría de los lingüistas. \\[3pt]
+C) fue formulada por el afamado John Allen Paulos. \\[3pt]
+D) llegó a ser impugnada por filósofos del lenguaje. \\[3pt]
+E) fue refutada con la respuesta irónica del oyente. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\textbf{Texto 2}
+
+Hace unos años, María Kodama impidió que el gobierno peronista de los Kirchner trasladara los restos de Borges de Ginebra a Buenos Aires, tal como Georgette Vallejo se enfrentó a los militares peruanos que quisieron sacar a César Vallejo de Montparnasse para enterrarle de nuevo en el Perú, lejos de su amado Baudelaire. ¿Qué ocurriría si los restos de todos los poetas o escritores sepultados lejos de sus terruños fueran requeridos por ministros, alcaldes y consejeros?. Joseph Conrad sería exhumado de Canterbury para volver a Polonia, John Keats despoblaría su tumba romana para ocupar una nueva en Londres y Eugene Ionesco terminaría devuelto en Rumania, igual que tantos compatriotas suyos deportados por el gobierno francés. ¿Quién nos asegura que los nacionalistas irlandeses no reclamen algún día los escombros de Wilde, Joyce y Beckett?. Si Putin se encaprichara en repatriar a su tocayo Nabokov enterrado en Montreux, ¿quién se atrevería a decirle que no?
+
+\vspace{0.25cm}
+\noindent\begin{minipage}{\linewidth}
+\textbf{48.} Es compatible con el texto afirmar que
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) los restos de Joseph Conrad fueron repatriados a Polonia. \\[3pt]
+B) Georgette Vallejo estaba enamorada de Charles Baudelaire. \\[3pt]
+C) María Kodama se rehusó a que Borges sea enterrado en Argentina. \\[3pt]
+D) los irlandeses reclaman los restos de Oscar Wilde y Joyce. \\[3pt]
+E) Putin reclamó los restos de Nabokov sin objeción alguna. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+\textbf{Texto 3}
+
+El hombre tiene una inclinación a entrar en
+sociedad, porque en tal estado se siente más
+como hombre, es decir, que siente el desarrollo
+de sus disposiciones naturales. Pero también
+tiene una gran tendencia a aislarse, porque
+tropieza en sí mismo con la cualidad insocial que
+le lleva a querer disponer de todo según le place
+y espera, naturalmente, encontrar resistencia por
+todas partes, por lo mismo que sabe hallarse
+propenso a prestársela a los demás. Pero esta
+resistencia es la que despierta todas las fuerzas
+del hombre y le lleva a enderezar su inclinación a
+la pereza y movido por el ansia de honores, poder
+y bienes, trata de lograr una posición entre sus
+congéneres, que no puede soportar pero de los
+que tampoco puede prescindir. Y asi transcurren
+los primeros pasos serios de la rudeza a la
+cultura, que consiste propiamente en el valor
+social del hombre: las talentos van
+desarrollándose poco a poco, se forma el gusto
+y, mediante una continuada ilustración,
+conviertese el comienzo en fundación de una
+manera de pensar que, a la larga, puede cambiar
+la ruda disposición natural para el juicio moral en
+principios éticos determinados y, de este modo,
+también la coincidencia a formar sociedad,
+patológicamente provocada, en un todo moral.
+
+\vspace{0.25cm}
+\noindent\begin{minipage}{\linewidth}
+\textbf{49.} ¿Cuál es el tema central del texto leído?
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) El ansia de poder y bienestar del hombre. \\[3pt]
+B) La característica insocial en los hombres. \\[3pt]
+C) La naturaleza sociocultural del hombre. \\[3pt]
+D) El hombre y su opción en la naturaleza. \\[3pt]
+E) El hombre frente a la rudeza y la cultura. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{50.} Según el texto, si el hombre superara su condición de rudeza, entonces
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) se encaminaría a lograr una posición entre sus congéneres. \\[3pt]
+B) se resistiría a la búsqueda de lograr honores, poder y bienes. \\[3pt]
+C) tendría una tendencia a aislarse, pues resaltaría su condición antisocial. \\[3pt]
+D) prescindiría de sus disposiciones naturales para vivir en soledad. \\[3pt]
+E) reforzaría su inclinación a la pereza y a la búsqueda del reconocimiento. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\begin{center}
+\textbf{HUMANIDADES}\\[4pt]
+\textbf{ECONOMÍA}
+\end{center}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{51.} Es un costo independiente del volumen de producción de la empresa.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Costo fijo \\[3pt]
+B) Costo medio \\[3pt]
+C) Costo variable \\[3pt]
+D) Costo variable medio \\[3pt]
+E) Costo marginal \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{52.} Respecto de la tecnología como factor de producción elija la opción correcta.
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item Los bienes generados a partir de una inversión, que se utilizan para producir otros bienes o servicios.
+\item Las capacidades humanas, físicas y mentales que poseen los trabajadores que son necesarias para la producción de bienes y servicios.
+\item El conjunto de instrumentos y procedimientos que permiten la generación de un determinado producto se refiere al conocimiento aplicado a la producción.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) I y II \\
+B) Solo II & E) II y III \\
+C) Solo III & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{53.} Como representaciones ideales, los modelos económicos deben seguir la siguiente secuencia:
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item Contrastación
+\item Predicción
+\item Observación de variables
+\item Aceptación teórica
+\item Formulación de supuestos
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V - II - IV - I - III & D) V - II - III - I - IV \\
+B) III - V - II - I - IV & E) I - II - IV - V - III \\
+C) IV - V - I - III - II & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{54.} Señale la característica no distintiva, asociada a cada uno de los modelos de mercado que se presentan en la siguiente correlación.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Competencia perfecta - Hay muchos vendedores \\[3pt]
+B) Monopolio - Hay barreras de entrada al mercado \\[3pt]
+C) Competencia monopolística - Se advierte pocos vendedores \\[3pt]
+D) Monopsonio - Existe un solo comprador \\[3pt]
+E) Oligopolio - Hay interdependencia entre las empresas \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\begin{center}
+\textbf{FILOSOFÍA}
+\end{center}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{55.} Filósofo que empezó a utilizar el método dialéctico para conocer el fundamento de todo lo existente
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Kant & D) Platón \\
+B) Nietzsche & E) Hegel \\
+C) Comte & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{56.} La frase cartesiana ``pienso, luego existo'' significa
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) existo porque pienso. \\[3pt]
+B) pienso y no existo. \\[3pt]
+C) pienso porque existo. \\[3pt]
+D) pienso o no existo. \\[3pt]
+E) no existo o no pienso. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\begin{center}
+\textbf{PSICOLOGÍA}
+\end{center}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{57.} Infiera la opción correcta según el contexto del siguiente texto.
+
+Carmen dice que ha intentado innumerables veces hacer lo que le dije, pero algo le ha traicionado porque así es su
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) proyecto. & D) decisión. \\
+B) objetivo. & E) carácter. \\
+C) aprendizaje. & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\begin{center}
+\textbf{INGLÉS}
+\end{center}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{58.} Indique la alternativa que debe insertarse en el siguiente espacio para dar sentido adecuado a la oración.
+
+\textit{There are four bikes here. \underline{\hspace{1.2cm}} is yours?}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) What & D) Which \\
+B) Who & E) Whom \\
+C) Why & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{59.} Marque la respuesta correcta respecto de los pronombres posesivos (possessives pronouns) en el siguiente texto.
+
+\textit{My parents' niece loves her nephew called Tommy. And Tommy loves her. That's why She is a friend of \underline{\hspace{1.2cm}}.}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) hers & D) his \\
+B) her & E) it \\
+C) their & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{60.} Indique la alternativa que debe insertarse en los siguientes espacios para que la oración exprese correctamente el tiempo pasado.
+
+\textit{What \underline{\hspace{1.2cm}} when you told him the story?}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) said John & D) did John said \\
+B) did John say & E) was John say \\
+C) John said & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\end{document}

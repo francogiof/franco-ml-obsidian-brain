@@ -1,0 +1,1210 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{babel, decorations.pathmorphing, calc} % Prevents '>' conflict between Spanish babel and TikZ arrows
+\usepackage{enumitem}
+\usepackage{multirow}
+
+% High-fidelity CEPRE-UNI margins
+\geometry{top=2.0cm, bottom=2.5cm, left=2.0cm, right=2.0cm, columnsep=1.2cm, footskip=1.0cm}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.2}
+
+% Authentic CEPRE-UNI Footer with Horizontal Rule and Boxed Page Number
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.8pt}
+\fancyfoot[L]{\textit{\small SEGUNDO EXAMEN PARCIAL 2018-1}}
+\fancyfoot[R]{\fbox{\makebox[0.55cm][c]{\textbf{\thepage}}}}
+
+\begin{document}
+\setcounter{page}{1}
+
+\begin{center}\textbf{\large QUÍMICA}\end{center}
+
+\vspace{0.25cm}
+
+% Ejercicio 01
+\textbf{01.} Dar el nombre correcto al ácido $\mathrm{HClO_2}$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Ácido clorhídrico & D) Ácido clórico \\
+B) Ácido hipocloroso & E) Ácido perclórico \\
+C) Ácido cloroso & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 02
+\textbf{02.} Dadas las siguientes proposiciones referidas a las fuerzas de London, señale la alternativa que presenta la secuencia correcta, después de determinar si la proposición es verdadera (V) o falsa (F):
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Las fuerzas de London, actúan entre todos los tipos de moléculas (apolares y polares).
+    \item Estas fuerzas son de naturaleza atractiva.
+    \item Estas fuerzas se explican en relación a la distorsión de la nube electrónica que presenta cada una de las sustancias.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V V V & D) V F V \\
+B) V V F & E) F F F \\
+C) V F F & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 03
+\textbf{03.} Seis gramos de una mezcla de los óxidos de magnesio y cobre (II) se trataron con exceso de una solución de ácido sulfúrico y se obtuvo agua y $14\;\mathrm{g}$ de una mezcla de sulfatos de magnesio y cobre (II). Determine la masa de los componentes de la mezcla inicial.\\
+Masas atómicas: $\mathrm{H} = 1,0$; $\mathrm{O} = 16,0$; $\mathrm{Mg} = 24,3$; $\mathrm{S} = 32,0$; $\mathrm{Cu} = 63,5$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1\;\mathrm{g\;MgO}$, $5\;\mathrm{g\;CuO}$ & D) $4\;\mathrm{g\;MgO}$, $2\;\mathrm{g\;CuO}$ \\
+B) $2\;\mathrm{g\;MgO}$, $4\;\mathrm{g\;CuO}$ & E) $5\;\mathrm{g\;MgO}$, $1\;\mathrm{g\;CuO}$ \\
+C) $3\;\mathrm{g\;MgO}$, $3\;\mathrm{g\;CuO}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 04 (Enunciado + diagrama agrupados en minipage)
+\noindent\begin{minipage}{\linewidth}
+\textbf{04.} Dado el siguiente diagrama de fases del $\mathrm{CO_2}$, ¿cuál es la proposición correcta?
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68, >=stealth]
+    % Regiones de fase suavemente sombreadas
+    \fill[blue!6] (0,0) -- (0,4.6) -- (3.1,4.6) -- (2.5,2.3) -- (1.2,0.8) -- (0,0.35) -- cycle;
+    \fill[cyan!8] (2.5,2.3) -- (3.1,4.6) -- (5.8,4.6) -- (5.2,3.8) .. controls (4.2,2.8) .. (2.5,2.3);
+    \fill[orange!6] (0,0) -- (0,0.35) -- (1.2,0.8) -- (2.5,2.3) .. controls (4.2,2.8) .. (5.2,3.8) -- (5.8,3.8) -- (5.8,0) -- cycle;
+
+    % Ejes
+    \draw[->, thick] (0,0) -- (0,4.8) node[above, font=\scriptsize\bfseries] {Presión (atm)};
+    \draw[->, thick] (0,0) -- (6.0,0) node[below=6pt, left=-60pt, font=\scriptsize\bfseries] {Temperatura (K)};
+
+    % Curvas de equilibrio
+    \draw[very thick, blue!70!black] (0.2,0.4) .. controls (1.3,0.9) and (2.0,1.6) .. (2.5,2.3);
+    \draw[very thick, blue!70!black] (2.5,2.3) -- (3.1,4.6);
+    \draw[very thick, blue!70!black] (2.5,2.3) .. controls (3.8,2.7) and (4.7,3.3) .. (5.2,3.9);
+
+    % Líneas punteadas y valores en ejes
+    \draw[dashed, gray!80!black] (0,0.95) node[left, black, font=\scriptsize] {$1$} -- (1.35,0.95) -- (1.35,0) node[below, black, font=\scriptsize] {$194,7$};
+    \draw[dashed, gray!80!black] (0,2.3) node[left, black, font=\scriptsize] {$5,11$} -- (2.5,2.3) -- (2.5,0) node[below, black, font=\scriptsize] {$216,7$};
+    \draw[dashed, gray!80!black] (0,3.8) node[left, black, font=\scriptsize] {$67$} -- (4.5,3.8);
+    \draw[dashed, gray!80!black] (4.5,4.1) -- (4.5,0) node[below, black, font=\scriptsize] {$298,15$};
+
+    % Punto triple y punto crítico
+    \fill[black] (2.5,2.3) circle (2pt);
+    \fill[black] (5.2,3.9) circle (2pt);
+
+    % Proceso P -> Q
+    \draw[->, thick, red!75!black] (4.5,4.1) -- (4.5,1.6);
+    \fill[red!75!black] (4.5,4.1) circle (2pt) node[right=2pt, black, font=\scriptsize\bfseries] {P};
+    \fill[red!75!black] (4.5,1.6) circle (2pt) node[right=2pt, black, font=\scriptsize\bfseries] {Q};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) A $1\;\mathrm{atm}$ y $194,7\;\mathrm{K}$ se encuentran en equilibrio las fases sólida y líquida. \\[3pt]
+B) En el proceso $\mathrm{P} \to \mathrm{Q}$ se establece un estado de equilibrio y dos cambios de fase. \\[3pt]
+C) A $1\;\mathrm{atm}$ y $216,7\;\mathrm{K}$ el $\mathrm{CO_2}$ existe en fase líquida. \\[3pt]
+D) Al aumentar la temperatura, a una presión constante de $67\;\mathrm{atm}$, ocurre el proceso de sublimación. \\[3pt]
+E) El $\mathrm{CO_2}$ se puede licuefactar a presiones mayores que la del punto triple. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 05
+\textbf{05.} Se prepara una mezcla de $\mathrm{N_2O_{4(g)}}$ y $\mathrm{CH_{4(g)}}$. Para esto, primero se introduce el $\mathrm{N_2O_4}$ en un recipiente rígido hasta alcanzar una presión de $6,44\;\mathrm{atm}$. Luego se inyecta $\mathrm{CH_4}$ necesario hasta lograr un $85\%$ de los moles totales. Determine la presión parcial del $\mathrm{CH_4}$ (en atm), si la temperatura se mantiene constante durante todo el proceso. Suponer que la mezcla se comporta como un gas ideal.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $6,44$ & D) $42,93$ \\
+B) $12,88$ & E) $72,98$ \\
+C) $36,49$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 06
+\textbf{06.} Respecto a las propiedades de los líquidos, señale la alternativa que presenta la secuencia correcta, después de determinar si la proposición es verdadera (V) o falsa (F):
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Cuanto mayor es la viscosidad de un líquido más rápidamente fluye.
+    \item La tensión superficial es una medida de la tendencia de un líquido a mantener un área superficial mínima.
+    \item El punto de ebullición normal se alcanza cuando la presión ejercida por un vapor está en equilibrio con su fase líquida.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V V V & D) F V F \\
+B) V V F & E) F F F \\
+C) F V V & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large FÍSICA}\end{center}
+
+\vspace{0.25cm}
+
+% Ejercicio 07
+\textbf{07.} Un motor hidráulico eleva agua desde el fondo de un pozo de $10\;\mathrm{m}$, expulsándola con una rapidez de $4\;\mathrm{m/s}$. Si la potencia del motor hidráulico es de $10,61\;\mathrm{kW}$, calcule la masa de agua que eleva en un minuto (en toneladas).
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $2$ & D) $5$ \\
+B) $3$ & E) $6$ \\
+C) $4$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 08
+\textbf{08.} Un bloque de $2\;\mathrm{kg}$ se conecta a un resorte ideal de $K = 200\;\mathrm{N/m}$. Se imparte al bloque una velocidad inicial de $6\,\hat{\imath}\;\mathrm{m/s}$, a una distancia de $0,2\;\mathrm{m}$ de la posición de equilibrio. Calcule, aproximadamente, la amplitud de este movimiento en $\mathrm{m}$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,45$ & D) $0,71$ \\
+B) $0,57$ & E) $0,89$ \\
+C) $0,63$ & \\
+\end{tabular}
+\vspace{0.45cm}
+% Ejercicio 09
+\textbf{09.} Una lámina de porcelana incrementa su superficie en $0,06\%$ cuando su temperatura pasa de $300\;\mathrm{K}$ a $400\;\mathrm{K}$, calcule su coeficiente de dilatación lineal en $10^{-6}\;^\circ\mathrm{C}^{-1}$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1$ & D) $5$ \\
+B) $2$ & E) $8$ \\
+C) $3$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 10
+\textbf{10.} Una partícula de masa $100\;\mathrm{g}$, moviéndose con velocidad $9\,\hat{\imath}\;\mathrm{m/s}$ colisiona elásticamente y frontalmente con una partícula en reposo. Después del choque se observa que la partícula incidente se mueve con velocidad $-3\,\hat{\imath}\;\mathrm{m/s}$. Calcule la masa, en $\mathrm{kg}$, de la partícula que estaba en reposo.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,1$ & D) $0,4$ \\
+B) $0,2$ & E) $0,5$ \\
+C) $0,3$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 11
+\textbf{11.} En una cuerda horizontal tensa, una onda armónica se desplaza, siendo su función de onda $y(x,t) = 4\,\mathrm{sen}(4x - 16t)$ en unidades del S.I. Calcule, aproximadamente, la longitud de onda en $\mathrm{m}$, correspondiente.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,79$ & D) $3,14$ \\
+B) $1,57$ & E) $3,93$ \\
+C) $2,36$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 12
+\textbf{12.} Un envase contiene una capa de agua de $2\;\mathrm{cm}$ de altura y una capa de un líquido $L$ de $2\;\mathrm{cm}$ de altura. Si la presión manométrica en el fondo del envase es de $294,3\;\mathrm{Pa}$. Calcule la densidad del líquido $L$ en $\mathrm{kg/m^3}$.\\
+Densidad de agua $1000\;\mathrm{kg/m^3}$, $g = 9,81\;\mathrm{m/s^2}$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $500$ & D) $1100$ \\
+B) $700$ & E) $1300$ \\
+C) $900$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large MATEMÁTICA}\end{center}
+
+\vspace{0.25cm}
+
+% Ejercicio 13
+\textbf{13.} La probabilidad de obtener cara, independientemente, de dos monedas son $0,4$ y $0,7$ respectivamente. Calcule la probabilidad de que al lanzar las dos monedas salga sólo una cara.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,12$ & D) $0,66$ \\
+B) $0,45$ & E) $0,96$ \\
+C) $0,54$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 14 (Tabla ligeramente desplazada para ajustarse al ancho de columna)
+\noindent\begin{minipage}{\linewidth}
+\textbf{14.} Las tallas de los jugadores de un equipo de baloncesto vienen dadas por la tabla:
+
+\vspace{0.15cm}
+\noindent\hspace*{-0.40cm}{\fontsize{6.3}{7.6}\selectfont
+\setlength{\tabcolsep}{1.8pt}
+\begin{tabular}{|c|c|c|c|c|c|c|}
+\hline
+\textbf{TALLA (m)} & $[1,70;1,75)$ & $[1,75;1,80)$ & $[1,80;1,85)$ & $[1,85;1,90)$ & $[1,90;1,95)$ & $[1,95;2,00]$ \\
+\hline
+\textbf{N° de} & \multirow{2}{*}{$1$} & \multirow{2}{*}{$3$} & \multirow{2}{*}{$5$} & \multirow{2}{*}{$4$} & \multirow{2}{*}{$7$} & \multirow{2}{*}{$5$} \\
+\textbf{Jugadores} & & & & & & \\
+\hline
+\end{tabular}
+}
+
+\vspace{0.15cm}
+Calcule la varianza.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,00461$ & D) $0,00564$ \\
+B) $0,00524$ & E) $0,0061$ \\
+C) $0,00526$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 15
+\textbf{15.} Se tienen dos recipientes, uno con $40\;\mathrm{gl.}$ de pintura blanca y otro con $60\;\mathrm{gl.}$ de pintura negra. ¿Qué cantidad igual de pintura (en gl.) debe extraerse de cada recipiente e intercambiarse, de modo que la mezcla obtenida en ambos resulte del mismo tono de gris?
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $16$ & D) $28$ \\
+B) $20$ & E) $32$ \\
+C) $24$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 16
+\textbf{16.} Se tiene dos tipos de vino. El primero $A$ litros cuyo precio es $p$ soles el litro y el segundo $B$ litros que cuesta $q$ soles el litro, con $A \cdot B \neq A + B$. Se efectúa un intercambio de $1$ litro de cada vino y los precios de las mezclas resultantes son iguales. ¿Qué puede decir de $p$ y $q$?
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $p < q$ & D) $|p - q| = 1$ \\
+B) $p > q$ & E) $2p > q$ \\
+C) $p = q$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 17
+\textbf{17.} Las edades de los alumnos de cierto centro educativo son:\\
+$10\,;\; 13\,;\; 4\,;\; 7\,;\; 8\,;\; 11\,;\; 10\,;\; 16\,;\; 18\,;\; 12\,;\; 3\,;$\\
+$6\,;\; 9\,;\; 9\,;\; 4\,;\; 13\,;\; 20\,;\; 7\,;\; 5\,;\; 10\,;\; 17\,;\; 10\,;\; 16\,;$\\
+$14\,;\; 8\,;\; 18$\\
+Calcule la suma de su respectiva moda y mediana.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $20$ & D) $23$ \\
+B) $21$ & E) $24$ \\
+C) $22$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 18
+\textbf{18.} Se tienen $4$ monedas y $2$ dados ¿al lanzarlos, de cuántas maneras distintas se obtienen por lo menos $2$ caras y sumas igual o mayor a $10$?
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $48$ & D) $66$ \\
+B) $56$ & E) $72$ \\
+C) $63$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 19
+\textbf{19.} En un trapecio $ABCD$ con $\overline{BC} \parallel \overline{AD}$, $M$ y $N$ son puntos medios de sus bases. Si $BC = 10\;\mathrm{cm}$, $AB = 13\;\mathrm{cm}$, $CD = 19\;\mathrm{cm}$ y $MN = 12\;\mathrm{cm}$, calcule la longitud de $\overline{AD}$ (en $\mathrm{cm}$).
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $30$ & D) $33$ \\
+B) $31$ & E) $34$ \\
+C) $32$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 20 (Enunciado + diagrama exacto agrupados en minipage)
+\noindent\begin{minipage}{\linewidth}
+\textbf{20.} La figura muestra un cuadrado $ABCD$ de $3\;\mathrm{m}$ de lado, una circunferencia inscrita y cuatro semicircunferencias. Calcule el perímetro de la región sombreada (en $\mathrm{m}$).
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Relleno exacto de los 4 pétalos (intersección de circunferencia inscrita + dos semicircunferencias)
+    \begin{scope}
+        \clip (1.5,1.5) circle (1.5);
+        % Pétalo inferior-izquierdo (hacia A)
+        \begin{scope}
+            \clip (0,1.5) circle (1.5);
+            \fill[blue!22] (1.5,0) circle (1.5);
+        \end{scope}
+        % Pétalo superior-izquierdo (hacia B)
+        \begin{scope}
+            \clip (0,1.5) circle (1.5);
+            \fill[blue!22] (1.5,3) circle (1.5);
+        \end{scope}
+        % Pétalo superior-derecho (hacia C)
+        \begin{scope}
+            \clip (3,1.5) circle (1.5);
+            \fill[blue!22] (1.5,3) circle (1.5);
+        \end{scope}
+        % Pétalo inferior-derecho (hacia D)
+        \begin{scope}
+            \clip (3,1.5) circle (1.5);
+            \fill[blue!22] (1.5,0) circle (1.5);
+        \end{scope}
+    \end{scope}
+
+    % Cuadrado ABCD
+    \draw[thick] (0,0) rectangle (3,3);
+
+    % Circunferencia inscrita
+    \draw[thick] (1.5,1.5) circle (1.5);
+
+    % Cuatro semicircunferencias interiores
+    \draw[thick] (0,0) arc (-90:90:1.5);
+    \draw[thick] (3,3) arc (90:270:1.5);
+    \draw[thick] (3,0) arc (0:180:1.5);
+    \draw[thick] (0,3) arc (180:360:1.5);
+
+    % Etiquetas de vértices
+    \node[below left, font=\scriptsize\bfseries] at (0,0) {A};
+    \node[above left, font=\scriptsize\bfseries] at (0,3) {B};
+    \node[above right, font=\scriptsize\bfseries] at (3,3) {C};
+    \node[below right, font=\scriptsize\bfseries] at (3,0) {D};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\pi$ & D) $4\pi$ \\
+B) $2\pi$ & E) $5\pi$ \\
+C) $3\pi$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+
+
+% Ejercicio 21 (Enunciado + diagrama agrupados en minipage)
+\noindent\begin{minipage}{\linewidth}
+\textbf{21.} En la figura mostrada, $O$ es el centro de la circunferencia y $R$ su radio. Sabiendo que $(AP)^2 + (PC)^2 + (PD)^2 + (PB)^2 = 196\;\mathrm{cm}^2$. Calcule el valor de $R$ (en $\mathrm{cm}$).
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Circunferencia
+    \draw[thick] (0,0) circle (1.8);
+
+    % Coordenadas del punto P y cuerdas perpendiculares
+    \coordinate (P) at (-0.65,-0.45);
+    \coordinate (B) at (-0.65,{sqrt(1.8*1.8 - 0.65*0.65)});
+    \coordinate (D) at (-0.65,{-sqrt(1.8*1.8 - 0.65*0.65)});
+    \coordinate (A) at ({-sqrt(1.8*1.8 - 0.45*0.45)},-0.45);
+    \coordinate (C) at ({sqrt(1.8*1.8 - 0.45*0.45)},-0.45);
+
+    % Cuerdas AC y BD
+    \draw[thick, blue!75!black] (A) -- (C);
+    \draw[thick, blue!75!black] (B) -- (D);
+
+    % Ángulo recto en P
+    \draw[thin] (-0.65,-0.25) -- (-0.45,-0.25) -- (-0.45,-0.45);
+
+    % Centro O y punto P
+    \fill[black] (0,0) circle (1.8pt) node[above right=-1pt, font=\scriptsize\bfseries] {O};
+    \fill[red!75!black] (P) circle (1.8pt) node[above left=-1pt, black, font=\scriptsize\bfseries] {P};
+
+    % Etiquetas A, B, C, D
+    \node[left, font=\scriptsize\bfseries] at (A) {A};
+    \node[above, font=\scriptsize\bfseries] at (B) {B};
+    \node[right, font=\scriptsize\bfseries] at (C) {C};
+    \node[below, font=\scriptsize\bfseries] at (D) {D};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $5$ & D) $8$ \\
+B) $6$ & E) $9$ \\
+C) $7$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 22 (Enunciado + diagrama agrupados en minipage)
+\noindent\begin{minipage}{\linewidth}
+\textbf{22.} En la figura, $ABC$ es un triángulo equilátero de $32\;\mathrm{cm}^2$ de área. Si $E$, $R$ y $S$ son puntos medios de $\overline{AC}$, $\overline{CB}$ y $\overline{AB}$, entonces el área de la región triangular equilátera $NMP$ (en $\mathrm{cm}^2$) es:
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Vértices del triángulo equilátero grande ABC
+    \coordinate (A) at (0,0);
+    \coordinate (B) at (4,0);
+    \coordinate (C) at (2,{2*sqrt(3)});
+
+    % Puntos medios S (de AB), R (de CB), E (de AC)
+    \coordinate (S) at (2,0);
+    \coordinate (R) at (3,{sqrt(3)});
+    \coordinate (E) at (1,{sqrt(3)});
+
+    % Puntos medios del triángulo medial ERS: M (de ES), P (de SR), N (de ER)
+    \coordinate (M) at (1.5,{0.5*sqrt(3)});
+    \coordinate (P) at (2.5,{0.5*sqrt(3)});
+    \coordinate (N) at (2,{sqrt(3)});
+
+    % Región sombreada NMP
+    \fill[blue!22] (N) -- (M) -- (P) -- cycle;
+
+    % Trazos principales
+    \draw[thick] (A) -- (B) -- (C) -- cycle;
+    \draw[thick] (E) -- (R) -- (S) -- cycle;
+    \draw[thick] (N) -- (M) -- (P) -- cycle;
+
+    % Etiquetas
+    \node[below left, font=\scriptsize\bfseries] at (A) {A};
+    \node[below right, font=\scriptsize\bfseries] at (B) {B};
+    \node[above, font=\scriptsize\bfseries] at (C) {C};
+    \node[left, font=\scriptsize\bfseries] at (E) {E};
+    \node[right, font=\scriptsize\bfseries] at (R) {R};
+    \node[below, font=\scriptsize\bfseries] at (S) {S};
+    \node[above, font=\scriptsize\bfseries] at (N) {N};
+    \node[left, font=\scriptsize\bfseries] at (M) {M};
+    \node[right, font=\scriptsize\bfseries] at (P) {P};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1$ & D) $2,5$ \\
+B) $1,5$ & E) $3$ \\
+C) $2$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 23
+\textbf{23.} Determine la pendiente positiva de una recta $L_2$, si se sabe que forma con la recta $L_1$ que pasa por los puntos $(-1;2)$ y $(5;5)$, un ángulo cuya tangente es $3/4$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1/16$ & D) $1/2$ \\
+B) $1/8$ & E) $2$ \\
+C) $1/4$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 24
+\textbf{24.} Si $\theta \in \mathrm{I}$ cuadrante y se satisface que
+\[
+m\cot^2\theta + n\csc^2\theta = p
+\]
+entonces determine el valor de $\mathrm{sen}\,\theta$, en función de $m$, $n$ y $p$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\sqrt{\dfrac{m+n}{m+p}}$ & D) $\sqrt{\dfrac{mp}{m+n}}$ \\[10pt]
+B) $\sqrt{\dfrac{p+m}{m+n}}$ & E) $\sqrt{\dfrac{m+n}{mp}}$ \\[10pt]
+C) $\sqrt{\dfrac{mn}{m+p}}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 25
+\textbf{25.} Transforma y determina las soluciones en $[0, \pi\rangle$ de $\tan(2x) + \tan(x) = 1 - \tan(2x)\tan(x)$. De como respuesta la suma de las soluciones.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{4}{5}\pi$ & D) $\dfrac{9}{5}\pi$ \\[8pt]
+B) $\dfrac{5}{4}\pi$ & E) $\dfrac{9}{4}\pi$ \\[8pt]
+C) $\dfrac{7}{4}\pi$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 26
+\textbf{26.} Si $m$ y $n$ son, en minutos sexagesimales y minutos centesimales respectivamente, la medida de un mismo ángulo. Halle la medida del ángulo en radianes si $n = 2(m - 40)$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{\pi}{36}\;\mathrm{rad}$ & D) $\dfrac{\pi}{20}\;\mathrm{rad}$ \\[8pt]
+B) $\dfrac{\pi}{24}\;\mathrm{rad}$ & E) $\dfrac{\pi}{18}\;\mathrm{rad}$ \\[8pt]
+C) $\dfrac{\pi}{21}\;\mathrm{rad}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large ÁLGEBRA}\end{center}
+
+\vspace{0.25cm}
+
+% Ejercicio 27
+\textbf{27.} Sean $f(x) = \sqrt{x}$ y $g(x) = \sqrt{2 - x}$\\
+$[a, b]$ el dominio de $g \circ f$\\
+$c = \text{mínimo valor de } f \circ g \text{ en su dominio}$\\
+$d = \text{máximo valor de } g \circ f \text{ en su dominio}$\\
+Hallar $a^4 - b^4 + c^4 - d^4$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $196$ & D) $-200$ \\
+B) $100$ & E) $-260$ \\
+C) $0$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 28 (Enunciado + gráfica de referencia agrupados en minipage)
+\noindent\begin{minipage}{\linewidth}
+\textbf{28.} Halle la gráfica de la función definida por:
+\[
+y = \frac{1}{2}e^{-x} - 1.
+\]
+sabiendo que la gráfica de $y = e^x$ es
+
+\begin{center}
+\begin{tikzpicture}[scale=0.65, >=stealth]
+    \draw[->, thick] (-1.8,0) -- (1.8,0);
+    \draw[->, thick] (0,-0.4) -- (0,2.2);
+    \draw[very thick, blue!75!black, domain=-1.6:0.75, samples=50] plot (\x, {0.6*exp(\x)});
+    \node[right, font=\scriptsize] at (0,0.45) {$1$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) \begin{tikzpicture}[scale=0.52, >=stealth, baseline={(0,0.2)}]
+    \draw[->, thick] (-1.5,0) -- (1.5,0);
+    \draw[->, thick] (0,-0.6) -- (0,1.6);
+    \draw[dashed, gray!80!black] (-1.5,0.45) -- (1.5,0.45);
+    \node[right, font=\tiny] at (0,0.25) {$1$};
+    \draw[very thick, blue!75!black, domain=-0.8:1.4, samples=40] plot (\x, {0.45*exp(-\x)+0.45});
+\end{tikzpicture} &
+B) \begin{tikzpicture}[scale=0.52, >=stealth, baseline={(0,0.2)}]
+    \draw[->, thick] (-1.5,0) -- (1.5,0);
+    \draw[->, thick] (0,-0.9) -- (0,1.4);
+    \draw[dashed, gray!80!black] (-1.5,-0.5) -- (1.5,-0.5);
+    \node[right, font=\tiny] at (0,-0.72) {$-1$};
+    \draw[very thick, blue!75!black, domain=-0.8:1.4, samples=40] plot (\x, {0.25*exp(-\x)-0.5});
+\end{tikzpicture} \\[20pt]
+C) \begin{tikzpicture}[scale=0.52, >=stealth, baseline={(0,0.2)}]
+    \draw[->, thick] (-1.5,0) -- (1.5,0);
+    \draw[->, thick] (0,-0.9) -- (0,1.4);
+    \draw[dashed, gray!80!black] (-1.5,-0.55) -- (1.5,-0.55);
+    \node[right, font=\tiny] at (0,-0.77) {$-2$};
+    \draw[very thick, blue!75!black, domain=-0.8:1.4, samples=40] plot (\x, {0.3*exp(-\x)-0.55});
+\end{tikzpicture} &
+D) \begin{tikzpicture}[scale=0.52, >=stealth, baseline={(0,0.2)}]
+    \draw[->, thick] (-1.5,0) -- (1.5,0);
+    \draw[->, thick] (0,-0.9) -- (0,1.4);
+    \draw[dashed, gray!80!black] (-1.5,-0.5) -- (1.5,-0.5);
+    \draw[very thick, blue!75!black, domain=-1.4:0.8, samples=40] plot (\x, {0.3*exp(\x)-0.5});
+\end{tikzpicture} \\[20pt]
+E) \begin{tikzpicture}[scale=0.52, >=stealth, baseline={(0,0.2)}]
+    \draw[->, thick] (-1.5,0) -- (1.5,0);
+    \draw[->, thick] (0,-0.9) -- (0,1.4);
+    \draw[dashed, gray!80!black] (-1.5,-0.5) -- (1.5,-0.5);
+    \node[right, font=\tiny] at (0,-0.72) {$-1$};
+    \draw[very thick, blue!75!black, domain=-0.8:1.4, samples=40] plot (\x, {0.5*exp(-\x)-0.5});
+\end{tikzpicture} & \\
+\end{tabular}
+\vspace{0.45cm}
+
+
+% Ejercicio 29
+\textbf{29.} Al dividir un polinomio $p(x)$ entre $x^3 - x^2 - 2x + 2$ se obtiene como resto $x + 2$. Obtenga el resto de dividir $p^3(x)$ entre $x^2 - 2$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $12x - 15$ & D) $14x + 20$ \\
+B) $16x - 12$ & E) $7x + 10$ \\
+C) $8x - 4$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 30
+\textbf{30.} $x^2 - 2x + 1$ divide al polinomio $p(x) = ax^4 + bx^2 + cx + d$. ¿Cuántas de las siguientes relaciones son verdaderas?
+\begin{enumerate}[label=\roman*), leftmargin=*, itemsep=3pt, topsep=4pt]
+    \item $a + b + c = 0$
+    \item $a - b + 2c = 0$
+    \item $4a - 2b - c = 0$
+    \item $4a + 2b + c = 0$
+    \item $a - b - 2c = 0$
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1$ & D) $4$ \\
+B) $2$ & E) $5$ \\
+C) $3$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 31
+\textbf{31.} Indique la secuencia correcta después de determinar si la proposición es verdadera (V) o falsa (F).\\
+Sean los polinomios $p(x)$ y $d(x) \neq 0$. Por el algoritmo de la división existen polinomios $q(x)$ y $r(x)$ tal que $p(x) = d(x)q(x) + r(x)$.
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item El $\mathrm{m.c.d.}(p(x), d(x))$ es divisor de $r(x)$.
+    \item El $\mathrm{m.c.d.}(d(x), r(x))$ es divisor de $p(x)$.
+    \item El $\mathrm{m.c.d.}(p(x), d(x)) = \mathrm{m.c.d.}(d(x), r(x))$.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V F F & D) V V F \\
+B) F V F & E) F F V \\
+C) V V V & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 32
+\textbf{32.} Indique la secuencia correcta, después de determinar si la proposición es verdadera (V) o falsa (F):
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Sea $p(x)$ un polinomio de coeficientes enteros. Si una de sus raíces es $a + \sqrt{b}$ donde $a$ y $b$ son naturales y $b$ no es cuadrado perfecto, entonces $a - \sqrt{b}$ es también raíz de $p(x)$.
+    \item Sea $p(x) = x^3 + Ax + B$. Si $A < 0$ entonces $p(x)$ siempre tiene tres raíces reales.
+    \item Existe un polinomio $p(x)$ de grado impar mayor que $1$, tal que verifica la igualdad.
+    \[
+    p^4(x) = (5 + p(x))(1 + 2p^2(x) + p(x))
+    \]
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V V V & D) F V V \\
+B) V V F & E) F F F \\
+C) V F F & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large RAZONAMIENTO VERBAL}\end{center}
+
+\vspace{0.25cm}
+
+\textbf{COMPRENSIÓN DE LECTURA}
+
+\vspace{0.25cm}
+
+\textbf{Texto 1}
+
+\vspace{0.15cm}
+
+Cada Individuo puede, en cuanto hombre, tener
+una voluntad particular contrarla o diferente a la
+voluntad general que tiene como cludadano. Su
+Interès particular puede hablarle de forma
+completamente diferente a como lo hace el
+Interés común; su existencia absoluta y
+- naturalmente Independiente puede llevarle a
+considerar lo que debe a la causa común como
+una contribución gratuita, cuya pérdida será
+menos perjudicial para los demás que oneroso
+para el pago, y, considerando a la persona moral
+que constituye el Estado como un ser de razón,
+puesto que no es un hombre, gozaría de los
+derechos del cludadano sin querer cumplir los
+deberes del súbdito, Injusticia cuyo progreso
+causaría la rulna del cuerpo politico.
+Para que el pacto social no sea pues una vana
+fórmula y encierre tácitamente este compromiso,
+que solo puede dar fuerza a los restantes, y que
+consiste en que quien se niegue a obedecer a la
+voluntad general será obligado por todo el cuerpo;
+lo que no significa sino que se le obligará a ser
+libre, pues esta es la condición que garantiza de
+toda dependencia personal, al entregar a cada
+cludadano a la patria: condición esta que
+constituye el artificio y el juego de la máquina
+politica y que hace legitimos los compromisos
+civiles, los cuales sin ello serían absurdos,
+tiránicos y estarian sujetos a los más grandes
+abusos.
+
+\vspace{0.25cm}
+
+% Ejercicio 33
+\textbf{33.} De la lectura del texto, se infiere que en el Estado
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) el hombre puede conducirse no necesariamente bajo la voluntad del Estado. \\[3pt]
+B) las personas gozan de los derechos del ciudadano sin desear ejercerlos. \\[3pt]
+C) el individuo no puede actuar diferente a la voluntad general de todos y para ellos. \\[3pt]
+D) cada persona se conduce sin las restricciones que el Estado lo coarte. \\[3pt]
+E) los derechos de cada individuo son menos onerosos que los del grupo. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 34
+\textbf{34.} En el texto la expresión ``cuerpo político''
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) hace referencia al Estado como ``ser de razón'' que ejerce poder. \\[3pt]
+B) significa la voluntad de todos los ciudadanos en el país. \\[3pt]
+C) connota el deseo particular del individuo ante los demás. \\[3pt]
+D) implica el empeño de los individuos de la patria ante el Estado. \\[3pt]
+E) denota al ciudadano de un Estado que goza de derechos y deberes. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{Texto 2}
+
+\vspace{0.15cm}
+
+La literatura no documenta la realidad, la
+transforma y adultera para completarla,
+añadiéndole aquello que, en la vida vivida, solo se
+experimenta gracias al sueño, los deseos y a la
+fantasia. Sin embargo, el pesimismo de Faulkner
+nunca se aleja demasiado de lo real. El Sur
+Profundo no es hoy lo que era cuando él lo vivió.
+Ahora, Barack Obama, un presidente negro,,
+Juramenta por segunda vez en Washington en el
+dla en que todo Estados Unidos recuerda a
+Martin Luther King como un héroe nacional
+Indiscutido. Los prejuicios raciales, aunque no
+han desaparecido, tienden a declinar, y, al igual
+que la discriminación de la mujer, se enmascaran
+y disimulan porque hay una moral y una legalidad
+que los rechazan. En este sentido, la sociedad
+norteamericana ha avanzado más rápido que.
+otras.
+El mundo de nuestros días sigue siendo
+faulkneriano en lo que conclerne a la religión. En
+los grandes centros de la civilización occidental,
+la religión sirve todavía de refugio a fanáticos e
+Intolerantes que quisieran detener la historia y
+hacerla regresar al oscurantismo, abollendo a
+Darwin y reemplazando la teoria de la evolución
+por el "diseño Inteligente divino", y no se diga en
+otras regiones del mundo, donde, en nombre de
+un Dios Justiciero e Implacable como el que
+truena a través de las bocas de los pastores en la
+Iglesias de Jefferson, se justifican los despojos
+territoriales, la discriminación de la mujer y de las
+minorias sexuales y hasta los asesinatos y
+torturas de los adversarios. Ejemplo, en
+Afganistán, una jovencita de 16 años por rehusar
+casarse con el viejo que la negoció con su padre,
+luce la cara desfigurada a cuchillazos por su
+hermano mayor, que de esta manera lavó el
+honor de la familia. Ochenta años después, el
+mundo se empeña en parecerse a la pequeña
+sociedad apocaliptica de verdugos, victimas y
+desquiclados mentales que Faulkner fantaseó en
+su novela.
+
+\vspace{0.25cm}
+
+% Ejercicio 35
+\textbf{35.} El texto trata fundamentalmente sobre
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) el carácter faulkneriano de ciertas prácticas religiosas retrógradas. \\[3pt]
+B) la diferencia entre el Sur Profundo de EE.UU. y Afganistán. \\[3pt]
+C) el influjo de los deseos y la fantasía en el modo de hacer literatura. \\[3pt]
+D) la deplorable discriminación de la mujer y de las minorías sexuales. \\[3pt]
+E) la concepción de la literatura que se manifiesta en la obra de Faulkner. \\[3pt]
+\end{tabular}
+\vspace{3.45cm}
+
+% Ejercicio 36
+\textbf{36.} El sinónimo contextual del término TRUENA es
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) pasa. & D) habla. \\
+B) revienta. & E) aclama. \\
+C) codifica. & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{DEFINICIONES}
+
+\vspace{0.25cm}
+
+Elija la palabra que se ajusta correctamente a cada una de las siguientes definiciones.
+
+\vspace{0.25cm}
+
+% Ejercicio 37
+\textbf{37.} \underline{\hspace{2.2cm}} : Acción y efecto de purificarse por medio del agua.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Limpieza & D) Solución \\
+B) Expulsión & E) Salvación \\
+C) Ablución & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{INCLUSIÓN DE ENUNCIADO}
+
+\vspace{0.25cm}
+
+Elija la alternativa que, al insertarse en el espacio, complete mejor el sentido global del texto.
+
+\vspace{0.25cm}
+
+% Ejercicio 38
+\textbf{38.} I. La mamografía es un método de imagen por rayos X. II. Este examen se utiliza para detectar alguna enfermedad en el seno. III. Durante la mamografía, se coloca una placa de soporte plana y se comprime con una placa paralela llamada paleta. IV. \underline{\hspace{3.2cm}} V. Otro podría ser un detector que transmite señales electrónicas a una computadora para crear una imagen digital.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) La placa, que se emplea como detector, produce una pequeña dosis de rayos X que atraviesa el seno. \\[3pt]
+B) En una mamografía convencional, las tomas pueden ser en una vista lateral y superior de cada seno. \\[3pt]
+C) El detector puede ser una placa de película fotográfica que captura la imagen de rayos X en una película. \\[3pt]
+D) La mamografía se usa como herramienta tanto en el diagnóstico como en la detección del cáncer. \\[3pt]
+E) Las imágenes producidas por las mamografías se denominan mamogramas, estas aparecen translúcidas. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 39
+\textbf{39.} I. Según la lectura categorial de Marx, la gestación histórica del capitalismo implica una mutación profunda en el nexo social. II. \underline{\hspace{3.2cm}} III. Por una parte, el capital disuelve las formas tradicionales de interdependencia entre las personas. IV. Por el otro, lo emancipa de los lazos comunitarios que ataran su subsistencia al vínculo directo con otros. V. Sin embargo, el individuo independiente en la sociedad capitalista es a la vez radicalmente socializado.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Esta mutación produjo la singularidad histórica de la época moderna. \\[3pt]
+B) Una mutación crea una relación dual entre las personas y los monopolios. \\[3pt]
+C) Un hecho permite conocer dos ideas trascendentales e importantes en el capitalismo. \\[3pt]
+D) La mutación origina que los intercambios comerciales sean cada vez frecuentes. \\[3pt]
+E) Bajo el capitalismo emerge un individuo relativamente independiente de la familia. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 40
+\textbf{40.} I. Una muchacha española, blanca y pecosa, viajaba en el subway de Londres junto a su marido. II. Él es de Bangladesh. III. Están cogidos de la mano y se dicen en voz baja frases risueñas propias de gentes enamoradas. IV. Llegan a una estación. V. \underline{\hspace{3.2cm}}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) De pronto un energúmeno los insulta, le pega una bofetada al joven y sale corriendo. \\[3pt]
+B) Todo queda nítidamente registrado por una cámara, incluida la perplejidad de la mujer. \\[3pt]
+C) Lo mismo sucede en Arabia Saudita y en otros países islámicos con relación a los no musulmanes. \\[3pt]
+D) Para los racistas, los tipos con el cabello azabache no deben unirse a las mujeres de su tribu. \\[3pt]
+E) Al agresor le resultaba insultante que una blanca desconocida apareara con un señor de piel oscura. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{PRECISIÓN LÉXICA EN CONTEXTO}
+
+\vspace{0.25cm}
+
+Elija la alternativa que, al sustituir la palabra subrayada, precise mejor el sentido del texto.
+
+\vspace{0.25cm}
+
+% Ejercicio 41
+\textbf{41.} El taxista que \underline{dijo} insultos al policía le \underline{dijo} un secreto al periodista.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) expresó - afirmó & D) musitó - alegó \\
+B) manifestó - aseveró & E) profirió - reveló \\
+C) articuló - comentó & \\
+\end{tabular}
+\vspace{49cm}
+
+\textbf{PLAN DE REDACCIÓN}
+
+\vspace{0.25cm}
+
+Elija la alternativa que presenta el orden correcto de los enunciados para que el texto muestre una coherencia adecuada.
+
+\vspace{0.25cm}
+
+% Ejercicio 42
+\textbf{42.} \textbf{PUBLICIDAD Y MEDIOS DE COMUNICACIÓN}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Los gobiernos, por ejemplo, invierten en contratos millonarios con un determinado medio.
+    \item La utilización de la publicidad oficial es un caso de dicha pérdida de autonomía.
+    \item La publicidad ha ocasionado que los medios de comunicación pierdan autonomía.
+    \item Debido a estos casos ejemplificados, pierden progresivamente la libertad de expresión.
+    \item Otro ejemplo es el pago publicitario hecho directamente a periodistas.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I - III - II - IV - V & D) IV - III - II - V - I \\
+B) III - II - I - V - IV & E) IV - II - I - V - III \\
+C) III - I - V - II - IV & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large HUMANIDADES}\end{center}
+
+\vspace{0.25cm}
+
+% Ejercicio 43
+\textbf{43.} \textbf{LA BIOGRAFÍA DE CHARLES DARWIN}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Darwin, también, cuenta cómo inició su formación académica.
+    \item Darwin escribió su autobiografía a petición de un editor alemán.
+    \item Él narra, incluso, sus robos de fruta de niño hasta sus críticas a algunos colegas.
+    \item Comienza contando cómo fue su niñez en plena naturaleza.
+    \item El editor quería que explicara la evolución de su pensamiento.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V - II - I - IV - III & D) IV - I - V - III - II \\
+B) I - III - IV - V - II & E) II - V - IV - I - III \\
+C) III - I - II - V - IV & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{ANALOGÍA}
+
+\vspace{0.25cm}
+
+Elija la alternativa que mantiene una relación análoga con el par base escrito en mayúscula.
+
+\vspace{0.25cm}
+
+% Ejercicio 44
+\textbf{44.} ATIBORRADO : VACIADO ::
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) cadencioso & : acompasado \\
+B) gallardo & : osado \\
+C) atestado & : desocupado \\
+D) menguado & : mermado \\
+E) cáustico & : mordaz \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{CONECTORES LÓGICO-TEXTUALES}
+
+\vspace{0.25cm}
+
+Elija la alternativa que, al insertarse en los espacios en blanco, dé sentido adecuado a la oración.
+
+\vspace{0.25cm}
+
+% Ejercicio 45
+\textbf{45.} \underline{\hspace{2.2cm}} lo venturosas que eran entonces nuestras vidas, los recuerdos me provocaron una depresión, \underline{\hspace{2.2cm}} mi pareja me condujo a un centro médico.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Si bien - entonces & D) Si - pues \\
+B) Debido a que - y & E) A pesar de - por lo que \\
+C) Puesto que - así & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{COHERENCIA Y COHESIÓN TEXTUAL}
+
+\vspace{0.25cm}
+
+Elija el orden correcto que deben seguir los enunciados para que el texto sea coherente y cohesivo.
+
+\vspace{0.25cm}
+
+% Ejercicio 46
+\textbf{46.} I. Pretende conseguir su colaboración y el desarrollo armónico de la conversación. II. Está dirigida a manifestar consideración y respeto hacia los interlocutores. III. La cortesía verbal es una actividad social relacionada con la imagen de las personas. IV. Puede ser una cortesía normativa (saludos y despedidas, agradecimientos, felicitaciones, etc.). V. También puede tratarse de una cortesía estratégica (peticiones, por ejemplo).
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) IV - II - V - I - III & D) III - II - I - IV - V \\
+B) III - V - I - IV - II & E) III - IV - V - I - II \\
+C) I - II - IV - V - III & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 47
+\textbf{47.} I. Se incluye aquí las formas de atacar al hombre de los diferentes seres vivientes. II. Aquí encontramos categorías referidas a los mitos de origen. III. Un primer nivel está constituido por categorías vinculadas a la cosmología. IV. En un segundo nivel, encontramos una clasificación de acuerdo a los modos de locomoción. V. La clasificación asháninka de seres vivientes presenta diferentes niveles de aproximación.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) II - V - III - IV - I & D) V - I - II - III - IV \\
+B) V - III - II - IV - I & E) V - IV - I - III - II \\
+C) II - I - V - III - IV & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 48
+\textbf{48.} I. Estos principios se logran gracias a la intervención de complejos procesos psico-anímicos. II. En la cultura griega de entonces, no se hacían distinciones entre la poesía, la música y la danza como arte unitario. III. La música, es el arte de organizar sensible y lógicamente una combinación coherente de sonidos y silencios. IV. El concepto de música, desde luego, ha ido evolucionando desde su origen en la Antigua Grecia. V. Para generar tanto los sonidos como los silencios, se utiliza los principios fundamentales de la melodía, la armonía y el ritmo.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) II - III - V - IV - I & D) V - I - IV - III - II \\
+B) III - V - I - IV - II & E) I - IV - III - V - II \\
+C) IV - I - III - II - V & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{INFORMACIÓN ELIMINADA}
+
+\vspace{0.25cm}
+
+Elija la alternativa cuya información no forma parte del tema desarrollado en el texto.
+
+\vspace{0.25cm}
+
+% Ejercicio 49
+\textbf{49.} I. El problema técnico que se plantea en una instalación de refrigeración, vale decir, la acción de enfriar en cámaras especiales, es cómo elevar la temperatura del frigorígeno. II. La refrigeración por absorción se funda en un proceso mixto de absorción y evaporación. III. En esta clase de refrigeración, se calienta el frigorígeno para elevar su temperatura. IV. La baja presión necesaria en el evaporador se consigue disolviendo el frigorígeno en un absorbente. V. Posteriormente, el frigorígeno se separa del absorbente en el hervidor o gasificador.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I & D) IV \\
+B) II & E) V \\
+C) III & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{ANTONIMIA CONTEXTUAL}
+
+\vspace{0.25cm}
+
+Elija la alternativa cuya palabra expresa lo contrario del término subrayado.
+
+\vspace{0.25cm}
+
+% Ejercicio 50
+\textbf{50.} Acudió un número \underline{preciso} de personas a esa reunión.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) indeterminado & D) barruntado \\
+B) fijado & E) conjeturado \\
+C) previsto & \\
+\end{tabular}
+\vspace{0.45cm}
+
+
+% Ejercicio 51
+\textbf{51.} Respecto a las características del oligopolio, seleccione la respuesta correcta.
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item La información está en manos de muchos vendedores, por ello hay simetría.
+    \item Pocos vendedores dominan el mercado en cuanto a producción y precios.
+    \item En una situación de oligopolio, el precio es mayor que el monopolio.
+    \item Hay muchos consumidores desorganizados sin poder de mercado.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I y III & D) Solo II y III \\
+B) II y IV & E) Solo I y IV \\
+C) Solo I y II & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 52
+\textbf{52.} Referente al proceso de satisfacción de una necesidad humana, como la alimentación, señale la secuencia correcta de dicho proceso.
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Satisfacción
+    \item Sensación
+    \item Deseo
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I, II, III & D) II, III, I \\
+B) III, I, II & E) I, III, II \\
+C) III, II, I & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 53
+\textbf{53.} Fase del proceso económico que pone en relación estrecha las empresas con las familias.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Producción & D) Circulación \\
+B) Inversión & E) Distribución \\
+C) Consumo & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 54
+\textbf{54.} En cuanto al ciclo presupuestario del sector público, señale la relación correcta.
+
+\vspace{0.15cm}
+\begin{tabular}{@{}p{2.2cm} p{4.2cm}@{}}
+I. Programación & a. Se realizan los gastos de acuerdo a cada presupuesto institucional. \\[3pt]
+II. Formulación & b. Se realiza la medición de los resultados obtenidos, que puede arrojar un superávit fiscal o déficit. \\[3pt]
+III. Aprobación & c. Se compara las necesidades de gasto con la disponibilidad de recursos. \\[3pt]
+IV. Ejecución & d. El proyecto de presupuesto se aprueba por parte del Congreso. \\[3pt]
+V. Evaluación & e. Cada entidad pública solicita un determinado monto de recursos en un pliego presupuestal. \\[3pt]
+\end{tabular}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Id - IIe - IIIa - IVb - Vc & D) Ib - IIa - IIIc - IVd - Ve \\
+B) Ic - IIb - IIIa - IVd - Ve & E) Ie - IIc - IIId - IVa - Vb \\
+C) Ia - IIc - IIIb - IVe - Vd & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 55
+\textbf{55.} La proposición ``Todo lo racional es real y todo lo real es racional'' corresponde a la escuela filosófica
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Dialéctica. & D) Escepticista. \\
+B) Racionalista. & E) Apriorística. \\
+C) Empirista. & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 56
+\textbf{56.} Elija la opción correcta respecto al positivismo de Auguste Comte.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) La ciencia se inicia en lo complejo para llegar a lo simple. \\[3pt]
+B) Las artes y la técnica son parte del conocimiento científico. \\[3pt]
+C) El positivismo aspira a separar lo teórico del sentimiento. \\[3pt]
+D) La ciencia se basa únicamente en lo empírico y verificable. \\[3pt]
+E) La evolución metafísica es estudiada por la dinámica social. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 57
+\textbf{57.} Es el conjunto de estructuras funcionales que permite a los seres vivos adquirir y percibir información del medio interno o externo.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) El estímulo subliminal. \\[3pt]
+B) El umbral absoluto. \\[3pt]
+C) Solo la percepción. \\[3pt]
+D) El proceso cognitivo. \\[3pt]
+E) El sistema sensorial. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 58
+\textbf{58.} ¿Cuál de las alternativas debe insertarse en el siguiente espacio para dar sentido adecuado a la oración?\\
+\textit{That's not \underline{\hspace{1.2cm}}. It is \underline{\hspace{1.2cm}}. Yours is not here.}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) your - my & D) mine - your \\
+B) yours - mine & E) your - mine \\
+C) my - yours & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% Ejercicio 59
+\textbf{59.} Indique la alternativa que debe insertarse en el siguiente espacio para dar sentido adecuado a la oración.\\
+\textit{Alison doesn't mind \underline{\hspace{1.8cm}} early.}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) getting up & D) get up \\
+B) to getting up & E) gets up \\
+C) to get up & \\
+\end{tabular}
+\vspace{0.45cm}
+
+
+% Ejercicio 60
+\textbf{60.} Elija la alternativa correcta que se debe incluir en el siguiente espacio para que la oración tenga sentido completo según el contexto.\\
+\textit{My \underline{\hspace{1.8cm}} is beautiful.}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) parent's yard & D) parents yard \\
+B) parent yard & E) parents' yard \\
+C) parents's yard & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\end{document}
+
+\end{document}
+
+
+\end{document}

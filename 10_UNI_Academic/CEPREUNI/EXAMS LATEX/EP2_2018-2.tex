@@ -1,0 +1,1355 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{babel, decorations.pathmorphing} % Prevents '>' conflict between Spanish babel and TikZ arrows
+\usepackage{enumitem}
+
+% High-fidelity CEPRE-UNI margins
+\geometry{top=2.0cm, bottom=2.5cm, left=2.0cm, right=2.0cm, columnsep=1.2cm, footskip=1.0cm}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.2}
+
+% Authentic CEPRE-UNI Footer with Horizontal Rule and Boxed Page Number
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.8pt}
+\fancyfoot[L]{\textit{\small 2do. Examen Parcial CEPRE-UNI 2018-2}}
+\fancyfoot[R]{\fbox{\makebox[0.55cm][c]{\textbf{\thepage}}}}
+
+\begin{document}
+\setcounter{page}{1}
+
+\begin{center}
+    \textbf{\large FÍSICA}
+\end{center}
+\vspace{0.2cm}
+
+% EXERCISE 01
+\noindent\begin{minipage}{\linewidth}
+\textbf{01.} Un bloque de $10\text{ kg}$ de masa se eleva por el plano inclinado debido a la fuerza $\vec{F}$. El resorte está fijo en $O$ y al extremo del bloque. Si el coeficiente de rozamiento cinético es $0,5$ y la constante elástica del resorte es $2000\text{ N/m}$, halle aproximadamente el trabajo realizado por el peso del bloque cuando se desplace $10\text{ m}$ (en J). ($g = 9,81\text{ m/s}^2$)
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Plano inclinado 37°
+    \draw[thick] (0,0) -- (5.5,0);
+    \draw[thick] (0,0) -- (4.8,3.6);
+    \draw[thick] (0,0) -- (0,2.5);
+    \draw (0.8,0) arc (0:36.87:0.8);
+    \node at (1.15,0.35) {\footnotesize $37^\circ$};
+    
+    % Punto O
+    \fill (0,1.7) circle (2pt);
+    \node[left] at (0,1.7) {\footnotesize $O$};
+    
+    % Bloque en posicion inicial
+    \begin{scope}[shift={(1.2,0.9)}, rotate=36.87]
+        \draw[thick, fill=gray!15] (0,0) rectangle (0.9,0.55);
+        \draw[->, thick] (0.9,0.27) -- (1.7,0.27) node[above] {\footnotesize $\vec{F}$};
+    \end{scope}
+    
+    % Resorte inicial
+    \draw[decorate, decoration={coil, aspect=0.4, segment length=3.5pt, amplitude=2.5pt}] (0,1.7) -- (1.2,1.15);
+    
+    % Bloque en posicion final
+    \begin{scope}[shift={(3.6,2.7)}, rotate=36.87]
+        \draw[thick, dashed, fill=gray!10] (0,0) rectangle (0.9,0.55);
+        \draw[->, thick] (0.9,0.27) -- (1.7,0.27) node[above] {\footnotesize $\vec{F}$};
+    \end{scope}
+    
+    % Resorte final
+    \draw[decorate, decoration={coil, aspect=0.4, segment length=4pt, amplitude=2.5pt}] (0,1.7) -- (3.6,2.95);
+    
+    % Cota 10 m
+    \draw[thin] (1.65,0.6) -- (1.85,0.35);
+    \draw[thin] (4.05,2.4) -- (4.25,2.15);
+    \draw[<->] (1.75,0.47) -- (4.15,2.27) node[midway, below right, inner sep=1pt] {\footnotesize $10\text{ m}$};
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-589$ & D) $589$ \\
+B) $-300$ & E) $689$ \\
+C) $300$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 02
+\noindent\begin{minipage}{\linewidth}
+\textbf{02.} Un cuerpo de $2\text{ kg}$ de masa, se deja caer desde el punto $A$ por una rampa en forma cilíndrica de radio $R = 5\text{ m}$. Si en $B$ la rapidez del cuerpo es $9\text{ m/s}$, determine aproximadamente la fuerza promedio de rozamiento (en N) que actúa sobre el cuerpo durante su descenso, ($g = 9,81\text{ m/s}^2$).
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Centro O y radios
+    \coordinate (O) at (3,3);
+    \coordinate (A) at (0,3);
+    \coordinate (B) at (3,0);
+    
+    % Cuarto de circunferencia
+    \draw[thick] (A) arc (180:270:3);
+    \draw[dashed] (A) -- (O) node[midway, above] {\footnotesize $R$} -- (B) node[midway, right] {\footnotesize $R$};
+    
+    % Puntos
+    \fill (O) circle (1.5pt) node[right] {\footnotesize $O$};
+    \node[left] at (-0.15,3) {\footnotesize $A$};
+    \node[below] at (3,-0.15) {\footnotesize $B$};
+    
+    % Bloque en A
+    \draw[thick, fill=gray!20] (0,2.85) rectangle (0.35,3.15);
+    
+    % Bloque en B y vector velocidad
+    \draw[thick, fill=gray!20] (2.85,0) rectangle (3.15,0.35);
+    \draw[->, thick] (3.15,0.17) -- (3.9,0.17) node[right] {\footnotesize $v$};
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1,51$ & D) $5,25$ \\
+B) $2,18$ & E) $6,87$ \\
+C) $3,41$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 03
+\noindent\begin{minipage}{\linewidth}
+\textbf{03.} Una pelota de $0,06\text{ kg}$ de masa se mueve con una velocidad $\vec{v}_1 = 10\,\hat{i}\text{ m/s}$, impacta con una pared vertical y rebota con una velocidad $\vec{v}_2 = -8\,\hat{i}\text{ m/s}$. Determine la fuerza media (en N) que la pelota ejerce sobre la pared. El contacto entre la pared y la pelota dura $0,003\text{ s}$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-360\,\hat{i}$ & D) $40\,\hat{i}$ \\
+B) $-40\,\hat{i}$ & E) $360\,\hat{i}$ \\
+C) $20\,\hat{i}$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 04
+\noindent\begin{minipage}{\linewidth}
+\textbf{04.} Una partícula efectúa un movimiento armónico simple (MAS) en el eje $X$ con amplitud de $10\text{ cm}$. Calcule aproximadamente a qué distancia (en cm) de su posición de equilibrio se encuentra la partícula cuando su energía cinética y su energía potencial son iguales.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $2,5$ & D) $7,1$ \\
+B) $3,5$ & E) $10,2$ \\
+C) $5,2$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 05
+\noindent\begin{minipage}{\linewidth}
+\textbf{05.} Una onda mecánica formada en una cuerda tiene una tensión de $3\text{ N}$ y un período de $0,2\text{ s}$. Calcule qué tensión (en N) debe de aplicarse para que el período sea de $0,4\text{ s}$ manteniendo la longitud de onda constante.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,25$ & D) $1,15$ \\
+B) $0,55$ & E) $1,25$ \\
+C) $0,75$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 06
+\noindent\begin{minipage}{\linewidth}
+\textbf{06.} Una prensa hidráulica permite obtener una fuerza equivalente al peso de un cuerpo de $1000\text{ kg}$ de masa colocando en el émbolo de menor tamaño de $100\text{ cm}^2$ de sección un cuerpo de $10\text{ kg}$ de masa. Calcule la sección (en $\text{m}^2$) del émbolo mayor.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $10^{-4}$ & D) $10^{2}$ \\
+B) $10^{-2}$ & E) $10^{4}$ \\
+C) $1$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\begin{center}
+    \textbf{\large QUÍMICA}
+\end{center}
+\vspace{0.2cm}
+
+% EXERCISE 07
+\noindent\begin{minipage}{\linewidth}
+\textbf{07.} Con relación al enlace sigma y al enlace pi, señale la alternativa que presenta la secuencia correcta, después de determinar si la proposición es verdadera (V) o falsa (F).
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item El enlace sigma se forma por solapamiento frontal de los orbitales, y el enlace pi por solapamiento lateral.
+    \item En el enlace sigma la máxima densidad electrónica se encuentra entre los dos núcleos enlazados.
+    \item El enlace triple está constituido por un enlace sigma y dos enlaces pi.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V V V & D) F V V \\
+B) V V F & E) F F F \\
+C) V F V & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 08
+\noindent\begin{minipage}{\linewidth}
+\textbf{08.} ¿Cuáles de las siguientes moléculas son polares?
+
+\begin{center}
+\begin{tikzpicture}[scale=0.82, every node/.style={inner sep=1.5pt}]
+    % --- CO2 ---
+    \node (C) at (0,0) {$\text{C}$};
+    \node (O1) at (-0.95,0) {$\text{O}$};
+    \node (O2) at (0.95,0) {$\text{O}$};
+    \draw[double, double distance=2pt] (O1) -- (C);
+    \draw[double, double distance=2pt] (C) -- (O2);
+    % Lone pairs on O1 and O2
+    \fill (-0.95,0.28) circle (1pt) (-0.82,0.28) circle (1pt);
+    \fill (-0.95,-0.28) circle (1pt) (-0.82,-0.28) circle (1pt);
+    \fill (0.95,0.28) circle (1pt) (0.82,0.28) circle (1pt);
+    \fill (0.95,-0.28) circle (1pt) (0.82,-0.28) circle (1pt);
+    \node at (0,-1.1) {\footnotesize $\text{CO}_2$};
+
+    % --- BF3 ---
+    \node (B) at (3.0,0.05) {$\text{B}$};
+    \node (Ftop) at (3.0,0.95) {$\text{F}$};
+    \node (Fbl) at (2.15,-0.55) {$\text{F}$};
+    \node (Fbr) at (3.85,-0.55) {$\text{F}$};
+    \draw (B) -- (Ftop);
+    \draw (B) -- (Fbl);
+    \draw (B) -- (Fbr);
+    % Lone pairs on Ftop
+    \fill (2.93,1.22) circle (1pt) (3.07,1.22) circle (1pt);
+    \fill (2.73,0.88) circle (1pt) (2.73,1.02) circle (1pt);
+    \fill (3.27,0.88) circle (1pt) (3.27,1.02) circle (1pt);
+    % Lone pairs on Fbl
+    \fill (1.88,-0.48) circle (1pt) (1.88,-0.62) circle (1pt);
+    \fill (2.08,-0.82) circle (1pt) (2.22,-0.82) circle (1pt);
+    \fill (2.08,-0.28) circle (1pt) (2.22,-0.28) circle (1pt);
+    % Lone pairs on Fbr
+    \fill (4.12,-0.48) circle (1pt) (4.12,-0.62) circle (1pt);
+    \fill (3.78,-0.82) circle (1pt) (3.92,-0.82) circle (1pt);
+    \fill (3.78,-0.28) circle (1pt) (3.92,-0.28) circle (1pt);
+    \node at (3.0,-1.1) {\footnotesize $\text{BF}_3$};
+
+    % --- NH3 ---
+    \node (N) at (5.8,0.35) {$\text{N}$};
+    \node (Hl) at (5.1,-0.35) {$\text{H}$};
+    \node (Hm) at (5.8,-0.55) {$\text{H}$};
+    \node (Hr) at (6.5,-0.35) {$\text{H}$};
+    \draw (N) -- (Hl);
+    \draw (N) -- (Hm);
+    \draw (N) -- (Hr);
+    % Lone pair on N
+    \fill (5.73,0.63) circle (1pt) (5.87,0.63) circle (1pt);
+    \node at (5.8,-1.1) {\footnotesize $\text{NH}_3$};
+\end{tikzpicture}
+\end{center}
+
+Electronegatividades: $\text{B}=2,0$; $\text{H}=2,1$; $\text{C}=2,5$; $\text{N}=3,0$; $\text{O}=3,5$; $\text{F}=4,0$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo $\text{CO}_2$ & D) $\text{CO}_2$ y $\text{NH}_3$ \\
+B) Solo $\text{BF}_3$ & E) $\text{BF}_3$ y $\text{CO}_2$ \\
+C) Solo $\text{NH}_3$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+% EXERCISE 09
+\noindent\begin{minipage}{\linewidth}
+\textbf{09.} Considerando la siguiente estructura química:
+
+\begin{center}
+\begin{tikzpicture}[scale=0.88, every node/.style={inner sep=1.5pt}]
+    % Central P
+    \node (P) at (0,0) {$\text{P}$};
+    
+    % Top =O (double bond)
+    \node (Otop) at (0,1.15) {$\text{O}$};
+    \draw[double, double distance=2.2pt] (P) -- (Otop);
+    
+    % Front-left: solid wedge to O, line to H
+    \node (Oleft) at (-1.05,-0.45) {$\text{O}$};
+    \node (Hleft) at (-1.95,-0.05) {$\text{H}$};
+    \fill[black] (-0.18,-0.06) -- (-0.88,-0.26) -- (-0.76,-0.46) -- cycle;
+    \draw (Oleft) -- (Hleft);
+    
+    % Back-right: dashed wedge to O, line to H
+    \node (Oright) at (1.05,0.22) {$\text{O}$};
+    \node (Hright) at (1.95,0.62) {$\text{H}$};
+    \draw[line width=0.6pt] (0.24,0.05) -- (0.24,0.08);
+    \draw[line width=0.6pt] (0.38,0.06) -- (0.38,0.14);
+    \draw[line width=0.6pt] (0.52,0.07) -- (0.52,0.20);
+    \draw[line width=0.6pt] (0.66,0.08) -- (0.66,0.26);
+    \draw[line width=0.6pt] (0.80,0.09) -- (0.80,0.32);
+    \draw (Oright) -- (Hright);
+    
+    % Bottom-right: single bond to O, horizontal bond to H
+    \node (Obot) at (0.38,-1.05) {$\text{O}$};
+    \node (Hbot) at (1.45,-1.05) {$\text{H}$};
+    \draw (P) -- (Obot);
+    \draw (Obot) -- (Hbot);
+\end{tikzpicture}
+\end{center}
+
+El nombre del compuesto representado es:
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Peróxido de fósforo \\[3pt]
+B) Hidrácido fosforoso \\[3pt]
+C) Hidróxido de fósforo \\[3pt]
+D) Ácido ortofosfórico \\[3pt]
+E) Óxido hidrofosfórico \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+% EXERCISE 10
+\noindent\begin{minipage}{\linewidth}
+\textbf{10.} La detonación de la nitroglicerina ocurre mediante la siguiente reacción:
+\[
+4\,\text{C}_3\text{H}_5\text{N}_3\text{O}_{9(\ell)} \longrightarrow 12\,\text{CO}_{2(g)} + \text{O}_{2(g)} + 10\,\text{H}_2\text{O}_{(g)}
+\]
+Si se detona $5\text{ mL}$ de nitroglicerina ($\text{densidad} = 1,592\text{ g/mL}$), ¿cuántos gramos de $\text{O}_2$ se producirán? Considerar una eficiencia del proceso de $82\%$.
+
+Datos: Masa atómica $\text{H}=1$; $\text{C}=12$; $\text{N}=14$; $\text{O}=16$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,05$ & D) $0,34$ \\
+B) $0,23$ & E) $7,96$ \\
+C) $0,28$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 11
+\noindent\begin{minipage}{\linewidth}
+\textbf{11.} Basado en la siguiente información:
+
+\begin{center}
+\begin{tabular}{|l|c|c|}
+\hline
+\textbf{Sustancia} & \begin{tabular}[c]{@{}c@{}}Punto de\\fusión ($^\circ\text{C}$)\end{tabular} & \begin{tabular}[c]{@{}c@{}}Punto de\\ebullición ($^\circ\text{C}$)\end{tabular} \\ \hline
+Hexano & $-95,0$ & $69,0$ \\ \hline
+Bromo  & $-7,2$  & $59,0$ \\ \hline
+\end{tabular}
+\end{center}
+
+Al respecto, ¿cuál de las siguientes proposiciones son correctas?
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item A $-70\ ^\circ\text{C}$ solo el bromo es sólido.
+    \item A $25\ ^\circ\text{C}$ ambas sustancias son líquidas.
+    \item A $70\ ^\circ\text{C}$ solo, el hexano es gaseoso.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) I y III \\
+B) Solo II & E) I, II y III \\
+C) Solo III & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 12
+\noindent\begin{minipage}{\linewidth}
+\textbf{12.} Cuando el ácido acético, $\text{CH}_3\text{COOH}$, reacciona con el carbonato de calcio, $\text{CaCO}_3$, se libera dióxido de carbono gaseoso, $\text{CO}_{2(g)}$, según la reacción (sin balancear):
+\[
+\text{CaCO}_{3(s)} + \text{CH}_3\text{COOH}_{(\ell)} \longrightarrow \text{CO}_{2(g)} + \text{Ca(OOCCH}_3)_{2(ac)} + \text{H}_2\text{O}_{(\ell)}
+\]
+¿Qué masa de $\text{CaCO}_3$, expresado en gramos, se necesitarán para obtener $3\text{ cm}^3$ de $\text{CO}_{2(g)}$, a $60^\circ\text{C}$ y $2\text{ atm}$?
+
+Datos:\\
+Masa molar ($\text{g/mol}$): $\text{CO}_2 = 44$; $\text{CaCO}_3 = 100$\\
+Constante universal de los gases $= R = 0,082\,\dfrac{\text{atm}\times\text{L}}{\text{mol}\times\text{K}}$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $2,19 \times 10^{-2}$ & D) $7,76 \times 10^{-2}$ \\
+B) $4,38 \times 10^{-2}$ & E) $9,66 \times 10^{-2}$ \\
+C) $6,57 \times 10^{-2}$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\begin{center}
+    \textbf{\large MATEMÁTICA}
+\end{center}
+\vspace{0.2cm}
+
+% EXERCISE 13
+\noindent\begin{minipage}{\linewidth}
+\textbf{13.} Un lingote de plata y cobre de ley $0.81$ pesa $13\text{ kg}$; otro compuesto de los mismos metales pesa $9\text{ kg}$ y su ley es de $0.91$. Calcule el valor de $x$ de modo que si se le quita $x\text{ kg}$ a cada lingote la mezcla fundida resulte con una aleación de $0,835$ de ley.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $5$ & D) $8$ \\
+B) $6$ & E) $9$ \\
+C) $7$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 14
+\noindent\begin{minipage}{\linewidth}
+\textbf{14.} El siguiente gráfico muestra la distribución de ingresos (en soles) correspondiente a las $600$ familias de una pequeña ciudad de Ayacucho.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.72]
+    % Axes
+    \draw[->, thick] (0,0) -- (6.3,0) node[below right, align=center] {\scriptsize INGRESOS\\[-2pt]\scriptsize (Soles)};
+    \draw[->, thick] (0.5,0) -- (0.5,4.3) node[above left] {\footnotesize $h_i$};
+    
+    % Y-axis ticks and labels
+    \foreach \y/\lbl in {0.6/$0{,}05$, 1.2/$a$, 1.9/$0{,}125$, 2.8/$0{,}225$, 3.7/$5a$} {
+        \draw (0.42,\y) -- (0.58,\y);
+        \node[left] at (0.42,\y) {\scriptsize \lbl};
+    }
+    
+    % Dashed horizontal reference lines
+    \draw[dashed, gray!70] (0.5,0.6) -- (5.5,0.6);
+    \draw[dashed, gray!70] (0.5,1.2) -- (1.0,1.2);
+    \draw[dashed, gray!70] (0.5,1.9) -- (1.9,1.9);
+    \draw[dashed, gray!70] (0.5,2.8) -- (3.7,2.8);
+    \draw[dashed, gray!70] (0.5,3.7) -- (2.8,3.7);
+    
+    % Histogram bars
+    \draw[thick] (1.0,0) rectangle (1.9,1.2);
+    \draw[thick] (1.9,0) rectangle (2.8,1.9);
+    \draw[thick] (2.8,0) rectangle (3.7,3.7);
+    \draw[thick] (3.7,0) rectangle (4.6,2.8);
+    \draw[thick] (4.6,0) rectangle (5.5,0.6);
+    
+    % X-axis labels
+    \foreach \x/\lbl in {1.0/200, 1.9/250, 2.8/300, 3.7/350, 4.6/400, 5.5/450} {
+        \node[below] at (\x,-0.05) {\scriptsize \lbl};
+    }
+\end{tikzpicture}
+\end{center}
+
+Calcule el ingreso promedio de las familias que perciben entre $250$ y $400$ soles.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $335,11$ & D) $336,61$ \\
+B) $335,61$ & E) $337,11$ \\
+C) $336,11$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 15
+\noindent\begin{minipage}{\linewidth}
+\textbf{15.} En una urna se tienen bolas numeradas del $1$ al $15$. Si se extrae una bola al azar, determine la probabilidad de que sea mayor que $6$ y menor que $12$, sabiendo que la bola extraída es par.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{2}{15}$ & D) $\dfrac{4}{5}$ \\[8pt]
+B) $\dfrac{2}{5}$ & E) $1$ \\[8pt]
+C) $\dfrac{7}{15}$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 16
+\noindent\begin{minipage}{\linewidth}
+\textbf{16.} Se mezclan $4$ clases de vino de $600$, $700$, $800$ y $900$ soles el litro respectivamente, de tal modo que si se vendiera a $900$ soles el litro se ganaría el $25\%$. Determine el volumen del primero, sabiendo que el volumen del primero es al segundo como $6$ es a $5$, y el volumen del segundo es al tercero como $10$ es a $9$ y además el volumen del cuarto es de $92$ litros.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $108$ & D) $180$ \\
+B) $150$ & E) $216$ \\
+C) $162$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 17
+\noindent\begin{minipage}{\linewidth}
+\textbf{17.} Indique la secuencia correcta después de determinar la verdad (V) o falsedad (F) de las siguientes proposiciones:
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Una variable (o variable estadística) se clasifica únicamente en variables discretas o continuas.
+    \item La suma de frecuencias absolutas de un conjunto de $N$ datos es siempre igual a $1$.
+    \item Sean $x_1, x_2, \dots, x_n$ datos cuantitativos y $\bar{x}$ su media, entonces su varianza está dada por $\dfrac{1}{n}\displaystyle\sum_{i=1}^{n}|x_i - \bar{x}|$.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V V V & D) F V F \\
+B) V F V & E) F F F \\
+C) F V V & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 18
+\noindent\begin{minipage}{\linewidth}
+\textbf{18.} Se dispone de $7$ congresistas, dos de los cuales son hermanos, para formar una comisión de $3$ congresistas. Calcule la probabilidad que los hermanos congresistas no estén juntos en la comisión.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{2}{7}$ & D) $\dfrac{5}{7}$ \\[8pt]
+B) $\dfrac{3}{7}$ & E) $\dfrac{6}{7}$ \\[8pt]
+C) $\dfrac{4}{7}$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 19
+\noindent\begin{minipage}{\linewidth}
+\textbf{19.} Si el punto $(2\,;\,9)$ está en la gráfica de la función polinomial $f(x) = kx^3 + x^2 - kx - 1$. Determine todas las raíces de $f(x)$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-1$ y $1$ doble & D) $-2$ y $-\dfrac{1}{2}$ doble \\[8pt]
+B) $-2$ y $-1$ doble & E) $1$ y $-1$ doble \\[8pt]
+C) $\dfrac{1}{2}$ y $-1$ doble & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 20
+\noindent\begin{minipage}{\linewidth}
+\textbf{20.} Se tiene la función
+\[
+f: A \to \mathbb{R}, \quad f(x) = \dfrac{3^x + 3^{-x}}{3^x - 3^{-x}}
+\]
+donde $A$ es el mayor dominio posible para $f$. Determine $A \cap \operatorname{Rang}(f)$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{5cm} p{2.9cm}}
+A) $\langle -\infty, 0 \rangle \cup \langle 0, +\infty \rangle$ \\[4pt]
+B) $\langle -\infty, -1 \rangle \cup \langle 1, +\infty \rangle$ \\[4pt]
+C) $\langle -\infty, -1 \rangle \cup [1, +\infty \rangle$ \\[4pt]
+D) $\langle 1, +\infty \rangle$ \\[4pt]
+E) $\langle -\infty, -1 \rangle$ \\[4pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 21
+\noindent\begin{minipage}{\linewidth}
+\textbf{21.} Sean $P_1, P_2, Q, C, R$ polinomios reales tales que
+\[
+\begin{aligned}
+P_1(x) &= C(x)Q(x) + R(x), \\
+P_2(x) &= R(x)Q(x) + C(x),
+\end{aligned}
+\]
+con $Q^2(x) \neq 1$ para todo $x \in \mathbb{R}$. Calcule $\dfrac{C(x)}{R(x)}$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A)  $\dfrac{P_1(x)Q(x) + P_2(x)}{P_2(x)Q(x) + P_1(x)}$ \\[12pt] 
+B)  $\dfrac{P_1(x)Q(x) + P_1(x)}{P_1(x)Q(x) + P_2(x)}$ \\[12pt] 
+C)  $1$ \\[12pt] 
+D) $\dfrac{P_2(x)Q(x) - P_1(x)}{P_1(x)Q(x) + P_2(x)}$ \\[12pt] 
+E) $\dfrac{P_1(x)Q(x) - P_2(x)}{P_2(x)Q(x) - P_1(x)}$ \\[12pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 22
+\noindent\begin{minipage}{\linewidth}
+\textbf{22.} Dada la función definida por $f(x) = x^3$, y si $g = \sqrt{f} - \sqrt{-f}$. Señale la alternativa correcta, luego de determinar si la proposición es verdadera (V) o falsa (F).
+\begin{enumerate}[label=\Roman*), leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item $\text{Dominio de } g = \{0\} \ \wedge \ g(0) = 0$.
+    \item $g(x) = 0 \quad \forall x \in \mathbb{R}$.
+    \item La gráfica de $g$ es el conjunto $\{(0, 0)\}$.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V V V & D) V F F \\
+B) V F V & E) F V F \\
+C) F F V & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 23
+\noindent\begin{minipage}{\linewidth}
+\textbf{23.} Sea $f: [-1, 3] \to \mathbb{R}$ una función definida por: $f(x) = |2x| - x + 1$. Determine el rango de la función.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\langle 1, 4 \rangle$ & D) $[1, 4]$ \\
+B) $\langle 1, 4]$ & E) $\langle -2, 4]$ \\
+C) $[1, 4\rangle$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 24
+\noindent\begin{minipage}{\linewidth}
+\textbf{24.} Sea $f: [-1\,;\,1\rangle \to \langle -\infty, 1 \rangle$ una función definida mediante $f(x) = \dfrac{x + 1}{x - 1}$. Entonces podemos decir que $f$:
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) No es inyectiva y $\operatorname{Rang}(f) = \langle -\infty, 0]$. \\[3pt]
+B) Es inyectiva y $\operatorname{Rang}(f) = \langle -\infty, 1\rangle$. \\[3pt]
+C) Es inyectiva y $\operatorname{Rang}(f) = \langle -\infty, 0]$. \\[3pt]
+D) No es inyectiva ni sobreyectiva. \\[3pt]
+E) Es biyectiva. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+% EXERCISE 25
+\noindent\begin{minipage}{\linewidth}
+\textbf{25.} En la figura $ANPQ$ es un paralelogramo, $m\sphericalangle BAN = m\sphericalangle NCQ$ y el área de la región triangular $ANQ$ es $2\text{ m}^2$. Calcular el área de la región triangular sombreada $BCN$.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.72]
+    % Coordinates
+    \coordinate (B) at (0,3.6);
+    \coordinate (N) at (1.5,3.6);
+    \coordinate (P) at (4.8,3.6);
+    \coordinate (A) at (0,1.2);
+    \coordinate (Q) at (3.3,1.2);
+    \coordinate (C) at (1.8,0);
+
+    % Shaded triangle BCN
+    \fill[gray!45] (B) -- (C) -- (N) -- cycle;
+
+    % Main lines
+    \draw[thick] (B) -- (P) -- (Q) -- (A) -- cycle;
+    \draw[thick] (A) -- (N) -- (Q);
+    \draw[thick] (B) -- (C) -- (N);
+    \draw[thick] (Q) -- (C);
+
+    % Vertex labels
+    \node[above left] at (B) {\footnotesize $B$};
+    \node[above] at (N) {\footnotesize $N$};
+    \node[above right] at (P) {\footnotesize $P$};
+    \node[left] at (A) {\footnotesize $A$};
+    \node[right] at (Q) {\footnotesize $Q$};
+    \node[below] at (C) {\footnotesize $C$};
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $2.5\text{ m}^2$ & D) $2\text{ m}^2$ \\
+B) $3.5\text{ m}^2$ & E) $4\text{ m}^2$ \\
+C) $3\text{ m}^2$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 26
+\noindent\begin{minipage}{\linewidth}
+\textbf{26.} Dado un triángulo $ABC$ donde $AB = 5\text{ m}$, $BC = 12\text{ m}$ y $AC = 13\text{ m}$. Calcule la suma de las longitudes (en m) de las circunferencias inscrita y circunscrita al triángulo dado.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $15\pi$ & D) $18\pi$ \\
+B) $16\pi$ & E) $19\pi$ \\
+C) $17\pi$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 27
+\noindent\begin{minipage}{\linewidth}
+\textbf{27.} En la figura mostrada $AB = 5\text{ cm}$, $AC = 8\text{ cm}$. Calcule $CD$ (en cm) siendo $O$ el centro de la circunferencia.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.82]
+    % Circle center O and radius R
+    \coordinate (O) at (0,0);
+    \def\R{2.2}
+    \draw[thick] (O) circle (\R);
+
+    % Points C, D, A, B matching exact proportions
+    % OC = 1.25 vertically up, CD = sqrt(2.2^2 - 1.25^2) = 1.81 horizontally right
+    \coordinate (C) at (0,1.25);
+    \coordinate (D) at (1.81,1.25);
+    % A on lower-left circumference such that chord AC passes close to O
+    \coordinate (A) at (-1.92,-1.07);
+    % B on AC at 5/8 of the way from A to C
+    \coordinate (B) at (-0.72,0.38);
+
+    % Segments
+    \draw[thick] (A) -- (C) -- (D);
+    \draw[thick] (B) -- (O) -- (C);
+
+    % Right angle symbol at C (between OC and CD)
+    \draw (0,0.97) -- (0.28,0.97) -- (0.28,1.25);
+
+    % Points (dots)
+    \fill (O) circle (1.6pt);
+    \fill (A) circle (1.3pt);
+    \fill (B) circle (1.3pt);
+    \fill (C) circle (1.3pt);
+    \fill (D) circle (1.3pt);
+
+    % Labels
+    \node[below] at (O) {\footnotesize $O$};
+    \node[left] at (A) {\footnotesize $A$};
+    \node[above left, inner sep=1.5pt] at (B) {\footnotesize $B$};
+    \node[above] at (C) {\footnotesize $C$};
+    \node[right] at (D) {\footnotesize $D$};
+    \node[above] at (0.90,1.25) {\footnotesize $x$};
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1$ & D) $4$ \\
+B) $2$ & E) $5$ \\
+C) $3$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+
+% EXERCISE 28
+\noindent\begin{minipage}{\linewidth}
+\textbf{28.} En la figura se muestra un trapecio rectángulo, en cuyo interior se ubica un punto $Q$, de modo que
+\[
+(BQ)^2 - (QC)^2 = 20\text{ cm}^2 \quad \text{y} \quad (AQ)^2 - (QD)^2 = 8\text{ cm}^2.
+\]
+Sabiendo que $AD = 2(BC)$, calcule $BC$ en cm.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.72]
+    % Coordinates
+    \coordinate (A) at (0,0);
+    \coordinate (B) at (0,2.8);
+    \coordinate (C) at (2.8,2.8);
+    \coordinate (D) at (5.6,0);
+    \coordinate (Q) at (2.9,1.3);
+
+    % Trapezoid sides
+    \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+    % Interior segments to Q
+    \draw[thick] (A) -- (Q);
+    \draw[thick] (B) -- (Q);
+    \draw[thick] (C) -- (Q);
+    \draw[thick] (D) -- (Q);
+
+    % Right angles at A and B
+    \draw (0,0.3) -- (0.3,0.3) -- (0.3,0);
+    \draw (0,2.5) -- (0.3,2.5) -- (0.3,2.8);
+
+    % Labels
+    \node[left] at (A) {\footnotesize $A$};
+    \node[left] at (B) {\footnotesize $B$};
+    \node[above] at (C) {\footnotesize $C$};
+    \node[right] at (D) {\footnotesize $D$};
+    \node[below] at (Q) {\footnotesize $Q$};
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1$ & D) $4$ \\
+B) $2$ & E) $5$ \\
+C) $3$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 29
+\noindent\begin{minipage}{\linewidth}
+\textbf{29.} Simplificando la expresión:
+\[
+\dfrac{\cos(t) + \cos(4t) + \cos(7t)}{\operatorname{sen}(t) + \operatorname{sen}(4t) + \operatorname{sen}(7t)}
+\]
+obtenemos:
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\cot(2t)$ & D) $\tan(4t)$ \\
+B) $\tan(3t)$ & E) $\cot(4t)$ \\
+C) $\cot(3t)$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 30
+\noindent\begin{minipage}{\linewidth}
+\textbf{30.} Determine el valor exacto de
+\[
+E = \operatorname{sen} 42^\circ \operatorname{sen} 78^\circ - \operatorname{sen} 48^\circ \operatorname{sen} 12^\circ.
+\]
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-\dfrac{1}{2}$ & D) $\dfrac{1}{2}$ \\[10pt]
+B) $0$ & E) $1$ \\[8pt]
+C) $\dfrac{1}{4}$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 31
+\noindent\begin{minipage}{\linewidth}
+\textbf{31.} Indique la secuencia correcta después de determinar si la proposición es verdadera (V) o falsa (F) de la función cosecante ($\csc(x)$) se afirma
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Es una función par.
+    \item Su período es $2\pi$.
+    \item Su rango es $\mathbb{R} - \langle -1, 1 \rangle$.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V V V & D) F F V \\
+B) V F V & E) F V F \\
+C) F V V & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 32
+\noindent\begin{minipage}{\linewidth}
+\textbf{32.} Determine la amplitud, período y desfasamiento de la función trigonométrica generalizada.
+\[
+f(x) = 2\cos(3x) - 2\operatorname{sen}(3x)
+\]
+Dar como respuesta el producto de la amplitud y el período.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{2\sqrt{2}}{3}\pi$ & D) $\dfrac{\sqrt{2}}{3}\pi$ \\[10pt]
+B) $2\sqrt{2}\pi$ & E) $3\sqrt{2}\pi$ \\[8pt]
+C) $\dfrac{4\sqrt{2}}{3}\pi$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\begin{center}
+    \textbf{\large RAZONAMIENTO VERBAL}
+\end{center}
+\vspace{0.2cm}
+
+\textbf{DEFINICIONES}
+\vspace{0.25cm}
+
+Elija la opción que se ajusta a la siguiente definición
+
+% EXERCISE 33
+\noindent\begin{minipage}{\linewidth}
+\textbf{33.} \underline{\hspace{2.2cm}} : Obstáculo, embarazo, estorbo, impedimento.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Óbice & D) Oclusión \\
+B) Enigma & E) Confusión \\
+C) Caos & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\textbf{ANALOGÍAS}
+\vspace{0.25cm}
+
+Tomando como referencia la base escrita en mayúscula, elija la opción que presenta una relación análoga
+\vspace{0.25cm}
+
+% EXERCISE 34
+\noindent\begin{minipage}{\linewidth}
+\textbf{34.} DISIPACIÓN : GASTAR
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Eficiencia : trabajar \\[3pt]
+B) Dispendio : dilapidar \\[3pt]
+C) Apetito : deglutir \\[3pt]
+D) Tempestad : granizar \\[3pt]
+E) Negligencia : actuar \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\textbf{PRECISIÓN LÉXICA EN CONTEXTO}
+\vspace{0.25cm}
+
+Elija la alternativa que, al sustituir la palabra subrayada, precise mejor el sentido del enunciado.
+\vspace{0.25cm}
+
+% EXERCISE 35
+\noindent\begin{minipage}{\linewidth}
+\textbf{35.} Según los especialistas, tomar drogas \underline{tiene} consecuencias funestas para los jóvenes.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) repercute & D) conlleva \\
+B) mantiene & E) comprende \\
+C) detenta & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\textbf{ANTONIMIA CONTEXTUAL}
+\vspace{0.25cm}
+
+Elija la opción que, al sustituir las palabras subrayadas, cambie la oración al sentido opuesto del significado que posee.
+\vspace{0.25cm}
+
+% EXERCISE 36
+\noindent\begin{minipage}{\linewidth}
+\textbf{36.} Se dice que su actitud \underline{diligente} fue la razón de que los proyectos se \underline{realizaran}.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) torpe - demoraran \\[3pt]
+B) incompetente - truncaran \\[3pt]
+C) solícito - efectuaran \\[3pt]
+D) parsimonioso - aplazaran \\[3pt]
+E) arrogante - postergaran \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\textbf{CONECTORES LÓGICO-TEXTUALES}
+\vspace{0.25cm}
+
+Elija la opción que, al insertarse en los espacios, cohesione adecuadamente los elementos del texto.
+\vspace{0.25cm}
+
+% EXERCISE 37
+\noindent\begin{minipage}{\linewidth}
+\textbf{37.} \underline{\hspace{1.8cm}} practicas, al menos, un deporte en algún momento durante el día, \underline{\hspace{1.8cm}} muchas personas; \underline{\hspace{1.8cm}}, te mantendrás en forma.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Si - igual que - entonces \\[3pt]
+B) Aunque - como - pues \\[3pt]
+C) Puesto que - esto es - pero \\[3pt]
+D) Si bien - también - puesto que \\[3pt]
+E) Dado que - incluso - por eso \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\textbf{INFORMACIÓN ELIMINADA}
+\vspace{0.25cm}
+
+Elija la alternativa que no corresponde al tema desarrollado en el texto.
+\vspace{0.25cm}
+
+% EXERCISE 38
+\noindent\begin{minipage}{\linewidth}
+\textbf{38.} I. Durante las últimas décadas del siglo XX, se ha prestado atención a la cultura popular. II. La cultura popular consiste en un conjunto de rasgos y complejos culturales producidos por sectores populares. III. Algunos analistas manifiestan que la cultura popular siempre ha existido. IV. Es decir, la cultura popular sobreviene como consecuencia de la Revolución Industrial. V. Esta cultura se acentúa después de la implantación del capitalismo en el mundo.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I & D) IV \\
+B) II & E) V \\
+C) III & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\textbf{PLAN DE REDACCIÓN}
+\vspace{0.25cm}
+
+Elija la secuencia adecuada para que el texto mantenga cohesión entre cada uno de sus enunciados.
+\vspace{0.25cm}
+
+% EXERCISE 39
+\noindent\begin{minipage}{\linewidth}
+\textbf{39. LA IMPORTANCIA DE NUESTROS MICROBIOS}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item En Malawi, estudiaron casos de gemelos: un hermano padecía un trastorno de desnutrición y el otro, no.
+    \item Otros resultados respaldan la importancia de estos polizones microscópicos.
+    \item Los microbios que viven en el cuerpo incluyen $100$ billones de células con millones de genes diferentes.
+    \item Los microbios no son solo pasajeros, sino que influyen en la respuesta corporal a las enfermedades.
+    \item La diferencia se debía a los diferentes microbios presentes en su aparato digestivo.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) III - IV - I - V - II & D) V - III - II - I - IV \\
+B) IV - I - V - III - II & E) I - IV - III - V - II \\
+C) II - I - III - IV - V & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 40
+\noindent\begin{minipage}{\linewidth}
+\textbf{40. EL CONOCIMEINTO CIENTÍFICO SEGÚN KANT}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item De modo que preguntar qué es el conocimiento equivale a preguntar qué es el juicio y en qué clase de juicio consiste el conocimiento científico.
+    \item Todo conocimiento científico es un conjunto de juicios.
+    \item Los rasgos del conocimiento científico orientan a Kant en la búsqueda de la estructura y la posibilidad del juicio propio de la ciencia.
+    \item En el juicio, se piensa en la relación de un sujeto y un predicado; y, según las modalidades fundamentales de esta relación, el juicio podrá ser analítico o sintético.
+    \item La interrogante, al respecto, es: ¿qué clase de juicios son los propios del conocimiento y cómo son posibles?
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V - I - III - II - IV & D) II - I - III - V - IV \\
+B) II - III - I - V - IV & E) III - II - I - V - IV \\
+C) III - V - II - I - IV & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\textbf{INCLUSIÓN DEL ENUNCIADO}
+\vspace{0.25cm}
+
+Elija la alternativa que, al insertarse en el espacio, complete el sentido global del texto.
+\vspace{0.25cm}
+
+% EXERCISE 41
+\noindent\begin{minipage}{\linewidth}
+\textbf{41.} I. \underline{\hspace{3.5cm}} II. Cada año más mujeres mueren a manos de sus parejas o exparejas. III. Además de la violencia en el hogar, se ven expuestas a violaciones. IV. Son quienes más sufren la trata de personas y la prostitución forzada. V. Ahora se suma la agresión a través de las redes sociales que buscan minimizarlas y humillarlas públicamente.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Existen cinco formas de violencia contra la mujer. \\[3pt]
+B) La violencia contra la mujer aumenta en nuestro país. \\[3pt]
+C) La violencia psicológica contra la mujer ha aumentado. \\[3pt]
+D) Las redes sociales aumentan la violencia contra la mujer. \\[3pt]
+E) La violencia contra la mujer es un tema de discusiones. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 42
+\noindent\begin{minipage}{\linewidth}
+\textbf{42.} I. \underline{\hspace{3.5cm}} II. Somos conscientes de la imposibilidad de encontrarnos una fotografía virgen, sin manipulación en el fotoperiodismo. III. Esté más o menos tratada o recreada por el periodista, una fotografía ya no puede considerarse representación de algo. IV. El fotoperiodista se justifica señalando que su intención es acercarnos a lo que ellos han podido presenciar. V. Algunos, en su defensa, afirman que el fotoperiodismo es una mentira que les permite decir la verdad.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Evidentemente, la honestidad en la fotografía no puede limitarse a la intención. \\[3pt]
+B) Las fotografías son sometidas a diversos programas de revelado como Ps y Lr. \\[3pt]
+C) Muchos ``pie de foto'' no corresponden con la imagen que transmite la fotografía. \\[3pt]
+D) Los fotoperiodistas ofrecen diversas justificaciones sobre la manipulación fotográfica. \\[3pt]
+E) El fotoperiodismo ha perdido credibilidad respecto de las imágenes que muestra. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 43
+\noindent\begin{minipage}{\linewidth}
+\textbf{43.} I. El ecosistema es el conjunto de relaciones existentes entre comunidades de seres vivos y el medio físico en el que se desarrollan. II. Un ecosistema es estable cuando las comunidades y los elementos que lo conforman logran relaciones de equilibrio. III. \underline{\hspace{3.5cm}} IV. Hay ecosistemas muy pequeños que, a su vez, son parte de otros mayores y estos, además, de otros aún mayores. V. El planeta Tierra es nuestro ecosistema mayor.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) El planea Tierra está catalogado como un ecosistema inestable e inseguro para la vida. \\[3pt]
+B) El hábitat de los seres vivos que habitan un ecosistema se ve transformado con el tiempo. \\[3pt]
+C) Esto permite la conservación y evolución de todos ellos, en ciclos más o menos largos. \\[3pt]
+D) Los ecosistemas han sido estudiados sincrónica y diacrónicamente en términos evolutivos. \\[3pt]
+E) Para corroborar la evolución de las especies, se requieren mayores investigaciones. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\textbf{COHERENCIA Y COHESIÓN TEXTUAL}
+\vspace{0.25cm}
+
+Elija la alternativa que presenta el orden adecuado que deben seguir los enunciados para que el texto resulte coherente y cohesionado.
+\vspace{0.25cm}
+
+% EXERCISE 44
+\noindent\begin{minipage}{\linewidth}
+\textbf{44.} I. En el siglo XVI, Galileo Galilei descubrió que todos los cuerpos caen a la misma velocidad. II. Debido a ello, la Tierra tiene una gravedad más intensa que nuestro satélite. III. La gravedad es la fuerza de atracción entre un objeto y la Tierra o cualquier otro astro. IV. En el siglo XVII, Isaac Newton formuló una ley, según la cual los cuerpos se atraen con una fuerza que depende de su masa, es decir, de la cantidad de materia que poseen. V. La gravedad impide que los objetos que se encuentran sobre la superficie terrestre salgan despedidos al espacio como consecuencia de la velocidad de rotación del cuerpo celeste.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I - II - III - V - IV & D) IV - II - III - V - I \\
+B) IV - I - II - III - V & E) I - IV - II - III - V \\
+C) III - V - I - IV - II & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+% EXERCISE 45
+\noindent\begin{minipage}{\linewidth}
+\textbf{45.} I. Este fue construido de manera sólida e impecable. II. Esta novela, además, también es reconocida porque en su narrativa retrata la vida de los japoneses fuera de su patria. III. Debido a esa forma de crear al personaje, la novela fue elegida dentro de las diez obras narrativas más importantes del período 1990-2010. IV. Presenta, por ejemplo, temas relacionados a los inmigrantes japoneses en una Lima de la década de los 30, 40 y 50. V. \textit{La iluminación de Katzuo Nakamatsu} es un libro en el que la construcción del protagonista constituye toda una aventura.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I - V - II - III - IV & D) V - I - III - II - IV \\
+B) II - V - IV - III - I & E) V - III - I - II - IV \\
+C) I - III - IV - V - II & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 46
+\noindent\begin{minipage}{\linewidth}
+\textbf{46.} I. La sacarina, desde luego, tiene un sabor amargo en estado de pureza. II. El primer edulcorante artificial y muy popular es la sacarina. III. Los diabéticos utilizan sustancias edulcorantes diferentes al azúcar ordinario. IV. Los ciclamatos, otra variedad de edulcorante, más bien, tiene sabor agradable. V. Además, las personas por razones de salud y belleza usan edulcorantes artificiales.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) III - IV - I - II - V & D) II - III - V - I - IV \\
+B) II - I - IV - III - V & E) III - I - II - V - IV \\
+C) III - V - II - I - IV & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\textbf{COMPRENSIÓN DE LECTURA}
+\vspace{0.25cm}
+
+Después de leer con atención, elija la respuesta que se le solicita.
+\vspace{0.25cm}
+
+\textbf{Texto}
+\vspace{0.25cm}
+
+Existen dos hipótesis principales sobre el origen
+de las habilidades humanas para las matemáticas
+avanzadas. Una defiende que las matemáticas
+surgieron como una rama de las habilidades
+humanas para el lenguaje. Otra sostiene que se
+desarrollaron con independencia del lenguaje, y
+que prueba de ello es que la capacidad para
+manejar números y conceptos espaciales está
+presente en los humanos desde el nacimiento El
+nuevo dato neurocientífico que manejamos es
+que existe una separación entre las áreas del
+cerebro implicadas en la abstracción matemática
+y las dedicadas a reflexionar sobre conocimientos
+generales de otra índole. Si a esto le sumamos
+que sabemos que existen pacientes afásicos -con
+alteraciones del habla por una lesión cerebral-
+que pueden hacer operaciones aritméticas, la
+separación parece evidente. Hoy se sabe que
+aprender matemáticas nos cambia. A medida que
+los niños aprender a sumar y restar y dejan de
+resolver problemas contando con los dedos para
+empezar a usar su memoria, su cerebro se
+reorganiza. Hace unos años, uno de los
+experimentos del neurocientífico británico Roi
+Cohen ocupó titulares en la prensa nacional e
+internacional después de demostrar que usando
+electrodos para aplicar en el cerebro de una serie
+de voluntarios suaves descargas eléctricas
+-estimulación transcraneal- era capaz de mejorar /
+sus capacidades matemáticas a largo plazo.
+Cohen aplicó las descargas en la corteza
+prefrontal, relacionada con el pensamiento
+superior y con la aritmética y el cálculo. De
+hecho, este neurocientífico cognitivo está
+aprendiendo mucho tanto estudiando a los
+sujetos con habilidades matemáticas por encima
+de la media como analizando la actividad
+neuronal de los que tienen problemas a la hora de
+hacer cálculos. El cerebro es extraordinariamente
+plástico, y aplicando técnicas de estimulación
+cerebral no invasivas en áreas muy concretas
+podemos mejorar el aprendizaje y las habilidades
+cognitivas. Ahora, Cohen y su equipo están
+explorando con expertos en neuroética las
+implicaciones sociales y morales de este tipo de
+mejoras.
+
+\vspace{0.35cm}
+% EXERCISE 47
+\noindent\begin{minipage}{\linewidth}
+\textbf{47.} El texto se refiere, principalmente,
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) al método del neurocientífico inglés Roi Cohen sobre cómo aplicar descargas eléctricas en el cerebro. \\[3pt]
+B) al conocimiento neurocientífico actual sobre el origen y la estimulación de las habilidades matemáticas. \\[3pt]
+C) a la forma en que los matemáticos han desarrollado de modo especial habilidades para el cálculo. \\[3pt]
+D) a la idea que sostiene que las matemáticas surgieron a partir del desarrollo que las habilidades lingüísticas. \\[3pt]
+E) al fenómeno neurológico de cómo el aprendizaje de las matemáticas nos afecta como personas. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 48
+\noindent\begin{minipage}{\linewidth}
+\textbf{48.} Uno de los siguientes enunciados resulta incompatible con lo afirmado en el texto.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Existen dos hipótesis que explican cómo se originaron las habilidades matemáticas. \\[3pt]
+B) Es posible estimular el cerebro aplicando técnicas para mejorar habilidades cognitivas. \\[3pt]
+C) Se han identificado áreas específicas en el cerebro para la abstracción matemática. \\[3pt]
+D) Ningún paciente con afasia podría demostrar habilidad para el cálculo aritmético. \\[3pt]
+E) El aprendizaje matemático en los niños produce una reorganización del cerebro. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 49
+\noindent\begin{minipage}{\linewidth}
+\textbf{49.} Si el impacto de la estimulación transcraneal fuera decisivo para mejorar nuestras habilidades matemáticas; entonces, probablemente
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) cualquier persona con un rendimiento promedio podría convertirse en un genio de las matemáticas. \\[3pt]
+B) muchas personas sometidas a estas técnicas sufrirían de ciertos daños irreparables al cerebro. \\[3pt]
+C) se confirmaría la hipótesis según la cual las habilidades matemáticas surgieron a partir del lenguaje. \\[3pt]
+D) Roi Cohen y su equipo abandonarían su preocupación por las implicancias morales de esta técnica. \\[3pt]
+E) algunos pacientes afásicos podrían desarrollar dichas habilidades a pesar de su deterioro en el habla. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 50
+\noindent\begin{minipage}{\linewidth}
+\textbf{50.} Del texto se infiere que, si son identificables zonas específicas del cerebro relacionadas con la abstracción matemática; entonces,
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) la hipótesis de la independencia de la capacidad matemática respecto del lenguaje sería más aceptable. \\[3pt]
+B) los nuevos métodos de enseñanza de las matemáticas deberían incorporar la estimulación transcraneal. \\[3pt]
+C) solo las mentes más brillantes podrían dedicarse por completo a las matemáticas avanzadas. \\[3pt]
+D) los niños ya no necesitarían usar su memoria para desarrollar habilidades de cálculo aritmético. \\[3pt]
+E) el cerebro no necesitaría reorganizarse tras la adquisición de un nuevo conocimiento matemático. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\begin{center}
+    \textbf{\large HUMANIDADES}
+\end{center}
+\vspace{0.25cm}
+
+% EXERCISE 51
+\noindent\begin{minipage}{\linewidth}
+\textbf{51.} Los bienes provistos por la naturaleza, que no tienen precio, no tienen dueño, pero tienen valor de uso, por lo que se conoce como Bienes
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) intermedios. & D) infungibles. \\
+B) de consumo. & E) sustitutos. \\
+C) no económicos. & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 52
+\noindent\begin{minipage}{\linewidth}
+\textbf{52.} Se realiza la medición de los resultados obtenidos, que puede arrojar un superávit o déficit fiscal.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Aprobación & D) Programación \\
+B) Evaluación & E) Formulación \\
+C) Ejecución & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 53
+\noindent\begin{minipage}{\linewidth}
+\textbf{53.} Marque la alternativa correcta que corresponde al flujo nominal o real de la economía de mercado.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) El gasto de las familias en bienes y servicios de consumo es parte del flujo real. \\[3pt]
+B) La incorporación de máquinas pagadas por las empresas es parte del flujo nominal. \\[3pt]
+C) El pago de servicios de salud que hacen las familias es parte del flujo nominal. \\[3pt]
+D) Los pagos por servicios de mano de obra que hacen las empresas son parte del flujo real. \\[3pt]
+E) Las rentas percibidas por el alquiler de chacras para el cultivo son parte del flujo real. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 54
+\noindent\begin{minipage}{\linewidth}
+\textbf{54.} Según su utilización, son aquellos que sirven para crear otros bienes y, así, lograr un nuevo proceso productivo.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Bienes intermedios \\[3pt]
+B) Bienes finales \\[3pt]
+C) Bienes de capital \\[3pt]
+D) Bienes fungibles \\[3pt]
+E) Bienes sustitutos \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+% EXERCISE 55
+\noindent\begin{minipage}{\linewidth}
+\textbf{55.} Para el filósofo \underline{\hspace{2.2cm}}, ``todo fluye, nada permanece''.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Pitágoras & D) Anaximandro \\
+B) Heráclito & E) Tales de Mileto \\
+C) Parménides & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 56
+\noindent\begin{minipage}{\linewidth}
+\textbf{56.} Plantea que ``las cosas del mundo como cambiantes entre el ser y no ser'', aunque aclara diciendo que ``lo que es, es y lo que no es, no es''.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Anaxágoras & D) Anaximandro \\
+B) Parménides & E) Empédocles \\
+C) Tale de Mileto & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 57
+\noindent\begin{minipage}{\linewidth}
+\textbf{57.} La escuela psicológica que plantea el mecanismo de aprendizaje se da mediante una relación de estímulo-respuesta.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) El estructuralismo & D) El funcionalismo \\
+B) La reflexiología & E) El conductismo \\
+C) El psicoanálisis & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 58
+\noindent\begin{minipage}{\linewidth}
+\textbf{58.} Elija la alternativa que presenta incorrección en el uso de la letra mayúscula.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Como señala la Biblia, Adán fue expulsado del Paraíso. \\[3pt]
+B) El Banco de la Nación abrió varias agencias en el norte. \\[3pt]
+C) El Dr. La Fuente es uno de los ponentes del evento. \\[3pt]
+D) El Sr. De la Mata pronunció un brillante discurso. \\[3pt]
+E) La Revolución Peruana de Juan Velazco no tuvo éxito. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 59
+\noindent\begin{minipage}{\linewidth}
+\textbf{59.} Elija la alternativa que presenta uso correcto de los signos de puntuación.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Una fuerte tormenta, arrasó el sembrío. \\[3pt]
+B) Los transportistas, no salieron a trabajar. \\[3pt]
+C) Mis amigos, viajaron a Chachapoyas. \\[3pt]
+D) A pesar de las dudas, estoy contento. \\[3pt]
+E) Margarita me dijo, que te había visto. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% EXERCISE 60
+\noindent\begin{minipage}{\linewidth}
+\textbf{60.} ¿En cuál de las siguientes oraciones hay más hiato acentual?
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Cuéntame varios mitos hoy mismo. \\[3pt]
+B) Mateo y Moisés me visitaron ayer. \\[3pt]
+C) Iván habló en la reunión ese día. \\[3pt]
+D) Tía, ahí prohíben aún todavía. \\[3pt]
+E) Nos decían que jugáramos bien. \\[3pt]
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+\end{document}

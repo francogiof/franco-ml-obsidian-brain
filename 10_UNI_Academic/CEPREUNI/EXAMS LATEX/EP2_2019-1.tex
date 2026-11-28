@@ -1,0 +1,1397 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{babel, decorations.pathmorphing, calc} % Prevents '>' conflict between Spanish babel and TikZ arrows
+\usepackage{enumitem}
+\usepackage{multirow}
+
+% High-fidelity CEPRE-UNI margins
+\geometry{top=2.0cm, bottom=2.5cm, left=2.0cm, right=2.0cm, columnsep=1.2cm, footskip=1.0cm}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.2}
+
+% Authentic CEPRE-UNI Footer with Horizontal Rule and Boxed Page Number
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.8pt}
+\fancyfoot[L]{\textit{\small SEGUNDO EXAMEN PARCIAL 2019-I}}
+\fancyfoot[R]{\fbox{\makebox[0.55cm][c]{\textbf{\thepage}}}}
+
+\begin{document}
+\setcounter{page}{1}
+
+\begin{center}
+\textbf{\large FÍSICA}
+\end{center}
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{01.} En el sistema de la figura mostrada calcule, aproximadamente, el trabajo (en J) que realiza la tensión de la cuerda sobre $m$ cuando el cuerpo de masa $M$ recorre $96\text{ cm}$. Considere que $m = 0,1\text{ kg}$, $M = 0,5\text{ kg}$ y no hay fricción ($g = 9,81\text{ m/s}^2$).
+
+\vspace{0.2cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Mesa / superficie horizontal y pared vertical con achurado
+\fill[gray!15] (0,2.2) -- (3.6,2.2) -- (3.6,0) -- (3.3,0) -- (3.3,1.9) -- (0,1.9) -- cycle;
+\draw[thick] (0,2.2) -- (3.6,2.2) -- (3.6,0);
+% Achurado diagonal
+\foreach \x in {0.2,0.5,...,3.2} {
+    \draw[gray!70] (\x,2.2) -- (\x-0.25,1.95);
+}
+\foreach \y in {0.2,0.5,...,1.9} {
+    \draw[gray!70] (3.6,\y) -- (3.35,\y-0.25);
+}
+% Soporte de polea
+\draw[thick] (3.6,2.2) -- (3.95,2.55);
+% Polea
+\fill[blue!10] (3.95,2.55) circle (0.28);
+\draw[thick] (3.95,2.55) circle (0.28);
+\fill (3.95,2.55) circle (0.06);
+% Bloque M
+\fill[blue!15] (1.1,2.22) rectangle (2.3,2.92);
+\draw[thick] (1.1,2.22) rectangle (2.3,2.92);
+\node at (1.7,2.57) {\small $M$};
+% Cuerda horizontal
+\draw[thick, red!75!black] (2.3,2.83) -- (3.95,2.83);
+% Cuerda vertical
+\draw[thick, red!75!black] (4.23,2.55) -- (4.23,1.25);
+% Bloque m
+\fill[orange!15] (3.93,0.45) rectangle (4.53,1.25);
+\draw[thick] (3.93,0.45) rectangle (4.53,1.25);
+\node at (4.23,0.85) {\small $m$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,48$ & D) $-0,78$ \\
+B) $-0,56$ & E) $0,78$ \\
+C) $-0,54$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{02.} En la figura se muestra un sistema aislado formado por 100 partículas iguales de $0,100\text{ kg}$ c/u. Si la partícula 1 cambia su cantidad de movimiento de $\vec{P}_1 = \left(0,100\text{ kg}\cdot\frac{\text{m}}{\text{s}}\right)\hat{\imath}$ a $\vec{P}'_1 = -\left(0,500\text{ kg}\cdot\frac{\text{m}}{\text{s}}\right)\hat{\imath}$, calcule el cambio de la cantidad de movimiento del sistema restante $\left(\text{en kg}\cdot\frac{\text{m}}{\text{s}}\right)$.
+
+\vspace{0.2cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Contorno irregular del sistema aislado
+\draw[thick, fill=blue!5] (0,0) .. controls (-1.8,0.2) and (-2.4,1.6) .. (-1.6,2.6)
+.. controls (-0.8,3.6) and (1.4,3.7) .. (2.6,2.8)
+.. controls (3.8,1.9) and (3.5,0.4) .. (2.1,0.1)
+.. controls (1.1,-0.1) and (0.5,-0.1) .. (0,0) -- cycle;
+
+% Particulas (circulos pequenos)
+\draw[thick, fill=white] (-1.2,2.1) circle (0.22);
+\node at (-1.2,2.1) {\scriptsize $3$};
+
+\draw[thick, fill=white] (-0.8,1.1) circle (0.22);
+\node at (-0.8,1.1) {\scriptsize $4$};
+
+\draw[thick, fill=white] (0.0,0.9) circle (0.22);
+\node at (0.0,0.9) {\scriptsize $2$};
+
+\draw[thick, fill=red!20] (1.1,0.45) circle (0.22);
+\node at (1.1,0.45) {\scriptsize $1$};
+
+% Otras particulas sin numero
+\draw[thick, fill=white] (-0.2,2.8) circle (0.22);
+\draw[thick, fill=white] (1.2,2.9) circle (0.22);
+\draw[thick, fill=white] (0.8,1.9) circle (0.22);
+\draw[thick, fill=white] (2.2,2.2) circle (0.22);
+\draw[thick, fill=white] (2.3,1.2) circle (0.22);
+
+% Flechas internas de interaccion
+\draw[->, thick, blue!70!black] (-0.98,2.05) -- (-0.1,1.9);
+\draw[->, thick, blue!70!black] (1.0,2.75) -- (0.3,2.25);
+\draw[->, thick, blue!70!black] (2.08,1.25) -- (1.3,1.5);
+\draw[->, thick, blue!70!black] (-0.65,0.92) -- (-0.25,0.88);
+\draw[->, thick, red!75!black] (0.88,0.45) -- (0.25,0.45);
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,100\,\hat{\imath}$ & D) $60,0\,\hat{\imath}$ \\
+B) $0,600\,\hat{\imath}$ & E) $600\,\hat{\imath}$ \\
+C) $6,00\,\hat{\imath}$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{03.} Dos sistemas masa-resorte A y B, desarrollan movimiento armónico simple con la misma amplitud sobre una mesa horizontal sin rozamiento. La constante elástica $k$ del sistema A es cuatro veces la de B y las masas de ambos sistemas son iguales. Determine la relación entre los valores máximos de las rapideces $\left(\frac{V_{\text{max}}^A}{V_{\text{max}}^B}\right)$ de ambos sistemas.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1,0$ & D) $3,1$ \\
+B) $1,7$ & E) $4,0$ \\
+C) $2,0$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{04.} En la figura se muestra las ondas en una cuerda, en los instantes $t_1 = 0$ y $t_2 = 2\text{ ms}$ ($t_2 < T$, siendo $T$ el periodo de la onda). Determine a partir de ella la rapidez máxima transversal de un punto de la cuerda (en $\text{m/s}$).
+
+\vspace{0.2cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Grafica 1: t1 = 0
+\begin{scope}[yshift=2.6cm]
+\draw[->, thick] (0,-1.4) -- (0,1.6) node[above] {\scriptsize $Y(\text{cm})$};
+\draw[->, thick] (-0.3,0) -- (5.8,0) node[right] {\scriptsize $X(\text{cm})$};
+\node[left] at (0,1.0) {\scriptsize $2$};
+\node[left] at (0,0) {\scriptsize $0$};
+\node[left] at (0,-1.0) {\scriptsize $-2$};
+% Caja punteada envolvente
+\draw[dashed, gray] (0,1.0) -- (5.0,1.0) -- (5.0,-1.0) -- (0,-1.0);
+\foreach \x/\lbl in {1.0/2, 2.0/4, 3.0/6, 4.0/8, 5.0/10} {
+    \draw[dashed, gray] (\x,-1.0) -- (\x,1.0);
+    \node[below] at (\x,0) {\scriptsize $\lbl$};
+}
+% Onda seno t1 = 0: periodo = 4 unidades (8 cm)
+\draw[very thick, blue!75!black, domain=0:5.0, samples=100] plot (\x, {sin(90*\x)});
+\node[above] at (4.6,1.1) {\scriptsize $t_1 = 0$};
+\end{scope}
+
+% Grafica 2: t2 = 2ms
+\begin{scope}[yshift=-0.8cm]
+\draw[->, thick] (0,-1.4) -- (0,1.6);
+\draw[->, thick] (-0.3,0) -- (5.8,0) node[right] {\scriptsize $X(\text{cm})$};
+\node[left] at (0,1.0) {\scriptsize $2$};
+\node[left] at (0,0) {\scriptsize $0$};
+\node[left] at (0,-1.0) {\scriptsize $-2$};
+% Caja punteada envolvente
+\draw[dashed, gray] (0,1.0) -- (5.0,1.0) -- (5.0,-1.0) -- (0,-1.0);
+\foreach \x/\lbl in {1.0/2, 2.0/4, 3.0/6, 4.0/8, 5.0/10} {
+    \draw[dashed, gray] (\x,-1.0) -- (\x,1.0);
+    \node[below] at (\x,0) {\scriptsize $\lbl$};
+}
+% Onda seno invertida t2 = 2ms
+\draw[very thick, red!75!black, domain=0:5.0, samples=100] plot (\x, {-sin(90*\x)});
+\node[above] at (4.6,1.1) {\scriptsize $t_2 = 2\text{ ms}$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $20$ & D) $72$ \\
+B) $31,4$ & E) $80$ \\
+C) $62,8$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{05.} Un cilindro metálico que tiene una área $A = 20\text{ cm}^2$ en la base y una altura $H = 16\text{ cm}$ flota en mercurio. La parte del cilindro sumergida tiene una altura $h = 10\text{ cm}$. Calcule el valor de la densidad del cilindro, en $\text{g/cm}^3$ ($\rho_{\text{Hg}} = 13,6\text{ g/cm}^3$).
+
+\vspace{0.2cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Recipiente
+\fill[cyan!12] (0.5,0.4) rectangle (4.5,2.2);
+\draw[thick] (0.5,3.5) -- (0.5,0.4) -- (4.5,0.4) -- (4.5,3.5);
+% Nivel de mercurio
+\draw[thick, blue!60!black] (0.5,2.2) -- (1.8,2.2);
+\draw[thick, blue!60!black] (3.2,2.2) -- (4.5,2.2);
+% Rayado de liquido
+\foreach \y in {0.7, 1.1, 1.5, 1.9} {
+    \draw[blue!40] (0.7,\y) -- (1.6,\y);
+    \draw[blue!40] (3.4,\y) -- (4.3,\y);
+}
+\foreach \y in {1.1, 1.5, 1.9} {
+    \draw[blue!40] (1.9,\y) -- (3.1,\y);
+}
+% Cilindro metalico
+\fill[gray!35] (1.8,0.9) rectangle (3.2,3.4);
+\draw[thick] (1.8,0.9) rectangle (3.2,3.4);
+% Cota H (altura total del cilindro)
+\draw[dashed] (1.2,3.4) -- (1.8,3.4);
+\draw[dashed] (1.2,0.9) -- (1.8,0.9);
+\draw[<->] (1.35,0.9) -- (1.35,3.4);
+\node[left] at (1.35,2.15) {\scriptsize $H$};
+% Cota h (parte sumergida)
+\draw[dashed] (3.2,0.9) -- (3.85,0.9);
+\draw[<->] (3.7,0.9) -- (3.7,2.2);
+\node[right] at (3.7,1.55) {\scriptsize $h$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $6,5$ & D) $8,0$ \\
+B) $7,0$ & E) $8,5$ \\
+C) $7,5$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{06.} Una plancha metálica cuadrada tiene un agujero central de $\frac{\pi}{5}\text{ m}^2$ de área a $20^\circ\text{C}$. Si la plancha se calienta hasta $100^\circ\text{C}$, el agujero experimenta un incremento de área de $0,002\pi\text{ m}^2$ y la longitud del lado de la plancha aumenta $2\text{ mm}$. Calcule el lado inicial de la plancha (en $\text{cm}$).
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $10$ & D) $40$ \\
+B) $20$ & E) $50$ \\
+C) $30$ & \\
+\end{tabular}
+
+\vspace{4.45cm}
+
+\begin{center}
+\textbf{\large QUÍMICA}
+\end{center}
+
+\vspace{0.25cm}
+
+\textbf{07.} El vanadio es un elemento utilizado en catalizadores. ¿En qué especies químicas presenta el mayor estado de oxidación?
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item $\text{VO}_3^-$
+\item $\text{VO}_4^{3-}$
+\item $\text{VO}_2$
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) I y III \\
+B) Solo II & E) I y II \\
+C) Solo III & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{09.} Se hacen reaccionar $2\text{ moles}$ de $\text{CaCO}_3\text{(s)}$ con suficiente cantidad de $\text{HCl(ac)}$ para formar $\text{CaCl}_2\text{(ac)}$, $\text{CO}_2\text{(g)}$ y $\text{H}_2\text{O(v)}$. ¿Qué volumen (en L) de $\text{CO}_2\text{(g)}$, medido a condiciones normales, se formará?
+$$R = 0,082\,\frac{\text{atm}\times\text{L}}{\text{mol}\times\text{K}}$$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $11,2$ & D) $44,8$ \\
+B) $22,4$ & E) $56,0$ \\
+C) $33,6$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{10.} Los sólidos se pueden clasificar en dos categorías: amorfos y cristalinos. Al respecto, ¿cuáles de las siguientes proposiciones son correctas?
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item Los sólidos amorfos, como el vidrio común, no presentan un punto de fusión definido.
+\item El cloruro de sodio ($\text{NaCl}$) es un sólido cristalino, por lo que presenta un punto de fusión variable.
+\item En los sólidos iónicos, como el cloruro de sodio, se observa rigidez y los iones ocupan posiciones espaciales específicas.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) VVV & D) FVF \\
+B) VFV & E) FFF \\
+C) FFV & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{11.} En relación a la viscosidad y tensión superficial de los líquidos, determine si es verdadera (V) o falsa (F) cada una de las siguientes proposiciones y señale la secuencia correcta:
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item La viscosidad del $\text{CH}_3\text{CH}_2\text{CH}_2\text{OH}$ (1-propanol) es mayor que la del $\text{CH}_2\text{OH}-\text{CHOH}-\text{CH}_2\text{OH}$ (glicerina).
+\item La tensión superficial del $\text{C}_2\text{H}_5\text{OH}$ a $60^\circ\text{C}$ es mayor que a $20^\circ\text{C}$.
+\item La viscosidad de los líquidos sólo depende del tamaño y forma de sus moléculas.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) VVV & D) FVV \\
+B) VFF & E) FFF \\
+C) FVF & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{12.} Una muestra de un sólido metálico es calentada y su curva de calentamiento se muestra en la gráfica:
+
+\vspace{0.2cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Ejes
+\draw[->, thick] (0,0) -- (0,3.8) node[above] {\scriptsize $T(^\circ\text{C})$};
+\draw[->, thick] (0,0) -- (5.6,0) node[right] {\scriptsize $t(\text{min})$};
+
+% Etiquetas eje Y
+\node[left] at (0,0.8) {\scriptsize $200$};
+\node[left] at (0,1.6) {\scriptsize $400$};
+\node[left] at (0,3.2) {\scriptsize $800$};
+
+% Etiquetas eje X
+\node[below] at (0.9,0) {\scriptsize $5$};
+\node[below] at (2.3,0) {\scriptsize $15$};
+\node[below] at (3.7,0) {\scriptsize $25$};
+
+% Lineas punteadas de referencia
+\draw[dashed, gray] (0,1.6) -- (0.9,1.6) -- (0.9,0);
+\draw[dashed, gray] (2.3,1.6) -- (2.3,0);
+\draw[dashed, gray] (0,3.2) -- (3.7,3.2) -- (3.7,0);
+
+% Curva de calentamiento
+\draw[very thick, red!75!black] (0,0.8) -- (0.9,1.6) -- (2.3,1.6) -- (3.7,3.2) -- (5.1,3.2);
+
+% Puntos destacados
+\fill[blue!80!black] (1.6,1.6) circle (0.07) node[above] {\scriptsize $A$};
+\fill[blue!80!black] (2.3,1.6) circle (0.07) node[above] {\scriptsize $B$};
+\fill[blue!80!black] (3.0,2.4) circle (0.07) node[left] {\scriptsize $X$};
+\fill[blue!80!black] (3.7,3.2) circle (0.07) node[above] {\scriptsize $C$};
+\fill[blue!80!black] (4.3,3.2) circle (0.07) node[above] {\scriptsize $Y$};
+\fill[blue!80!black] (4.9,3.2) circle (0.07) node[above] {\scriptsize $D$};
+\end{tikzpicture}
+\end{center}
+
+Indique qué afirmaciones son verdaderas:
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item En $X$ la muestra se encuentra como líquido.
+\item La temperatura de ebullición es $400^\circ\text{C}$.
+\item En $Y$ existe un equilibrio líquido-vapor.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) I y III \\
+B) Solo II & E) II y III \\
+C) Solo III & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\begin{center}
+\textbf{\large MATEMÁTICA}
+\end{center}
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{13.} Se tienen 3 tipos de frutas A, B y C, cuyos precios por kilo son $4k$, $2k$ y $k$ respectivamente. Se nos pide preparar una ensalada de frutas con una receta que establece las siguientes proporciones:
+$$\frac{2}{3}\text{ kg de A,}\qquad \frac{1}{4}\text{ kg de B,}\qquad \frac{1}{3}\text{ kg de C.}$$
+Determine el precio medio, por kilo, de la ensalada.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{8}{5}k$ & D) $\dfrac{14}{5}k$ \\[6pt]
+B) $\dfrac{13}{4}k$ & E) $\dfrac{7}{4}k$ \\[6pt]
+C) $\dfrac{7}{3}k$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{14.} Dado los pesos de 10 niños en kilogramos:
+$42\text{ kg}$, $38\text{ kg}$, $46\text{ kg}$, $40\text{ kg}$, $43\text{ kg}$, $48\text{ kg}$, $45\text{ kg}$, $43\text{ kg}$, $41\text{ kg}$ y $49\text{ kg}$.
+
+Se tiene las siguientes proposiciones:
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item La moda de la distribución es $43\text{ kg}$.
+\item El promedio es menor que $43\text{ kg}$.
+\item La mediana coincide con la moda.
+\end{enumerate}
+Indicar las proposiciones verdaderas:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) Solo II y III \\
+B) Solo I y II & E) I, II y III \\
+C) Solo I y III & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{15.} Se debe colocar en una fila 10 banderas de las cuales 6 son blancas y 4 son rojas. Calcular la probabilidad de que las banderas de los extremos resulten de color diferentes y la secuencia de los colores sean diferentes.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,4\overline{1}$ & D) $0,6$ \\
+B) $0,5$ & E) $0,6\overline{5}$ \\
+C) $0,5\overline{3}$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{16.} Dada la siguiente expresión:
+$$E = 123_{(4)} + 123_{(5)} + 123_{(6)} + 123_{(7)}$$
+Expresar ``$E$'' en base $8$, luego determine el valor de la suma de los dígitos de dicha representación.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $13$ & D) $16$ \\
+B) $14$ & E) $17$ \\
+C) $15$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+\noindent\begin{minipage}{\linewidth}
+\textbf{17.} Dado los números naturales $A$ de 2 cifras y $B$ de 3 cifras, se sabe que el complemento aritmético de $B$ menos el complemento de $A$ es igual a: $A + B$.
+Determinar $B$, luego hallar la diferencia de la mayor cifra y la menor cifra de $B$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $6$ & D) $3$ \\
+B) $5$ & E) $2$ \\
+C) $4$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{18.} La siguiente tabla muestra la distribución de probabilidad para premios en efectivo al comprar un solo boleto de una rifa llevada a cabo en un evento benéfico.
+
+\vspace{0.2cm}
+\begin{center}
+\small
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+Premios (\$) & $0$ & $50$ & $100$ & $300$ & $600$ \\
+\hline
+Probabilidad & $0,25k$ & $0,20k$ & $k$ & $0,10k$ & $0,05k$ \\
+\hline
+\end{tabular}
+\end{center}
+\vspace{0.15cm}
+
+Donde $k$ es un número real por determinar, si se juega muchas veces esta rifa, entonces el valor esperado es:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $103,25$ & D) $106,25$ \\
+B) $104,25$ & E) $107,25$ \\
+C) $105,25$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{19.} Si $f(x) = \dfrac{5x + 3}{2x - 3}$, además se tiene la expresión $f(f(x)) = \dfrac{ax + b}{mx + n}$. Determine el valor de $\dfrac{2a - b}{2m - n}$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-8$ & D) $4$ \\
+B) $-4$ & E) $8$ \\
+C) $2$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{20.} Señale la alternativa que presenta la secuencia correcta, después de determinar si la proposición es verdadera (V) o falsa (F).
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item Si $f : A \rightarrow B$ es una función inyectiva, entonces el conjunto $G(f) = \{(x, y) / y = f(x)\} = A \times B$, donde $A$ y $B$ son conjuntos no vacíos.
+\item Si $f = \left\{\left(\frac{1}{t} + 1, t\right) / t \in \mathbb{R} \setminus \{0\}\right\}$, entonces $f$ es una función inyectiva.
+\item Si $f, g : A \rightarrow B$ son funciones inyectivas, entonces $f + g$ también es inyectiva.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) VVV & D) FFV \\
+B) VVF & E) FFF \\
+C) FVF & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{21.} Se define $f(x) = \dfrac{x + 3}{\sqrt{x^2 + x - 2}}$.
+
+Determine el intervalo donde la función no está definida.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\langle -2, 1 \rangle$ & D) $[-2, 1] \setminus \{0\}$ \\
+B) $\langle -2, 1]$ & E) $[-2, 1]$ \\
+C) $[-2, 1\rangle$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{22.} Dado el siguiente polinomio:
+$$P(x, y) = \left(x^3\right)^{m-2} + x^{m-5} y^{m+10} + y^{7-m}$$
+¿En cuánto excede el máximo grado absoluto al mínimo grado absoluto que puede asumir el polinomio?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $3$ & D) $6$ \\
+B) $4$ & E) $7$ \\
+C) $5$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{23.} Sea la función definida por
+$$f(x) = \frac{1}{\sqrt{x}} + \sqrt{x}$$
+Indique la alternativa correcta después de determinar si cada proposición es verdadera (V) o falsa (F) según el orden dado.
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item La función es inyectiva.
+\item La función es monótona.
+\item Existe el mínimo de $f$ y este se da en un solo punto.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) VVV & D) FFV \\
+B) VVF & E) FFF \\
+C) FVV & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{24.} Dado el polinomio complejo
+$$p(z) = z^5 - 8z^4 + 16z^3 - 13z^2 + 5z - 1$$
+Si se expresa $p(z)$ en la forma $p(z) = (z - r)^m g(z)$, donde $r$ es una raíz positiva de $p$ y $m = 2$ su multiplicidad. Calcule la suma de los coeficientes de $g(z)$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-4$ & D) $4$ \\
+B) $-3$ & E) $5$ \\
+C) $3$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+\noindent\begin{minipage}{\linewidth}
+\textbf{25.} En el triángulo $ABC$, se traza la altura $\overline{BH}$ y la mediana $\overline{BM}$. Si $AC = 8\text{ u}$ y $AH = 2\text{ u}$, entonces $AC^2 + BC^2 - AB^2 + HM^2$ (en $\text{u}^2$) es:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $60$ & D) $90$ \\
+B) $70$ & E) $100$ \\
+C) $80$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{26.} Desde un punto $P$ exterior a una circunferencia de centro $O$ se trazan la tangente $\overline{PT}$ y la secante $\overline{PRS}$ tal que $PT = \sqrt{7}\text{ cm}$ y $RS = 6\text{ cm}$. Si el radio de la circunferencia mide $5\text{ cm}$, entonces el ángulo $POR$ es:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $8^\circ$ & D) $15^\circ$ \\
+B) $10^\circ$ & E) $16^\circ$ \\
+C) $12^\circ$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{27.} Halle el ángulo que forman las bisectrices de dos ángulos internos consecutivos de un icoságono regular.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $10^\circ$ & D) $20^\circ$ \\
+B) $16^\circ$ & E) $24^\circ$ \\
+C) $18^\circ$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{28.} En la figura: El área de la región sombreada es $6$ veces el área del círculo de radio $r_2$ y $R = 12\text{ cm}$. Halle $r_1$, en $\text{cm}$.
+
+\vspace{0.2cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Circulo mayor de radio R = 2.4
+% Circulo interior grande (arriba) de radio r1 = 1.65 -> centro en (0, 0.75)
+% Circulo interior pequeno (abajo) de radio r2 = 0.75 -> centro en (0, -1.65)
+\fill[blue!15] (0,0) circle (2.4);
+\fill[white] (0, 0.75) circle (1.65);
+\fill[white] (0, -1.65) circle (0.75);
+
+% Contornos de los circulos
+\draw[thick] (0,0) circle (2.4);
+\draw[thick] (0, 0.75) circle (1.65);
+\draw[thick] (0, -1.65) circle (0.75);
+
+% Radio r1 (circulo interior grande, arriba)
+\draw[->, thick, red!75!black] (0, 0.75) -- (1.60, 1.15);
+\fill (0, 0.75) circle (0.045);
+\node[above, inner sep=1pt] at (0.75, 0.98) {\scriptsize $r_1$};
+
+% Radio r2 (circulo interior pequeno, abajo)
+\draw[->, thick, red!75!black] (0, -1.65) -- (0.68, -1.32);
+\fill (0, -1.65) circle (0.045);
+\node[above left, inner sep=1pt] at (0.38, -1.52) {\scriptsize $r_2$};
+
+% Radio R (circulo exterior)
+\draw[->, thick, blue!80!black] (0, 0) -- (2.39, 0.22);
+\fill (0, 0) circle (0.045);
+\node[above] at (1.92, 0.18) {\scriptsize $R$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $3$ & D) $7$ \\
+B) $4$ & E) $9$ \\
+C) $5$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{29.} Exprese en función de un ángulo agudo:
+$$\cos(-428^\circ 45' 24'')$$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\cos(48^\circ 45' 24'')$ & D) $\cos(78^\circ 45' 24'')$ \\
+B) $\cos(58^\circ 45' 24'')$ & E) $\cos(88^\circ 45' 24'')$ \\
+C) $\cos(68^\circ 45' 24'')$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{30.} Halle el valor máximo para la expresión:
+$$F(\theta) = -4\operatorname{sen}^2\theta + 3\operatorname{sen}\theta + 2$$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{16}{41}$ & D) $\dfrac{39}{16}$ \\[6pt]
+B) $\dfrac{28}{41}$ & E) $\dfrac{41}{16}$ \\[6pt]
+C) $\dfrac{32}{41}$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{31.} De la figura, calcule el valor de $\tan\alpha$.
+
+\vspace{0.2cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Coordenadas del triangulo rectangulo:
+% Vertice recto en (6,0), altura x = 3, base total = 6 (segmentos 3, 2, 1)
+\coordinate (A) at (0,0);
+\coordinate (B) at (3,0);
+\coordinate (C) at (5,0);
+\coordinate (D) at (6,0);
+\coordinate (E) at (6,3);
+
+% Triangulo exterior y cevianas
+\draw[thick] (A) -- (D) -- (E) -- cycle;
+\draw[thick, blue!75!black] (B) -- (E);
+\draw[thick, red!75!black] (C) -- (E);
+
+% Angulo recto en D
+\draw (5.72,0) -- (5.72,0.28) -- (6,0.28);
+
+% Marcas de segmentos en la base
+\draw (3,-0.08) -- (3,0.08);
+\draw (5,-0.08) -- (5,0.08);
+\node[below] at (1.5,0) {\scriptsize $3$};
+\node[below] at (4.0,0) {\scriptsize $2$};
+\node[below] at (5.5,0) {\scriptsize $1$};
+
+% Arcos de angulos
+% Angulo theta en A (atan(3/6) = 26.565 deg)
+\draw[thick] (0.65,0) arc (0:26.565:0.65);
+\node at (0.95,0.22) {\scriptsize $\theta$};
+
+% Angulo alpha entre EA (206.565 deg) y EB (225 deg)
+\draw[thick] ($(E)+(206.565:0.95)$) arc (206.565:225:0.95);
+\node at ($(E)+(215.5:1.25)$) {\scriptsize $\alpha$};
+
+% Angulo theta entre EB (225 deg) y EC (251.565 deg)
+\draw[thick] ($(E)+(225:0.8)$) arc (225:251.565:0.8);
+\node at ($(E)+(238:1.1)$) {\scriptsize $\theta$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{1}{3}$ & D) $\dfrac{3}{2}$ \\[6pt]
+B) $\dfrac{1}{2}$ & E) $2$ \\[6pt]
+C) $1$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{32.} Si $\tan(x + y) = 3$ y $\tan(x - y) = 2$. Determine el valor de $\tan 2x + \tan 2y$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-1$ & D) $-\dfrac{6}{7}$ \\[6pt]
+B) $-\dfrac{9}{7}$ & E) $-\dfrac{5}{7}$ \\[6pt]
+C) $-\dfrac{8}{7}$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+\begin{center}
+\textbf{\large RAZONAMIENTO VERBAL}
+\end{center}
+
+\vspace{0.25cm}
+
+\textbf{DEFINICIONES}
+
+\vspace{0.25cm}
+
+Elija la opción que se ajusta a la presente definición.
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{33.} \underline{\hspace{2.2cm}}: Oscuridad de la razón, que confunde las ideas.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Desconcierto \\[3pt]
+B) Perturbación \\[3pt]
+C) Ofuscamiento \\[3pt]
+D) Azoramiento \\[3pt]
+E) Tergiversación \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{ANALOGÍAS}
+
+\vspace{0.25cm}
+
+Tomando como referencia la base escrita en letras mayúsculas, elija la opción que presenta una relación análoga similar.
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{34.} \textbf{CARPINTERÍA : MADERA ::}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Mecánica : máquina \\[3pt]
+B) Textilería : vestimenta \\[3pt]
+C) Refrigeración : motor \\[3pt]
+D) Siderurgia : acero \\[3pt]
+E) Soldadura : fundición \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{PRECISIÓN LÉXICA}
+
+\vspace{0.25cm}
+
+Precise la alternativa que, al sustituir la palabra subrayada, precise mejor el sentido del enunciado.
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{35.} A pesar de \underline{tener} una dolencia crónica, Norka \underline{tiene} un buen ánimo.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) sufrir - advierte \\[3pt]
+B) soportar - muestra \\[3pt]
+C) tolerar - pasa \\[3pt]
+D) resistir - logra \\[3pt]
+E) percibir - lleva \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{ANTONIMIA CONTEXTUAL}
+
+\vspace{0.25cm}
+
+Elija la opción que, al sustituir la palabra subrayada, exprese el sentido opuesto de la oración.
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{36.} Los líderes no deben evidenciar \underline{displicencia} en su entorno laboral.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) negligencia \\[3pt]
+B) indolencia \\[3pt]
+C) desidia \\[3pt]
+D) apatía \\[3pt]
+E) deferencia \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{CONECTORES LÓGICO-TEXTUALES}
+
+\vspace{0.25cm}
+
+Elija la alternativa que, al insertarse en los espacios dejados, dé el sentido preciso al texto.
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{37.} \underline{\hspace{1.4cm}} algunos libros son fuente de conocimiento \underline{\hspace{1.4cm}} ayudan a tener una visión objetiva del mundo; otros son plagios de sus antecesores, \underline{\hspace{1.4cm}} no vale la pena leerlos.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Si - o - sin embargo \\[3pt]
+B) Aunque - ni - no obstante \\[3pt]
+C) Si bien - y - por lo que \\[3pt]
+D) O - porque - en consecuencia \\[3pt]
+E) Vale decir - porque - aunque \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{INFORMACIÓN ELIMINADA}
+
+\vspace{0.25cm}
+
+Determine la alternativa cuya información no forma parte del tema desarrollado en el texto.
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{38.} \textbf{I.} El esqueleto es el conjunto de piezas duras y resistentes que da consistencia a nuestro cuerpo. \textbf{II.} La estructura del cuerpo, según las investigaciones, se sostiene gracias al esqueleto. \textbf{III.} El esqueleto sirve de soporte a los músculos que ayudan al movimiento de todo el organismo. \textbf{IV.} Los músculos, a través de sus articulaciones, nos permiten efectuar movimientos complejos y precisos. \textbf{V.} El esqueleto sirve también como protección a los órganos internos.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I & D) IV \\
+B) II & E) V \\
+C) III & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{PLAN DE REDACCIÓN}
+
+\vspace{0.25cm}
+
+Elija la alternativa que presenta la secuencia correcta que deben seguir los enunciados para que el sentido global del texto resulte coherente.
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{39. EL COLLAGE}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item El \textit{collage} empezó a utilizarse como técnica artística en el siglo pasado.
+\item Los cubistas, por ejemplo, querían aumentar la tensión entre la abstracción de lo pintado con su objeto real.
+\item El \textit{collage} es el término empleado para describir una técnica de imagen con que objetos reales se han pegado sobre una imagen dibujada o pintada.
+\item La palabra \textit{collage}, en su origen, es francesa y significa ``colocar pegando''.
+\item Los especialistas en esta técnica querían proporcionar a la superficie plana una estructura más variada.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) IV - III - I - V - II \\[3pt]
+B) I - V - III - II - IV \\[3pt]
+C) II - I - V - IV - III \\[3pt]
+D) III - I - IV - II - V \\[3pt]
+E) V - II - I - III - IV \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{40. LA RAZÓN DE ESCRIBIR}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item Intuyo que el día en que lo sepa de un modo perfectamente racional, dejaré de escribir. Aunque, actualmente, tengo mis suposiciones.
+\item Decaerá mi voluntad; me invadirá una congoja eterna por saber que estoy siendo traidor conmigo mismo, con mi pasión.
+\item Únicamente sé que cuando ya no escriba me sentiré incómodo y experimentaré malestar ante ello.
+\item Muchas veces, me he preguntado esto: ¿por qué escribo?
+\item Sospecho que escribo para vivir las vidas que a uno le gustaría vivir y que, por distintas razones, uno no las experimenta, ni siquiera en los pensamientos.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) IV - I - V - III - II \\[3pt]
+B) V - IV - I - II - III \\[3pt]
+C) V - I - IV - III - II \\[3pt]
+D) IV - V - I - III - II \\[3pt]
+E) IV - III - II - V - I \\
+\end{tabular}
+
+\vspace{0.45cm}
+\textbf{INCLUSIÓN DE ENUNCIADO}
+
+\vspace{0.25cm}
+
+Elija el enunciado que, al insertarse en el espacio dejado, cohesione adecuadamente el sentido global del texto.
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{41.} \textbf{I.} \underline{\hspace{4.2cm}}. \textbf{II.} Dentro de las más afectadas, están la participación ciudadana en la vida pública, la legitimidad, la credibilidad y el grado de compromiso de los gobiernos. \textbf{III.} Este tipo de cuestiones es lo que hace que los costos de la corrupción no puedan ser estimados solamente en términos de dinero. \textbf{IV.} Hay una dimensión del daño causado que es eminentemente política. \textbf{V.} Los costos políticos no pueden estar ausentes de la evaluación de impacto y efectividad de las distintas estrategias y políticas de anticorrupción.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) La corrupción es un crimen político que afecta al Estado. \\[3pt]
+B) Existen muchas clases de corrupción en el aparato estatal. \\[3pt]
+C) Los daños causados por la corrupción son considerables. \\[3pt]
+D) La corrupción afecta cuestiones básicas de la vida política. \\[3pt]
+E) Los ciudadanos perciben los actos de corrupción política. \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{42.} \textbf{I.} Un equipo internacional de astrónomos ha reconstruido, en un mapa interactivo, la historia de $1\,400$ galaxias a lo largo de los últimos $13\,000$ millones de años. \textbf{II.} \underline{\hspace{4.2cm}}. \textbf{III.} Según la \textit{Astrophysical Journal}, las galaxias que nos rodean no están quietas, sino en constante movimiento. \textbf{IV.} Este hallazgo, además, nos permite comprender la historia de la formación de nuestro universo. \textbf{V.} Gracias a este mapa, podemos saber que la Vía Láctea ha recorrido una distancia de $30$ millones de años luz.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Un grupo de astrónomos busca averiguar la trayectoria de unos cuerpos extraños perdidos en el espacio. \\[3pt]
+B) El destino de la Vía Láctea está vinculado al de su vecina, la galaxia espiral de Andrómeda. \\[3pt]
+C) Ya sabemos que la Vía Láctea se mueve a una velocidad de $630$ kilómetros por segundo. \\[3pt]
+D) El vacío local, según señalan, pierde materia a favor de las estructuras masivas que la rodean. \\[3pt]
+E) Esta reconstrucción en el mapa ha permitido saber mejor de dónde venimos y adónde vamos. \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{43.} \textbf{I.} \underline{\hspace{4.2cm}}. \textbf{II.} Así, el contacto con los usuarios de cualquier parte del mundo a través de estos medios favorece la permanencia de los idiomas minoritarios. \textbf{III.} Muñuzuri, coautor del artículo que publica \textit{Open Science} de la Royal Society, explica que las redes sociales pueden ayudar a la coexistencia de dos lenguas distintas. \textbf{IV.} Un hablante de una lengua minoritaria, aislado geográficamente, ``se ve reforzado en su lengua si a través de las redes tiene un \textit{feedback} adecuado''. \textbf{V.} Este es el caso de algunas lenguas de nativos americanos.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Resulta que estas lenguas estaban por desaparecer y fueron rescatadas gracias a las redes. \\[3pt]
+B) La clave estaría en el contacto con usuarios de cualquier parte del mundo a través del Facebook. \\[3pt]
+C) Los hablantes interconectados mediante redes sociales son más propensos a mantener su lengua nativa. \\[3pt]
+D) La reflexión de los especialistas es que, actualmente, hay tantas lenguas en proceso de extinción. \\[3pt]
+E) Según un modelo matemático, las redes sociales potencian la coexistencia de las lenguas. \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{COHERENCIA Y COHESIÓN CONTEXTUAL}
+
+\vspace{0.25cm}
+
+Precise la alternativa que presenta el orden adecuado que deben seguir los enunciados para que el texto resulte coherente y cohesivo.
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{44.} \textbf{I.} El petróleo es una sustancia negra y viscosa, color del hidrocarburo. \textbf{II.} La palabra petróleo proviene del latín ``petroleum'', que significa ``aceite de piedra''. \textbf{III.} La definición del hidrocarburo se relaciona con el carbono y el hidrógeno. \textbf{IV.} Esta sustancia viscosa se origina en la descomposición de sustancias orgánicas por acción de microbios anaeróbicos. \textbf{V.} En sí, es un aceite mineral natural, constituido por hidrocarburos y otros compuestos orgánicos.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) I - II - V - III - IV \\[3pt]
+B) I - IV - V - II - III \\[3pt]
+C) II - V - III - I - IV \\[3pt]
+D) II - III - V - IV - I \\[3pt]
+E) III - V - II - I - IV \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{45.} \textbf{I.} Los policías llevaron al poeta con las manos esposadas hasta la cárcel pública. \textbf{II.} Un grupo de gendarmes, sin embargo, ingresó para apresar al poeta. \textbf{III.} En la casa del abogado, se celebraba el cumpleaños de una de sus hijas. \textbf{IV.} La casa, no obstante la fiesta, daba la impresión de que sus ocupantes habían salido. \textbf{V.} A la mañana siguiente, el vate seguía imperturbable con su ropa de gala.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) III - II - I - V - IV \\[3pt]
+B) II - III - IV - I - V \\[3pt]
+C) III - IV - II - I - V \\[3pt]
+D) I - V - III - IV - II \\[3pt]
+E) IV - V - II - III - I \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{46.} \textbf{I.} Ellos utilizaban terrazas agrícolas donde cultivaban hortalizas y realizaban experimentos botánicos en su época. \textbf{II.} Un producto elaborado con la papa congelada es el chuño, que hasta ahora se procesa. \textbf{III.} El origen de la papa empezó hace $8\,000$ años al lado del lago Titicaca. \textbf{IV.} Los incas le dieron mucha importancia al maíz, pero la papa fue elegida para la seguridad alimentaria del Imperio. \textbf{V.} Por lo tanto, aprendieron a producir enormes cosechas de papas en pequeñas terrazas de tierra.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) III - IV - I - V - II \\[3pt]
+B) III - I - IV - V - II \\[3pt]
+C) I - III - IV - II - V \\[3pt]
+D) I - V - II - III - IV \\[3pt]
+E) II - I - IV - V - III \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{COMPRENSIÓN DE LECTURA}
+
+\vspace{0.25cm}
+
+Después de realizar una lectura atenta, responda las preguntas que figuran al pie de cada texto.
+
+\vspace{0.25cm}
+
+\textbf{Texto 1}
+
+\vspace{0.25cm}
+
+Según un comunicado de la Universidad de
+Ginebra, el cerebro es el que decide si un
+pensamiento se refiere o no al presente, si es real
+o Imaginario, antes Incluso de que el sujeto sea
+consciente de ese pensamiento. La región
+cerebral cortico frontal y sus conexiones es la que
+garantiza que nuestros pensamientos y nuestro
+comportamiento estén sincronizados con la
+realidad, incluso cuando nuestra mente divaga
+con fantasias. Los estudios realizados en esta
+universidad han utilizado la electroencefalografía
+de alta resolución en sujetos sanos para medir la
+rapidez con la que el cerebro procesa las
+informaciones. De esta forma, han demostrado
+• que el proceso cerebral de procesamiento de la
+realidad percibida se desarrolla a una velocidad
+entre 200 y 300 milisegundos después de la
+evocación de un recuerdo o pensamiento. Sin
+embargo, el reconocimiento consciente de la
+información recibida se desarrolla más despacio,
+entre 400 y 600 milisegundos, lo que pone de
+manifiesto que el sujeto acepta una información
+como real o falsa después de que el cerebro haya
+realizado su selección. Según explica el
+neurólogo Armin Schnider, director del
+departamento de Neurociencias de la citada
+universidad, los pensamientos sufren el filtro de la
+realidad al mismo tiempo que el cerebro los
+codifica. El cerebro almacena, por un lado, los
+pensamientos que se refieren al presente (la
+realidad) y, por otro lado, los que son Imaginarios
+o fantasiosos. Esta secuencia es la que permite al
+sujeto distinguir el recuerdo de un hecho real de
+otro imaginario, según la clasificación que ha
+hecho el cerebro sin su conocimiento.
+
+\vspace{0.35cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{47.} Según la investigación realizada, elija la idea central que desarrolla el texto.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) La región cerebral córtico-frontal es la que asegura el desarrollo de las ideas. \\[3pt]
+B) El cerebro distingue lo real de lo irreal antes de que el sujeto sea consciente. \\[3pt]
+C) Una persona puede distinguir el recuerdo ya sea como un hecho real o imaginario. \\[3pt]
+D) El reconocimiento real de la información se da a una velocidad asombrosa. \\[3pt]
+E) Los pensamientos imaginarios o fantasiosos se codifican de manera más lenta. \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{48.} ¿Cuál de las alternativas resulta incompatible con el contenido del texto?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) El reconocimiento consciente de la información es más lento. \\[3pt]
+B) El cerebro rechaza todo lo que es imaginario o fantasioso. \\[3pt]
+C) El cerebro sincroniza nuestros pensamientos con la realidad. \\[3pt]
+D) La electroencefalografía permite medir lo que el cerebro procesa. \\[3pt]
+E) El cerebro decide si un pensamiento se refiere o no al presente. \\
+\end{tabular}
+
+\vspace{0.45cm}
+\textbf{Texto 2}
+
+\vspace{0.25cm}
+
+Según se desprende de un estudio recientemente
+publicado, un equipo de cientificos Japoneses ha
+creado un algoritmo espeluznante que puede ver
+la mente humana con una precisión sin
+precedentes. En sus experimentos, ellos utilizaron
+una tecnología de Inteligencia artificial que
+analizaba las señales eléctricas procedentes del
+cerebro y consegula determinar exactamente qué
+Imágenes estaban mirando varias personas, e,
+incluso, en qué estaban pensando. Este
+Importante hallazgo fue realizado por los
+Investigadores del Laboratorio Kamitani de la
+Universidad de Kioto (Japón). El avance cientifico
+se basa en redes neuronales artificiales que
+aprenden simulando la actividad del cerebro. La
+red neuronal profunda del equipo de Kioto se
+entrenó comparando 50 fotografias y los
+resultados de las imágenes por resonancia
+magnética funcional de la actividad cerebral de
+los voluntarios que las observaban. La red
+neuronal consiguló, de esta manera, decodificar
+patrones en el cerebro para recrear lo que una
+persona estaba viendo o imaginando. Además,
+los investigadores usaron un segundo tipo de
+inteligencia artificial, llamada red generativa
+profunda, para hacer que los patrones obtenidos
+se parecieran a las imágenes reales, refinándolas
+para hacerlas más reconocibles. El algoritmo de
+los investigadores del laboratorio japonés logró
+reconstruir, basándose en las señales del
+cerebro, búhos, aviones, vidrieras y buzones rojos
+después de que tres voluntarios miraran
+Imágenes de estos objetos. Tamblin reprodujo
+Imágenes de objetos como cuadrados, cruces,
+peces dorados, cisnes, leopardos o bolas de
+boliche que los participantes Imaginaron. Aunque
+constataron que la precisión variaba de una
+persona a otra, el equipo de Kloto señala que
+este avance cientifico abre una "ventana única a
+nuestro mundo interior". El algoritmo podría
+usarse teóricamente para crear grabaciones de
+sueños, recuerdos y otras imágenes mentales.
+Asimismo, podrla ayudar a los pacientes en
+estados vegetativos permanentes para
+comunicarse con sus seres queridos. Sin
+embargo, el periódico Dally Mall advierte que esta
+tecnologia abre la puerta a escenarios extraños
+de futuro como los representados en la serie
+Black Mirror, donde cualquiera puede grabar y
+reproducir sus recuerdos.
+
+
+\vspace{0.35cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{49.} ¿Cuál de las opciones es congruente con el contenido del texto?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) El avance científico se basa en redes neuronales artificiales que aprenden simulando la actividad del cerebro humano. \\[3pt]
+B) Un equipo de científicos alemanes ha creado un algoritmo singular que puede ver la mente humana con una precisión sin precedentes. \\[3pt]
+C) El hallazgo sobre la mente humana fue realizado por investigadores suizos, pero en el Laboratorio Kamitani de la Universidad de Kioto. \\[3pt]
+D) Los científicos utilizaron una tecnología de inteligencia artificial muy sencilla que analizaba las imágenes pictóricas procedentes del cerebro. \\[3pt]
+E) Los científicos utilizaron un tipo de inteligencia artificial, llamada red generativa básica, para hacer que las imágenes sean muy reales. \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{50.} Elija la opción que es incompatible con el contenido del texto.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Según el texto, un algoritmo espeluznante puede ver la mente humana con precisión. \\[3pt]
+B) El avance científico se basa en redes neuronales artificiales que aprenden simulando. \\[3pt]
+C) La red neuronal logró decodificar patrones en el cerebro para saber la idea de una persona. \\[3pt]
+D) Según el texto, el avance científico estudiado abre una ``ventana única a nuestro mundo interior''. \\[3pt]
+E) El algoritmo reprodujo solo imágenes de objetos como cuadrados, pero no de animales. \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\begin{center}
+\textbf{\large HUMANIDADES}
+\end{center}
+
+\vspace{0.25cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{51.} La política económica forma parte de la
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Economía normativa \\[3pt]
+B) Economía positiva \\[3pt]
+C) Economía descriptiva \\[3pt]
+D) Macroeconomía \\[3pt]
+E) Microeconomía \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{52.} Señale el tipo de mercado donde solamente ofertan pocas empresas.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Minorista \\[3pt]
+B) Oligopólico \\[3pt]
+C) Monopólico \\[3pt]
+D) Competitivo \\[3pt]
+E) Dominante \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{53.} El efecto más importante de la inflación es
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) el fortalecimiento de la moneda nacional \\[3pt]
+B) la disminución de la ganancia de los empresarios. \\[3pt]
+C) la baja de los ingresos reales. \\[3pt]
+D) el aumento de las inversiones productivas. \\[3pt]
+E) la subida de los ingresos nominales. \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{54.} El \underline{\hspace{2.6cm}} es elaborado por el Ministerio de Economía y Finanzas (MEF) todos los años y es el instrumento de \underline{\hspace{2.6cm}} del Estado.
+
+Marque la alternativa correcta.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Ingreso público - Inversión \\[3pt]
+B) Gasto Corriente - Gasto público \\[3pt]
+C) Financiamiento - Gasto público \\[3pt]
+D) Presupuesto Público - Gestión \\[3pt]
+E) Ingreso de capital - Inversión \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{55.} Filósofo que considera que la tarea de la filosofía consiste en un análisis del lenguaje.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) F. Hegel \\[3pt]
+B) E. Husserl \\[3pt]
+C) A. Comte \\[3pt]
+D) L. Wittgenstein \\[3pt]
+E) K. Marx \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{56.} Indique el personaje que definió al número como el principio fundamental de todas las cosas.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Aristóteles \\[3pt]
+B) Pitágoras \\[3pt]
+C) Parménides \\[3pt]
+D) Pericles \\[3pt]
+E) Empédocles \\
+\end{tabular}
+
+\vspace{0.45cm}
+\noindent\begin{minipage}{\linewidth}
+\textbf{57.} Si una persona cree escuchar voces donde no las hay, que le piden hacer algo indebido. Señale la alternativa que corresponde a esta alteración.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Percepción Subliminal \\[3pt]
+B) Agnosia \\[3pt]
+C) Alucinación \\[3pt]
+D) Ilusión objetiva \\[3pt]
+E) Ilusión subjetiva \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{58.} Elija la preposición que debe insertarse en el espacio para que la oración esté correctamente expresada.
+
+\textit{When did they arrive \underline{\hspace{1.4cm}} Rio de Janeiro?}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) on & D) by \\
+B) to & E) into \\
+C) in & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{59.} ¿Cuál de las alternativas debe insertarse en el espacio para dar adecuado sentido a la oración?
+
+\textit{How many students in your class \underline{\hspace{1.4cm}} from China?}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) comes & D) are coming \\
+B) come & E) is coming \\
+C) came & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{60.} Marque la alternativa que se debe insertar en el espacio para que la oración esté correctamente expresada.
+
+Diego: ``\textit{\underline{\hspace{3.2cm}} today?}''
+
+Thais: ``\textit{No, she is at home}''.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Are our sister working \\[3pt]
+B) Are our sister work \\[3pt]
+C) Is our sister working \\[3pt]
+D) Is our sister work \\[3pt]
+E) Is our sister works \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\end{document}

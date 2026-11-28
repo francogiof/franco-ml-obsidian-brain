@@ -1,0 +1,1101 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{babel}
+\usepackage{enumitem}
+
+% Wider CEPRE-UNI margins matching the original scan
+\geometry{top=2.0cm, bottom=2.5cm, left=2.0cm, right=2.0cm, columnsep=1.2cm, footskip=1.0cm}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.2}
+
+% Authentic CEPRE-UNI Footer with Horizontal Rule and Boxed Page Number
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.8pt}
+\fancyfoot[L]{\textit{\small 2do. Examen Parcial CEPRE UNI 2017-1}}
+\fancyfoot[R]{\fbox{\makebox[0.55cm][c]{\textbf{\thepage}}}}
+
+\begin{document}
+\setcounter{page}{1}
+
+% ==================== EXERCISE 01 ====================
+\noindent\begin{minipage}{\linewidth}
+\begin{center}
+    \textbf{\large FÍSICA}
+\end{center}
+\vspace{0.1cm}
+
+\textbf{01.} Una cuerda que tiene una masa de $5,21 \times 10^{-3}\text{ kg}$ y longitud de $1,5\text{ m}$; se lleva a la Luna y se coloca un extremo de la cuerda a un punto fijo y el otro extremo pasa por una polea y se ata a un cuerpo de masa $0,15\text{ kg}$. Si en el extremo fijo se genera una onda en la cuerda, calcule aproximadamente, la velocidad, en m/s de tal onda. Del punto fijo a la polea, la cuerda está en posición horizontal. \\
+\textit{(La aceleración de la gravedad en la Luna es $1,62\text{ m/s}^2$).}
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    \draw[thick] (0,0.1) -- (0,1.2);
+    \foreach \y in {0.2,0.4,...,1.1} \draw (0,\y) -- (-0.18,\y-0.12);
+    \draw[thick] (0,0.65) -- (3.0,0.65);
+    \draw[thick] (3.0,0.47) circle (0.18);
+    \fill (3.0,0.47) circle (1pt);
+    \draw[thick] (3.0,0.47) -- (3.35,0.77);
+    \draw[thick] (3.25,0.77) -- (3.75,0.77);
+    \foreach \x in {3.3,3.45,3.6} \draw (\x,0.77) -- (\x-0.1,0.65);
+    \draw[thick] (3.18,0.47) -- (3.18,-0.38);
+    \draw[thick, fill=gray!25] (3.02,-0.38) rectangle (3.34,-0.82);
+\end{tikzpicture}
+\end{center}
+\vspace{0.18cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 8,33 & D) 64,84 \\
+B) 26,34 & E) 83,32 \\
+C) 36,75 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 02 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{02.} Un trozo de metal pesa $90\text{ N}$ en el aire y $56,6\text{ N}$ cuando se sumerge totalmente en el agua. Calcule aproximadamente la densidad del metal en $\text{kg/m}^3$. \\
+\vspace{0.22cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 1 672 & D) 2 694 \\
+B) 1 893 & E) 3 232 \\
+C) 2 272 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 03 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{03.} Calcule el calor necesario, en J, que se debe suministrar a un bloque de hielo de $2\text{ kg}$, a $0^\circ\text{C}$, para que la mitad se convierta en agua a $0^\circ\text{C}$ y la otra mitad continúe como hielo a $0^\circ\text{C}$. El calor latente de fusión del agua es $L_{\text{agua}} = 3,33 \times 10^5\ \dfrac{\text{J}}{\text{kg}}$. \\
+\vspace{0.22cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1,11 \times 10^5$ & D) $9,99 \times 10^5$ \\
+B) $3,33 \times 10^5$ & E) $13,32 \times 10^5$ \\
+C) $6,66 \times 10^5$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 04 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{04.} Un cuerpo de masa $m$ se mueve a lo largo del eje $X$ con rapidez $v$, colisiona con un segundo cuerpo de masa $m$ que se encuentra inicialmente en reposo. Si la colisión es inelástica con coeficiente de restitución igual a $0,8$; determine el \% de energía que se pierde debido a la colisión.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    \draw[thick] (0,0) circle (0.23) node {\small 1};
+    \node at (0,-0.46) {$m$};
+    \draw[thick, ->] (0.23,0) -- (1.0,0) node[above] {$v$};
+    \draw[thick] (2.3,0) circle (0.23) node {\small 2};
+    \node at (2.3,-0.46) {$m$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.18cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 3 & D) 18 \\
+B) 6 & E) 27 \\
+C) 9 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 05 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{05.} Un astronauta en una estación espacial (gravedad insignificante) para medir su propia masa dispone de un sistema masa-resorte con coeficiente de elasticidad igual a $\pi^2 \times 10^3\ \dfrac{\text{N}}{\text{m}}$, que tiene una frecuencia propia de oscilación de $5\text{ Hz}$. El astronauta se agarra fuertemente de la masa del sistema y al desplazarlo de su punto de equilibrio este comienza a oscilar con una frecuencia cuyo valor es la tercera parte del original. Calcule la masa, en kg, del astronauta.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.66]
+    \draw[thick, fill=gray!20] (0,0) rectangle (4.5,1.65);
+    \draw[thick] (0.35,0.3) -- (0.35,1.35);
+    \draw[thick] (0.35,0.82) -- (0.7,0.82) -- (0.8,1.02) -- (0.98,0.62) -- (1.16,1.02) -- (1.34,0.62) -- (1.52,1.02) -- (1.7,0.62) -- (1.88,1.02) -- (2.06,0.62) -- (2.24,1.02) -- (2.42,0.62) -- (2.52,0.82) -- (2.95,0.82);
+    \node at (1.65,1.3) {$k$};
+    \draw[thick, fill=white] (2.95,0.4) rectangle (3.85,1.25);
+\end{tikzpicture}
+\end{center}
+\vspace{0.18cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 40 & D) 100 \\
+B) 60 & E) 120 \\
+C) 80 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 06 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{06.} Un gas monoatómico ideal se lleva del estado $A$ hacia el estado $B$, según el proceso descrito en el gráfico, determine el trabajo realizado por el gas durante el proceso (en kJ).
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    \draw[thick, ->] (0,0) -- (4.2,0) node[above] {\small $V\ (\text{m}^3)$};
+    \draw[thick, ->] (0,0) -- (0,2.2) node[right] {\small $P\ (10^5\ \text{Pa})$};
+    \draw[thick] (0.9,1.65) -- (3.0,0.65);
+    \draw[thick, ->] (0.9,1.65) -- (2.0,1.125);
+    \fill (0.9,1.65) circle (1.5pt) node[above right] {\small $A$};
+    \fill (3.0,0.65) circle (1.5pt) node[above right] {\small $B$};
+    \draw[dashed] (0,1.65) node[left] {\small 5,00} -- (0.9,1.65) -- (0.9,0) node[below] {\small 0,80};
+    \draw[dashed] (0,0.65) node[left] {\small 4,00} -- (3.0,0.65) -- (3.0,0) node[below] {\small 1,20};
+\end{tikzpicture}
+\end{center}
+\vspace{0.18cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 100 & D) 220 \\
+B) 180 & E) 300 \\
+C) 200 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 07 ====================
+\noindent\begin{minipage}{\linewidth}
+\begin{center}
+    \textbf{\large QUÍMICA}
+\end{center}
+\vspace{0.1cm}
+
+\textbf{07.} ¿Cuáles de las siguientes afirmaciones sobre los experimentos de Proust que concluyeron en la Ley de las Proporciones Definidas son correctas?
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Un compuesto está formado por dos o más elementos.
+    \item Un compuesto producido en el laboratorio es idéntico al mismo compuesto encontrado en la naturaleza.
+    \item Un compuesto está formado por diferentes proporciones relativas de los mismos elementos.
+\end{enumerate}
+\vspace{0.22cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) II y III \\
+B) Solo II & E) I, II y III \\
+C) Solo III & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 08 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{08.} Una muestra impura de clorato de potasio es sometida a descomposición térmica. Si $40\text{ g}$ de esta muestra se descomponen produciendo cloruro de potasio y $0,431\text{ moles}$ de oxígeno molecular, ¿cuál es la pureza (en \%) del clorato de potasio utilizado? \\
+Masa atómica: $\text{K}=39,\ \text{Cl}=35,5,\ \text{O}=16$ \\
+\vspace{0.22cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 93 & D) 85 \\
+B) 91 & E) 81 \\
+C) 88 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 09 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{09.} Un gas ocupa un volumen de $3\text{ L}$ a $25^\circ\text{C}$ y $755\text{ mmHg}$, ¿qué volumen (en litros) ocupará dicho gas en condiciones normales de presión y temperatura? \\
+\vspace{0.22cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0,53 & D) 2,73 \\
+B) 0,72 & E) 3,52 \\
+C) 1,52 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 10 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{10.} El sulfato de aluminio $[\text{Al}_2(\text{SO}_4)_3]$, se puede utilizar en el tratamiento del agua para consumo humano (agua potable). Respecto a una muestra de $50\text{ kg}$ de $\text{Al}_2(\text{SO}_4)_3$, señale la alternativa que presenta la secuencia correcta, después de determinar si la proposición es verdadera (V) o falsa (F):
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Están presentes $146\text{ moles}$ de iones $\text{Al}^{3+}$.
+    \item Están presentes $438,6\ N_A$ iones $\text{SO}_4^{2-}$.
+    \item En total hay $731\ N_A$ iones.
+\end{enumerate}
+\vspace{0.15cm}
+$\overline{M}(\text{Al}_2(\text{SO}_4)_3)=342\text{ g/mol}$ \\
+$N_A = \text{Número de Avogadro}$ \\
+\vspace{0.22cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) F V V & D) V F F \\
+B) F F V & E) V F V \\
+C) V V V & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 11 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{11.} ¿Cuál de las cuatro relaciones ion-nombre del ion es correcta?
+
+\vspace{0.15cm}
+\begin{tabular}{ll}
+I. $\text{ClO}_2^-$ & 1. Perclorato \\[4pt]
+II. $\text{ClO}^-$ & 2. Clorato \\[4pt]
+III. $\text{ClO}_4^-$ & 3. Clorito \\[4pt]
+IV. $\text{ClO}_3^-$ & 4. Hipoclorito \\
+\end{tabular}
+
+\vspace{0.25cm}
+\begin{tabular}{p{3.1cm} p{3.1cm}}
+A) I-3, II-4, III-1, IV-2 & D) I-2, II-1, III-4, IV-3 \\
+B) I-2, II-3, III-4, IV-1 & E) I-1, II-3, III-2, IV-4 \\
+C) I-1, II-2, III-3, IV-4 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 12 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{12.} El carbonato de amonio se descompone al calentarlo dando amoniaco, dióxido de carbono y agua. Si se calientan $8,40\text{ g}$ de dicho compuesto a $270^\circ\text{C}$ en un reactor de $25\text{ litros}$, ¿cuál será la presión final, en atm, en el reactor, suponiendo que el carbonato de amonio se descompone totalmente, y que la temperatura se mantiene constante en todo momento?
+
+\vspace{0.12cm}
+$R = 0,082\ \dfrac{\text{atm}\cdot\text{L}}{\text{mol}\cdot\text{K}}$ \\
+Masa atómica: $\text{H}=1,\ \text{C}=12,\ \text{N}=14,\ \text{O}=16$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0,16 & D) 0,80 \\
+B) 0,62 & E) 0,88 \\
+C) 0,72 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 13 ====================
+\noindent\begin{minipage}{\linewidth}
+\begin{center}
+    \textbf{\large MATEMÁTICA}
+\end{center}
+\vspace{0.08cm}
+
+\textbf{13.} En un hexágono regular $ABCDEF$ inscrito en una circunferencia de radio $R$, determine la longitud del segmento $AC$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\sqrt{2}R$ & D) $2\sqrt{3}R$ \\
+B) $\sqrt{3}R$ & E) $2\sqrt{2}R$ \\
+C) $2R$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 14 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{14.} Desde un punto exterior a un plano se trazan 3 oblicuas congruentes de $14\text{ cm}$ de longitud, de tal modo que sus pies son los vértices de un triángulo equilátero de $9\text{ cm}$ de lado. Encuentre la distancia del punto al plano (en cm).
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 10 & D) 13 \\
+B) 11 & E) 14 \\
+C) 12 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 15 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{15.} En un cuadrado $ABCD$. Por los vértices $A$, $B$ y $C$ se trazan tres rectas paralelas. Si la distancia de la paralela intermedia (que pasa por $B$) a las rectas extremas miden $4\text{ u}$ y $7\text{ u}$, respectivamente. Calcule el área (en $\text{u}^2$) de la región del cuadrado.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 62 & D) 65 \\
+B) 63 & E) 66 \\
+C) 64 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 16 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{16.} $ABCD$ es un cuadrado cuyo lado mide $13\text{ u}$. Desde un punto $E$ exterior y coplanar al cuadrado se traza una recta que pasa por el vértice $B$ de modo que $\overline{AE}\perp\overline{EB}$. Si $M$ es punto medio de $\overline{EC}$ y $EB=5\text{ u}$, entonces $BM$ mide (en u):
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\sqrt{\dfrac{47}{2}}$ & D) $\sqrt{\dfrac{37}{2}}$ \\[8pt]
+B) $\sqrt{\dfrac{43}{2}}$ & E) $\sqrt{\dfrac{35}{2}}$ \\[8pt]
+C) $\sqrt{\dfrac{41}{2}}$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 17 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{17.} Simplifique $E = \cos 10^\circ - \sqrt{3}\operatorname{sen} 10^\circ$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\operatorname{sen} 70^\circ$ & D) $2\cos 70^\circ$ \\
+B) $2\operatorname{sen} 70^\circ$ & E) $\cos 20^\circ$ \\
+C) $\cos 70^\circ$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 18 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{18.} Dada $f(x) = A\cos\left(B\left(x+\dfrac{\pi}{3}\right)\right)+C$, calcule el valor de $A+B+C$ si la función tiene una amplitud de $3$, período $2\pi/3$ y se desplaza verticalmente $3$ unidades hacia arriba.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 3 & D) 12 \\
+B) 6 & E) 14 \\
+C) 9 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 19 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{19.} Del siguiente gráfico:
+
+\begin{center}
+\begin{tikzpicture}[scale=0.65]
+    \draw[thick, ->] (-0.4,0) -- (4.5,0) node[below] {\small $X$};
+    \draw[thick, ->] (0,-1.65) -- (0,2.05) node[right] {\small $Y$};
+    \node at (-0.18,-0.2) {\small $0$};
+    \draw[thick, smooth, domain=0:4.0, samples=100] plot (\x, {1.4*cos(deg(\x*1.5708))});
+    \node[right] at (3.5,1.2) {\small $Y = 2\cos(Bx)$};
+    \draw[thick] (1.45,0) node[above left] {\small $M$} -- (2.55,0) node[above right] {\small $N$} -- (2.55,-1.1) node[below right] {\small $P$} -- (1.45,-1.1) node[below left] {\small $Q$} -- cycle;
+    \filldraw[fill=gray!60, draw=black, thick] (2.0,-0.55) circle (0.55);
+\end{tikzpicture}
+\end{center}
+\vspace{0.12cm}
+Calcule el período del cosenoide; si el área de la región circular inscrita en el cuadrado $MNPQ$ es $\dfrac{3\pi}{4}\text{ u}^2$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{\sqrt{3}}{2}$ & D) $4\sqrt{3}$ \\[8pt]
+B) $\sqrt{3}$ & E) $6\sqrt{3}$ \\[6pt]
+C) $2\sqrt{3}$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 20 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{20.} Al simplificar la expresión,
+\[
+k = 4\operatorname{arccot}\left[\frac{1}{\csc\left(\arctan\dfrac{x}{2}\right) - \tan\left(\operatorname{arccot}\dfrac{x}{2}\right)}\right]
+\]
+se obtiene:
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $3\operatorname{arccot}(x/2)$ & D) $2\arctan(x/2)$ \\
+B) $3\arctan(x/2)$ & E) $4\operatorname{arcsen}(x/2)$ \\
+C) $2\operatorname{arccot}(x/2)$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 21 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{21.} Se muestra una tabla de distribución de frecuencias que realiza la producción de ventas, sobre el índice de eficacia de sus cinco empleados.
+
+\begin{center}
+\begin{tabular}{|c|c|c|}
+\hline
+Venta & $x_i$ & $f_i$ \\
+\hline
+$[a, b\rangle$ & $x_1$ & $2$ \\
+\hline
+$[b, c]$ & $x_2$ & \\
+\hline
+\end{tabular}
+\end{center}
+
+Sabiendo que la desviación estándar de dichos datos, coincide con su media. Determine $\dfrac{2x_1}{x_2} - \dfrac{3x_2}{x_1}$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 10 & D) 24 \\
+B) 12 & E) 30 \\
+C) 20 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 22 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{22.} Los alumnos López y Carrillo postulan a la UNI. Se estima que la probabilidad que López ingrese es $0,7$ y que Carrillo ingrese es $0,6$. Si la probabilidad que ambos ingresen es $0,45$. Determine la probabilidad que ninguno ingrese.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0,10 & D) 0,25 \\
+B) 0,15 & E) 0,85 \\
+C) 0,20 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 23 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{23.} Un número se representa como $455$ y $354$ en dos bases consecutivas. Calcule la suma de las cifras del número en base decimal.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 11 & D) 14 \\
+B) 12 & E) 15 \\
+C) 13 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 24 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{24.} Las notas obtenidas por los $80$ estudiantes de un curso se han colocado en una tabla de frecuencias simétrica con las siguientes clases:
+\[
+[5-7\rangle,\ [7-10\rangle,\ [10-14\rangle,\ [14-17\rangle\ \text{y}\ [17-19]
+\]
+Se sabe que en la segunda clase hay $15$ estudiantes menos que en la primera clase y la frecuencia de la clase central es el doble de la diferencia de frecuencias en las dos primeras categorías. Calcule la nota promedio de los $80$ estudiantes.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 8,25 & D) 11,75 \\
+B) 9,50 & E) 12,00 \\
+C) 10,50 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 25 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{25.} Una empresa de loterías hace su ingreso al mercado con un juego de azar consistente en elegir $5$ números enteros diferentes entre los primeros $20$ números enteros positivos. Gana aquella jugada que acierta al menos cuatro números. Calcule la probabilidad de ganar con $272$ jugadas diferentes.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{2}{19}$ & D) $\dfrac{5}{19}$ \\[8pt]
+B) $\dfrac{3}{19}$ & E) $\dfrac{6}{19}$ \\[8pt]
+C) $\dfrac{4}{19}$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 26 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{26.} Sea $N$ el menor número en base $10$ que expresado en el sistema de numeración de base $3x$ toma la forma $\overline{(x+2)(2x+3)4}_{(3x)}$. Entonces la suma de las cifras de $N$ es
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 1 & D) 4 \\
+B) 2 & E) 5 \\
+C) 3 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 27 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{27.} En la siguiente división
+\[
+\frac{3-2ai}{4-3i}
+\]
+calcule el valor que debe tener ``$a$'' para que el cociente sea real.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{8}{9}$ & D) $\dfrac{4}{3}$ \\[8pt]
+B) $\dfrac{9}{8}$ & E) $\dfrac{8}{25}$ \\[8pt]
+C) $\dfrac{3}{4}$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 28 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{28.} Al dividir el polinomio $P(x)=2x^3-3x^2-x+2$ entre $2x-a,\ a\in\mathbb{Z}$, se obtiene como residuo $4$. Determine el valor de $E = 2a$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0 & D) 6 \\
+B) 2 & E) 8 \\
+C) 4 & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 29 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{29.} Sea $f:\mathbb{R}\to\mathbb{R}$ una función definida por:
+\[
+f(x) = ax^3 + bx^2 + cx,\quad a > 0,\ c < 0.
+\]
+Determine el gráfico de la función.
+
+\vspace{0.2cm}
+\begin{center}
+\begin{tabular}{cc}
+\begin{tikzpicture}[scale=0.46]
+    \draw[thick, ->] (-1.7,0) -- (1.7,0);
+    \draw[thick, ->] (0,-1.4) -- (0,1.4);
+    \draw[thick, smooth, domain=-1.2:1.2] plot (\x, {1.4*\x*(\x*\x - 1)});
+    \node at (0,-1.8) {\small A)};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[scale=0.46]
+    \draw[thick, ->] (-1.7,0) -- (1.7,0);
+    \draw[thick, ->] (0,-1.4) -- (0,1.4);
+    \draw[thick, smooth, domain=-0.9:1.3] plot (\x, {0.85*(\x-0.2)*((\x-0.2)^2 + 0.5)});
+    \node at (0,-1.8) {\small B)};
+\end{tikzpicture}
+\\[4pt]
+\begin{tikzpicture}[scale=0.46]
+    \draw[thick, ->] (-1.7,0) -- (1.7,0);
+    \draw[thick, ->] (0,-1.4) -- (0,1.4);
+    \draw[thick, smooth, domain=-1.25:1.25] plot (\x, {-1.4*\x*(\x*\x - 1)});
+    \node at (0,-1.8) {\small C)};
+\end{tikzpicture}
+&
+\begin{tikzpicture}[scale=0.46]
+    \draw[thick, ->] (-1.7,0) -- (1.7,0);
+    \draw[thick, ->] (0,-1.4) -- (0,1.4);
+    \draw[thick, smooth, domain=-1.05:1.05] plot (\x, {-1.05*\x*(\x*\x + 0.4)});
+    \node at (0,-1.8) {\small D)};
+\end{tikzpicture}
+\\[4pt]
+\begin{tikzpicture}[scale=0.46]
+    \draw[thick, ->] (-1.7,0) -- (1.7,0);
+    \draw[thick, ->] (0,-1.4) -- (0,1.4);
+    \draw[thick, smooth, domain=-1.15:1.15] plot (\x, {1.4*(\x-0.2)*((\x-0.2)^2 - 0.8) + 0.45});
+    \node at (0,-1.8) {\small E)};
+\end{tikzpicture}
+&
+\end{tabular}
+\end{center}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 30 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{30.} Determine el dominio y rango de la función definida por
+\[
+f(x) = \sqrt{e^{x^2} - e^{2x}}
+\]
+Si $A = \text{Dom}(f)$ y $B = \text{Rang}(f)$; halle $A^C \cap B^C$
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\langle 0, 2]$ & D) $[0, 1\rangle$ \\
+B) $\langle 0, 2\rangle$ & E) $\langle 0, 1\rangle$ \\
+C) $\phi$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 31 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{31.} Sea $R_n = \dfrac{1+i+i^2+i^3+\dots+i^{n-1}}{i+i^3+i^5+\dots+i^{2n-1}}$, $n \in \mathbb{N}$, tal que $R_n$ exista y $A$ el conjunto formado por los distintos valores de $R_n$. \\
+Calcule la suma de los elementos del conjunto $A$.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0$ & D) $2i$ \\
+B) $-1-2i$ & E) $-i$ \\
+C) $1-i$ & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 32 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{32.} Indique la secuencia correcta después de determinar si la proposición es verdadera (V) o es falsa (F). \\
+Sea el polinomio:
+\[
+p(x) = (x^2-2)(x^2+x+1)(x^3+1)
+\]
+\begin{enumerate}[label=\Roman*), leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item $p(x)$ tiene cuatro factores primos de coeficientes racionales.
+    \item $p(x)$ tiene cuatro factores primos de coeficientes reales.
+    \item $p(x)$ en el campo de los números complejos tiene siete factores primos.
+\end{enumerate}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) VVV & D) FFV \\
+B) VFV & E) FFF \\
+C) FVV & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+\vspace{0.45cm}
+
+% ==================== RAZONAMIENTO VERBAL ====================
+\noindent\begin{minipage}{\linewidth}
+\begin{center}
+    \textbf{\large RAZONAMIENTO VERBAL}
+\end{center}
+\vspace{0.1cm}
+
+\textbf{INCLUSIÓN DE ENUNCIADO} \\
+\textit{Elija la alternativa que, al insertarse en el espacio en blanco, permita expresar adecuadamente el sentido global del texto.}
+
+\vspace{0.2cm}
+\textbf{33.} I. El suelo necesita elementos sólidos, líquidos y gaseosos. II. \underline{\hspace{2.2cm}}. III. La parte líquida está conformada por el agua que interviene en las combinaciones químicas de los minerales. IV. La parte gaseosa es igualmente indispensable para la composición del suelo.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) El espesor del suelo es muy variable y se distinguen varias zonas. \\[3pt]
+B) Podemos distinguir los suelos jóvenes y los suelos maduros. \\[3pt]
+C) La degradación de los suelos es siempre perjudicial. \\[3pt]
+D) El carbonato de sodio es útil en el análisis del suelo. \\[3pt]
+E) La parte sólida es una mezcla de partículas minerales. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 34 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{34.} I. El límite entre un dibujo y una pintura es impreciso, principalmente en el lejano Oriente, ya que allí se utiliza el pincel para ambas técnicas. II. Posiblemente, se podría determinar que el dibujo acentúa la línea, mientras que la pintura realza más la superficie y el color. III. Pero no todos los dibujos son dibujos de contornos. IV. El dibujante puede insinuar el volumen y la luz mediante un trazo que va cambiando de carácter y con sombreados realizados con tenues trazos paralelos. V. \underline{\hspace{2.2cm}}.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Las técnicas de los dibujos hechos con carbón y tiza son las más antiguas. \\[3pt]
+B) Las incisiones hechas en la superficie de las piedras se llenaban de pintura. \\[3pt]
+C) El uso del pincel inició hace muchos años, pero requería superficies distintas. \\[3pt]
+D) Desde luego, también hay muchas técnicas que combinan dibujo y pintura. \\[3pt]
+E) Generalmente, el dibujo siempre ha sido la base de toda formación artística. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 35 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{35.} I. La mayólica es un tipo de loza que recibió su nombre por alusión a la isla de Mallorca, de donde se exportaba a los puertos italianos. II. La loza mayólica es una cerámica de pasta porosa habitualmente recubierta por un barniz vítreo blanco de estaño. III. \underline{\hspace{2.2cm}}. IV. Los ingredientes que se utilizan para preparar la pasta, desde luego, son arcillas mezcladas con arena fina y piedra pulverizada. V. La pieza se confecciona por torneado o por moldeado y la superficie se alisa revistiéndola con una pasta ordinaria blanca.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Los antiguos egipcios fabricaban ya una especie de mayólica, y además dominaban la técnica adecuada para ello. \\[3pt]
+B) Traída desde la península ibérica, la mayólica italiana cobró fama por su colorido y por su estilo decorativo. \\[3pt]
+C) Si el componente principal fuera el plomo, el barniz sería transparente y la cerámica se llamaría entonces semiporcelana. \\[3pt]
+D) El arte de fabricar loza se extendió a Persia y, desde allí, a través de los árabes, llegó a España en el siglo XI d. C. \\[3pt]
+E) En el siglo XIX, dejó de utilizarse la loza para usos domésticos por su fragilidad y fue reemplazada por la porcelana. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 36 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{COHERENCIA Y COHESIÓN TEXTUAL} \\
+\textit{Elija la alternativa que presenta el orden adecuado que deben seguir los enunciados para que el texto resulte coherente y cohesivo.}
+
+\vspace{0.2cm}
+\textbf{36.} I. Los puntos donde la pared abdominal es más vulnerable constituyen los orificios herniarios. II. Esta porción intestinal se localiza entonces debajo de la piel, en un saco herniario. III. Estos orificios herniarios típicos incluyen la ingle y el ombligo. IV. La hernia se produce, por lo general, como resultado de esfuerzos físicos que coinciden con una pared abdominal debilitada. V. Se da el nombre de hernia a la salida de un órgano interno a través de una parte debilitada de la pared abdominal.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V-IV-II-III-I & D) V-II-IV-I-III \\
+B) V-I-II-IV-III & E) V-IV-I-II-III \\
+C) V-III-II-IV-I & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 37 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{37.} I. Las plataformas continentales, por lo general, presentan un suave declive de, aproximadamente, dos metros por kilómetro. II. El talud oceánico es la pendiente que une la plataforma continental con las profundidades del mar. III. En el límite de esta área donde la pendiente se acentúa bruscamente, se extiende el talud oceánico o continental. IV. La plataforma continental es la superficie de un fondo submarino cercano a la costa, comprendido entre el litoral y las profundidades no mayores a los 200 metros. V. Estas superficies empinadas, muchas veces, están recubiertas por una capa de arena y cieno.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I-IV-III-II-V & D) I-V-IV-III-II \\
+B) IV-I-V-III-II & E) IV-V-I-II-III \\
+C) II-III-V-IV-I & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 38 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{38.} I. El pistón accionaba una bomba mediante un sistema de palancas. II. Una vez cerrada la válvula, se introducía agua fría en el cilindro y el vapor se condensaba. III. La primera máquina de vapor que tuvo una aplicación práctica fue proyectada por Thomas Newcomen en 1712. IV. La depresión resultante (vacío) era contrarrestada por la presión del aire exterior, que actuaba sobre el pistón del cilindro. V. El vapor se obtenía en una caldera especial y se inyectaba en un cilindro a través de una válvula.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) III-II-V-IV-I & D) III-II-IV-I-V \\
+B) III-IV-II-V-I & E) III-V-II-IV-I \\
+C) III-I-V-II-IV & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== TEXTO 1 & EXERCISE 39 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{COMPRENSIÓN DE LECTURA} \\
+\textit{Lea los textos y responda las preguntas de acuerdo a lo comprendido.}
+
+\vspace{0.15cm}
+\textbf{Texto 1} \\
+El aspecto práctico no es el único valor de la ciencia. La ciencia es conocimiento y, como tal, un fin en sí mismo. Las leyes y los principios descubiertos por la investigación científica tienen un valor intrínseco, independientemente de toda estrecha utilidad que puedan poseer. Este valor intrínseco reside en la satisfacción de la curiosidad, en la realización del deseo de conocer. Se ha reconocido, desde hace mucho tiempo, que los seres humanos tienen tal deseo. Hace mucho que Aristóteles escribió: ``Aprender algo es el más grande de los placeres, no solamente para el filósofo, sino también para el resto de la humanidad, por pequeña que sea su capacidad para ello''. Si consultamos a uno de los más distinguidos científicos contemporáneos, Albert Einstein, este nos dice: ``Existe una pasión por la comprensión, como existe una pasión por la música. Esta pasión es común en los niños, pero la mayoría de la gente la pierde posteriormente. Sin esta pasión, no hubiera habido matemáticas, ni ciencia natural''. El conocimiento científico no solamente da al que lo posee el poder de satisfacer sus diversas necesidades prácticas, sino que es también, en sí mismo, la satisfacción directa de un deseo particular, el deseo de saber.
+
+\vspace{0.25cm}
+\textbf{39.} En el texto, la ciencia es apreciada desde una perspectiva eminentemente
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) inductivista. & D) hedonista. \\
+B) gnoseológica. & E) pragmática. \\
+C) existencialista. & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 40 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{40.} Si el deseo de conocer no fuera una característica de la condición humana, entonces
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) la pasión por la comprensión de la que habla Einstein se mantendría. \\[3pt]
+B) se podría asumir que la utilidad es el único valor de la ciencia. \\[3pt]
+C) el conocimiento científico todavía seguiría siendo un fin en sí mismo. \\[3pt]
+D) la filosofía aristotélica predominaría frente a la investigación científica. \\[3pt]
+E) tendríamos como resultado menos necesidades de naturaleza práctica. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== TEXTO 2 & EXERCISE 41 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{Texto 2} \\
+Cuando Zaratustra llegó a la primera ciudad que encontró, situada al borde de los bosques, halló una gran multitud en la plaza pública porque se había anunciado que iba a presentarse un bailarín de cuerda. Y Zaratustra habló así al pueblo: ``¡Yo os anuncio al Superhombre! El hombre es algo que debe ser superado. ¿Qué habéis hecho para superarle? ¿Qué es el mono para el hombre? Una cosa de risa o una vergüenza dolorosa. Justo eso es lo que el hombre debe ser para el Superhombre. Habéis recorrido el camino que media desde el gusano hasta el hombre, y aún queda en ustedes mucho de gusano. En otro tiempo, fuisteis monos, y ahora el hombre es todavía más mono que ningún mono. ¡Yo os anuncio al Superhombre! El Superhombre es el sentido de la tierra, y a no dar crédito a los que os hablan de esperanzas sobreterrenales! ¡No son vuestros pecados; es vuestra moderación la que clama al cielo! ¡Vuestra mezquindad hasta el pecado, eso es lo que clama al cielo! ¿Dónde está, pues, el rayo que os lame con su lengua? ¿Dónde, la demencia que haría falta inocularos? Ved; yo os anuncio al Superhombre: ¡Él es ese rayo! ¡Él es esa demencia!''.
+
+Luego que Zaratustra se hubo expresado así, uno de la multitud exclamó: ``Ya hemos oído hablar bastante del volatinero; ahora, enséñanoslo''. Y el bailarín de cuerda, que creía que se referían a él esas palabras, se puso a trabajar.
+
+\vspace{0.25cm}
+\textbf{41.} ¿Cuál es la idea principal del texto?
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) La idea del Superhombre resulta ininteligible para el vulgo. \\[3pt]
+B) Zaratustra anuncia la inevitable llegada del Superhombre. \\[3pt]
+C) El Superhombre representa una superación del hombre. \\[3pt]
+D) La gente debe ignorar a los que dan falsas esperanzas. \\[3pt]
+E) El advenimiento del Superhombre es una necesidad. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 42 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{42.} Se desprende del texto que la postura de Zaratustra
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) destaca por su pesimismo sobre el futuro humano. \\[3pt]
+B) rechaza la existencia de realidades trasmundanas. \\[3pt]
+C) se pudo exponer en un clima libre de vehemencia. \\[3pt]
+D) se caracteriza por ser muy accesible para la mayoría. \\[3pt]
+E) tiende a la aceptación de que solo existe la conciencia. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== PRECISIÓN LÉXICA EN CONTEXTO ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{PRECISIÓN LÉXICA EN CONTEXTO} \\
+\textit{Elija el término que, al sustituir la palabra subrayada, resulte más adecuado para el contexto planteado.}
+
+\vspace{0.2cm}
+\textbf{43.} El amigo Raúl es \underline{bueno} en el juego de naipes.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) perito & D) equilibrado \\
+B) honesto & E) astuto \\
+C) perspicaz & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 44 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{44.} Panetones carentes de registro sanitario y elaborados en pésimas condiciones de salubridad fueron \underline{retenidos} por la Municipalidad de San Martín de Porres.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) embargados & D) confiscados \\
+B) suspendidos & E) expropiados \\
+C) decomisados & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== ANTONIMIA CONTEXTUAL & EXERCISE 45 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{ANTONIMIA CONTEXTUAL} \\
+\textit{Elija la opción cuya palabra es el antónimo del término subrayado.}
+
+\vspace{0.2cm}
+\textbf{45.} Ante el tribunal, el testigo ratificó sus declaraciones anteriores con argumentos \underline{discutibles}.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) abstractos & D) complicados \\
+B) tajantes & E) contundentes \\
+C) enrevesados & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== CONECTORES LÓGICO-TEXTUALES & EXERCISE 46 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{CONECTORES LÓGICO-TEXTUALES} \\
+\textit{Elija la opción que, al insertarse en los espacios, dé sentido preciso y cohesionado al texto.}
+
+\vspace{0.2cm}
+\textbf{46.} \underline{\hspace{1.6cm}} combinamos dos colores primarios, obtendremos un color secundario. \underline{\hspace{1.6cm}}, podemos crear \underline{\hspace{1.6cm}} colores terciarios que son más complejos.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Puesto que - y - Vale decir - incluso \\[3pt]
+B) Aunque - pero - Entonces - aún \\[3pt]
+C) Si bien - así - Es decir - por otro lado \\[3pt]
+D) Si - entonces - Sin embargo - también \\[3pt]
+E) Aun cuando - así - Así - ergo \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 47 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{47.} El arte es el uso de la imaginación creativa para crear un objeto artístico, \underline{\hspace{1.6cm}} permite lograr el placer estético en el observador; \underline{\hspace{1.6cm}}, no toda creación humana es arte, como ocurre, \underline{\hspace{1.6cm}}, con una creación científica.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) por otro lado - en cambio - si bien \\[3pt]
+B) además - pero - esto es \\[3pt]
+C) claro está - aunque - incluso \\[3pt]
+D) vale decir - dado que - o \\[3pt]
+E) es decir - no obstante - por ejemplo \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== INFORMACIÓN ELIMINADA & EXERCISE 48 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{INFORMACIÓN ELIMINADA} \\
+\textit{Determine la alternativa que no es pertinente con el tema desarrollado en el texto.}
+
+\vspace{0.2cm}
+\textbf{48.} I. La familia de las cactáceas engloba cerca de 1 800 especies de plantas que se desarrollan de forma resistente. II. La mayoría de los cactos crecen en estado silvestre en regiones tropicales. III. Estas plantas, también, crecen en climas subtropicales y templados de América, sobre todo, México. IV. De estas especies, algunas crecen igualmente en África tropical y la región mediterránea, e incluso han alcanzado difusión como plantas decorativas. V. La forma de la planta y su superficie cérea, a menudo espinosa, facilitan la conservación de la humedad y evita la evaporación.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V & D) IV \\
+B) II & E) III \\
+C) I & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== PLAN DE REDACCIÓN & EXERCISE 49 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{PLAN DE REDACCIÓN} \\
+\textit{Elija la alternativa que presenta la secuencia correcta que deben seguir los enunciados para que el sentido global del texto sea coherente.}
+
+\vspace{0.2cm}
+\textbf{49. ALERTA} \\
+I. Los extorsionadores, por ejemplo, buscan esta información. \\
+II. Los usuarios, del otro lado, no siempre son amigables. \\
+III. Te gusta compartir el amor por tus hijos a través de Facebook. \\
+IV. Uno nunca sabe quién puede tener acceso a estas imágenes. \\
+V. Esta exhibición del amor en Facebook los pone en riesgo.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) III-I-II-V-IV & D) II-I-III-V-IV \\
+B) III-V-IV-II-I & E) I-III-V-IV-II \\
+C) I-V-IV-III-II & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 50 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{50. ZHORÉS IVANOVICH ALFIÓROV} \\
+I. Zhorés Alfiórov recibió en 1972 el premio Lenin, el premio científico en su país. \\
+II. En el año 2000, también, recibió el Premio Nobel de Física, junto con Herbert Kroemer. \\
+III. Desde la infancia, mostró poderes de observación y deducción de los fenómenos naturales. \\
+IV. En 1962, se interesó por la física electrónica de las heteroestructuras de semiconductores. \\
+V. El físico y premio nobel bielorruso Zhorés Ivanovich Alfiórov nació el 15 de marzo de 1930.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I-V-III-IV-II & D) V-I-III-II-IV \\
+B) II-V-III-IV-I & E) IV-III-V-I-II \\
+C) V-III-IV-I-II & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== HUMANIDADES - FILOSOFÍA & EXERCISE 51 ====================
+\noindent\begin{minipage}{\linewidth}
+\begin{center}
+    \textbf{\large HUMANIDADES}
+\end{center}
+\vspace{0.1cm}
+
+\textbf{FILOSOFÍA}
+
+\vspace{0.15cm}
+\textbf{51.} ¿En qué sentido el positivismo supuso una reforma de la sociedad?
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Al prever algunos conflictos sociales en torno a los tipos de conocimientos. \\[3pt]
+B) Por fomentar una revolución religiosa al plantear la religión de la humanidad. \\[3pt]
+C) Por negar toda metafísica, base de las creencias tradicionales de los pueblos. \\[3pt]
+D) Por pretender sumar una nueva religión de carácter universal a las ya existentes. \\[3pt]
+E) Al considerar a las ciencias como el único conocimiento que dirija a la sociedad. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 52 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{52.} Una de las características no corresponde a la obra de Nietzsche.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Critica a la metafísica. \\[3pt]
+B) La moral actual se origina en una moral de esclavos propia del cristianismo. \\[3pt]
+C) Se refiere en muchos de sus escritos a los hombres del futuro. \\[3pt]
+D) Critica los valores establecidos. \\[3pt]
+E) Reivindica la importancia de la ciencia. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== PSICOLOGÍA & EXERCISE 53 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{PSICOLOGÍA}
+
+\vspace{0.15cm}
+\textbf{53.} La memoria hace uso del proceso de \underline{\hspace{1.8cm}} a fin de otorgar un significado a la información que desea almacenar.
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) repaso & D) atención \\
+B) fijación & E) codificación \\
+C) repetición & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== INGLÉS & EXERCISE 54 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{INGLÉS}
+
+\vspace{0.15cm}
+\textbf{54.} Elija la respuesta que presenta correcto sentido en la oración.
+
+\vspace{0.1cm}
+\textit{There is some glass on the floor. She has to \underline{\hspace{1.8cm}} her shoes.}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) wake up & D) get up \\
+B) pick up & E) go out \\
+C) put on & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 55 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{55.} Indique la alternativa que debe insertarse en el siguiente espacio para dar sentido a la oración.
+
+\vspace{0.1cm}
+\textit{Sheyla bought a \underline{\hspace{2.5cm}} sofa.}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) grey shiny new leather \\[3pt]
+B) new leather grey shiny \\[3pt]
+C) shiny new grey leather \\[3pt]
+D) grey new shiny leather \\[3pt]
+E) leather shiny new grey \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 56 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{56.} Marque la alternativa que presenta el uso correcto del tiempo pasado.
+
+\vspace{0.1cm}
+\textit{A: What \underline{\hspace{1.4cm}} their father's cousin \underline{\hspace{1.4cm}} before you go back home?} \\
+\textit{B: Their father's cousin took the bus to work.}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) did - do & D) was - do \\
+B) was - did & E) were - doing \\
+C) were - do & \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== ECONOMÍA & EXERCISE 57 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{ECONOMÍA}
+
+\vspace{0.15cm}
+\textbf{57.} El preservar la estabilidad monetaria depende de
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) la Banca Comercial. \\[3pt]
+B) el Banco de la Nación. \\[3pt]
+C) entidades financieras. \\[3pt]
+D) Banco Central de Reserva. \\[3pt]
+E) la Bolsa de Valores. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 58 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{58.} Mide el valor de la producción de bienes y servicios generados por factores nacionales descontando el consumo de capital fijo.
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Producto nacional neto. \\[3pt]
+B) Producto bruto interno. \\[3pt]
+C) Producto nacional bruto. \\[3pt]
+D) Ingreso nacional bruto. \\[3pt]
+E) Ingreso nacional neto. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 59 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{59.} Desde el punto de vista del gasto, la medición del PBI excluye
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) consumo privado. \\[3pt]
+B) importaciones. \\[3pt]
+C) exportaciones. \\[3pt]
+D) inversión bruta fija. \\[3pt]
+E) consumo público. \\
+\end{tabular}
+\end{minipage}
+\vspace{0.45cm}
+
+% ==================== EXERCISE 60 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{60.} Según el aspecto ilegal, correlacione los conceptos de los tipos de mercado.
+
+\vspace{0.15cm}
+\begin{tabular}{p{1.8cm} p{4.2cm}}
+I. Informal & a) se transan furtivamente bienes debido a que hay regulaciones estatales. \\[4pt]
+II. Ilegal & b) se comercializan productos cuya circulación están prohibidos por la ley. \\[4pt]
+III. Negro & c) incumplen con las exigencias de las leyes como el pago de tributos. \\
+\end{tabular}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Ib, IIa, IIIc & D) Ib, IIc, IIIa \\
+B) Ic, IIb, IIIa & E) Ic, IIa, IIIb \\
+C) Ia, IIc, IIIb & \\
+\end{tabular}
+\end{minipage}
+
+\end{document}
