@@ -1,0 +1,1307 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{babel, decorations.pathmorphing, calc} % Prevents '>' conflict between Spanish babel and TikZ arrows
+\usepackage{enumitem}
+\usepackage{multirow}
+
+% High-fidelity CEPRE-UNI margins
+\geometry{top=2.0cm, bottom=2.5cm, left=2.0cm, right=2.0cm, columnsep=1.2cm, footskip=1.0cm}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.2}
+
+% Authentic CEPRE-UNI Footer with Horizontal Rule and Boxed Page Number
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.8pt}
+\fancyfoot[L]{\textit{\small Segundo Examen Parcial 2020-1 \quad CEPRE - UNI}}
+\fancyfoot[R]{\fbox{\makebox[0.55cm][c]{\textbf{\thepage}}}}
+
+\begin{document}
+\setcounter{page}{1}
+
+\begin{center}\textbf{\large FÍSICA}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 1 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{1.} Si el Sol agota su combustible hasta que su masa se reduce a $1/4$ de la que tiene actualmente, en qué porcentaje cambiaría el periodo de rotación de la tierra.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 25 & D) 100 \\
+B) 50 & E) 125 \\
+C) 75 & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 2 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{2.} Calcule (en $\text{W/m}^2$) la intensidad de una onda sonora que emite unos parlantes a una distancia de $100\text{ m}$, si a una distancia de $40\text{ m}$ la intensidad es de $2\text{ W/m}^2$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0,31 & D) 0,34 \\
+B) 0,32 & E) 0,35 \\
+C) 0,33 & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 3 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{3.} De un resorte que está sostenido del techo se cuelga un bloque de $200\text{ g}$ y se suelta sin estirar el resorte. Calcule aproximadamente la energía (en $\text{mJ}$) del sistema masa-resorte. La constante de elasticidad del resorte es de $40\text{ N/m}$.
+
+(Sug: considere la posición de equilibrio como el nivel de referencia)
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 18 & D) 48 \\
+B) 28 & E) 58 \\
+C) 38 & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 4 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{4.} Un cuerpo se lanza hacia arriba con una rapidez inicial de $20\text{ m/s}$. Calcule aproximadamente en $\text{m}$ la altura donde la energía cinética es la mitad de la inicial.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 6,2 & D) 9,2 \\
+B) 7,2 & E) 10,2 \\
+C) 8,2 & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 5 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{5.} Una pelotita se lanza horizontalmente contra una pared con una rapidez de $25\text{ m/s}$ y rebota con la misma rapidez. La fuerza promedio que la pared ejerce sobre la pelotita es de $5 \times 10^4\text{ N}$ en un tiempo aproximado de $10^{-4}\text{ s}$. Calcule aproximadamente en $\text{Kg.}$ la masa de la pelotita.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0,1 & D) 0,4 \\
+B) 0,2 & E) 0,5 \\
+C) 0,3 & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 6 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{6.} Una barra de cobre de $1\text{ kg}$ de masa flota en mercurio. Calcule aproximadamente en $\text{cm}^3$ el volumen de cobre que está afuera del mercurio. ($\rho_{\text{Cu}} = 8\,900\text{ kg/m}^3$ y $\rho_{\text{Hg}} = 19\,300\text{ kg/m}^3$)
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 20,5 & D) 50,5 \\
+B) 30,5 & E) 60,5 \\
+C) 40,5 & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large QUÍMICA}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 7 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{7.} Dadas las sustancias: $\text{CH}_4$, $\text{CH}_3\text{OH}$, $\text{HCl}$. Se presentan las siguientes proposiciones, con respecto a las fuerzas intermoleculares que unen a estas sustancias:
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Las fuerzas de dispersión de London mantienen unidas a las moléculas de metano, $\text{CH}_4$.
+    \item Las moléculas de $\text{HCl}$ se unen por enlaces puente de hidrógeno.
+    \item Las moléculas de metanol, $\text{CH}_3\text{OH}$, se unen por fuerzas de dispersión de London y enlaces puente de hidrógeno.
+\end{enumerate}
+Son correctas:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) I y II \\
+B) Solo II & E) I y III \\
+C) Solo III & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 8 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{8.} Respecto a los líquidos, ¿cuáles de las siguientes proposiciones son correctas?
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Alta compresibilidad a cualquier presión.
+    \item El movimiento de sus partículas puede acelerarse por agitación.
+    \item Se evaporan fácilmente cuando presentan una alta tensión superficial.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) I y II \\
+B) Solo II & E) II y III \\
+C) Solo III & \\
+\end{tabular}
+\vspace{0.45cm}
+% ==================== EJERCICIO 9 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{9.} Dado el siguiente grupo de compuestos:
+
+$\text{Cl}_2\text{O}$; $\text{BaO}$; $\text{NaOH}$; $\text{H}_2\text{S}$; $\text{KI}$
+
+Indique la cantidad de compuestos binarios.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 1 & D) 4 \\
+B) 2 & E) 5 \\
+C) 3 & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 10 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{10.} Dado el siguiente diagrama de fase genérico:
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Ejes
+\draw[thick, ->] (0,0) -- (0,4.5);
+\draw[thick, ->] (0,0) -- (5.5,0);
+\node[rotate=90, above] at (-0.25, 2.25) {\scriptsize\textbf{PRESIÓN}};
+\node[below] at (2.75, -0.25) {\scriptsize\textbf{TEMPERATURA}};
+
+% Curva sublimación (origen -> punto triple T)
+\draw[thick, blue!70!black] (0.2, 0.15) .. controls (1.2, 0.7) and (1.8, 1.4) .. (2.2, 2.2);
+% Curva fusión (punto triple T -> arriba izquierda)
+\draw[thick, teal!70!black] (2.2, 2.2) .. controls (1.9, 3.0) and (1.6, 3.7) .. (1.4, 4.3);
+% Curva vaporización (punto triple T -> punto crítico)
+\draw[thick, orange!80!black] (2.2, 2.2) .. controls (2.8, 2.6) and (3.5, 3.3) .. (3.8, 3.8);
+
+% Punto triple T
+\fill[black] (2.2, 2.2) circle (2pt);
+\node[below right] at (2.15, 2.2) {\footnotesize\textbf{T}};
+
+% Punto crítico
+\fill[red!75!black] (3.8, 3.8) circle (2pt);
+
+% Puntos A, B, C y trayectoria
+\fill[black] (4.3, 3.0) circle (2.2pt);
+\node[right] at (4.35, 3.0) {\footnotesize\textbf{A}};
+\fill[black] (2.8, 3.0) circle (2.2pt);
+\node[left] at (2.75, 3.0) {\footnotesize\textbf{B}};
+\fill[black] (3.4, 3.0) circle (2.2pt);
+\node[above] at (3.4, 3.05) {\footnotesize\textbf{C}};
+
+\draw[thick, red!75!black, ->] (4.3, 3.0) -- (2.85, 3.0);
+
+% Regiones de fase
+\node at (0.95, 2.7) {\scriptsize\textbf{SÓLIDO}};
+\node at (2.4, 3.85) {\scriptsize\textbf{LÍQUIDO}};
+\node at (3.4, 1.35) {\scriptsize\textbf{GASEOSO}};
+
+% Línea punteada a T crítica
+\draw[dashed, gray] (3.8, 0) -- (3.8, 3.8);
+\node[above right] at (3.8, 0.15) {\footnotesize $\text{T}_{\text{crítica}}$};
+\end{tikzpicture}
+\end{center}
+
+Indique el nombre del cambio de estado físico ocurrido del punto A al punto B.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Condensación & D) Ebullición \\
+B) Licuefacción & E) Sublimación \\
+C) Vaporización & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 11 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{11.} Cuando reaccionan la nornicotina ($\text{C}_9\text{N}_2\text{H}_{12}$) con yoduro de metilo ($\text{ICH}_3$) en medio básico, se obtiene la nicotina ($\text{C}_{10}\text{N}_2\text{H}_{14}$), según la siguiente reacción:
+\[
+\begin{gathered}
+\text{C}_9\text{N}_2\text{H}_{12(s)} + \text{ICH}_{3(l)} + \text{NaOH}_{(ac)} \rightarrow \\
+\text{C}_{10}\text{N}_2\text{H}_{14(s)} + \text{NaI}_{(ac)} + \text{H}_2\text{O}_{(l)}
+\end{gathered}
+\]
+¿Cuántos kilogramos de nicotina se obtendrán con $2,96\text{ Kg}$ de nornicotina y $1,42\text{ Kg}$ de yoduro de metilo?
+
+Masa Atómica: $\text{C}=12$, $\text{H}=1$, $\text{N}=14$, $\text{O}=16$, $\text{I}=127$, $\text{Na}=23$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 0,85 & D) 2,43 \\
+B) 1,42 & E) 3,24 \\
+C) 1,62 & \\
+\end{tabular}
+\vspace{0.45cm}
+
+
+% ==================== EJERCICIO 12 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{12.} Se tiene un gas $\text{P}$ confinado en un balón rígido de 1 litro a condiciones normales de presión y temperatura. Al calentar el balón hasta $100\text{ }^\circ\text{C}$ ocurre la reacción:
+\[
+\text{P}_{(g)} \longrightarrow 2\,\text{Q}_{(g)}
+\]
+Calcule la presión final del balón del gas, en atm.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 1,25 & D) 5,46 \\
+B) 2,50 & E) 8,19 \\
+C) 2,73 & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 13 ====================
+\noindent\begin{minipage}{\linewidth}
+\begin{center}\textbf{\large MATEMÁTICA}\end{center}
+\vspace{0.25cm}
+
+\textbf{13.} La siguiente tabla muestra la distribución de frecuencias correspondiente a las estaturas de un grupo de 80 alumnos del CEPRE UNI.
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|}
+\hline
+\textbf{CLASE} & $f_i$ & $h_i$ & $H_i$ \\
+\hline
+$[1,55 - 1,60\rangle$ & & & \\
+\hline
+$[1,60 - 1,65\rangle$ & & & \\
+\hline
+$[1,65 - 1,70\rangle$ & & $0,\overline{ab}$ & \\
+\hline
+$[1,70 - 1,75\rangle$ & $16$ & & $0,95$ \\
+\hline
+$[1,75 - 1,80]$ & & & \\
+\hline
+\end{tabular}
+\end{center}
+
+Si se sabe que la distribución es simétrica, calcule el porcentaje de alumnos que tiene una talla mínima de $1,65\text{ m}$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 35\% & D) 85\% \\
+B) 50\% & E) 90\% \\
+C) 75\% & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 14 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{14.} En cierta ciudad, el porcentaje de personas que leen los periódicos $X, Y, Z$ se muestran de la siguiente forma:
+
+\begin{center}
+\begin{tabular}{l|l|l}
+$X: 9,8\%$ & $X \text{ e } Y: 5,1\%$ & \\
+$Y: 22,9\%$ & $X \text{ y } Z: 3,7\%$ & $X, Y, Z: 2,4\%$ \\
+$Z: 12,1\%$ & $Y \text{ y } Z: 6\%$ & \\
+\end{tabular}
+\end{center}
+
+Entonces, el porcentaje que la población lee al menos uno de los periódicos es:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 16,4\% & D) 32,4\% \\
+B) 26,6\% & E) 42,4\% \\
+C) 27,6\% & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 15 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{15.} Sea la variable aleatoria $X$: $\text{N}^\circ$ de caras que se obtiene al lanzar una moneda 2 veces. Calcule la esperanza matemática de la variable $X$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{1}{4}$ & D) $1$ \\[8pt]
+B) $\dfrac{2}{4}$ & E) $\dfrac{5}{4}$ \\[8pt]
+C) $\dfrac{3}{4}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 16 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{16.} Determine el mayor valor de $(a + b)$ si
+\[
+\overline{1aa}_{(a+1)} = \overline{b1}_{(b+1)}
+\]
+donde $a, b \in \{1, 2, \dots, 8\}$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 3 & D) 8 \\
+B) 5 & E) 9 \\
+C) 6 & \\
+\end{tabular}
+\vspace{0.45cm}
+% ==================== EJERCICIO 17 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{17.} Para ocupar las jefaturas de infraestructura, economía y administración de cierta institución se han presentado $3$ ingenieros civiles, $2$ economistas y $3$ administradores. Calcule la probabilidad que cada jefatura de infraestructura sea ocupada por un ingeniero civil, la jefatura de economía sea ocupada por un economista y la jefatura de administración sea ocupada por un administrador.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $2/56$ & D) $8/56$ \\
+B) $3/56$ & E) $18/56$ \\
+C) $4/56$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 18 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{18.} Dado el siguiente histograma de frecuencias absolutas:
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Barras del histograma (7 intervalos de ancho 0.7)
+\fill[blue!15] (0.5, 0) rectangle (1.2, 0.55);
+\fill[blue!15] (1.2, 0) rectangle (1.9, 1.15);
+\fill[blue!15] (1.9, 0) rectangle (2.6, 2.35);
+\fill[blue!15] (2.6, 0) rectangle (3.3, 3.25);
+\fill[blue!15] (3.3, 0) rectangle (4.0, 2.35);
+\fill[blue!15] (4.0, 0) rectangle (4.7, 1.15);
+\fill[blue!15] (4.7, 0) rectangle (5.4, 0.55);
+
+% Contornos de las barras
+\draw[thick] (0.5, 0) rectangle (1.2, 0.55);
+\draw[thick] (1.2, 0) rectangle (1.9, 1.15);
+\draw[thick] (1.9, 0) rectangle (2.6, 2.35);
+\draw[thick] (2.6, 0) rectangle (3.3, 3.25);
+\draw[thick] (3.3, 0) rectangle (4.0, 2.35);
+\draw[thick] (4.0, 0) rectangle (4.7, 1.15);
+\draw[thick] (4.7, 0) rectangle (5.4, 0.55);
+
+% Ejes
+\draw[thick, ->] (0, 0) -- (0, 3.9) node[left] {\footnotesize $f_i$};
+\draw[thick, ->] (0, 0) -- (6.0, 0) node[right] {\footnotesize $I_i$};
+
+% Líneas punteadas horizontales y valores en f_i
+\draw[dashed, gray!80] (0, 0.55) -- (4.7, 0.55);
+\node[left] at (0, 0.55) {\scriptsize $30$};
+
+\draw[dashed, gray!80] (0, 1.15) -- (4.0, 1.15);
+\node[left] at (0, 1.15) {\scriptsize $60$};
+
+\draw[dashed, gray!80] (0, 2.35) -- (3.3, 2.35);
+\node[left] at (0, 2.35) {\scriptsize $320$};
+
+\draw[dashed, gray!80] (0, 3.25) -- (2.6, 3.25);
+\node[left] at (0, 3.25) {\scriptsize $540$};
+
+% Marcas de clase del primer (15) y último (85) intervalo
+\draw[thick] (0.85, -0.12) -- (0.85, 0.12);
+\node[below] at (0.85, -0.12) {\scriptsize $15$};
+
+\draw[thick] (5.05, -0.12) -- (5.05, 0.12);
+\node[below] at (5.05, -0.12) {\scriptsize $85$};
+\end{tikzpicture}
+\end{center}
+
+Donde se conocen los siguientes datos: Existen $7$ intervalos de clase, todos los intervalos tienen el mismo ancho, las marcas de clase del primer y último intervalo son $15$ y $85$ respectivamente. Determine la suma de las medidas de tendencia central: media, mediana y moda. Dar como respuesta la suma de cifras del resultado.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 2 & D) 5 \\
+B) 3 & E) 6 \\
+C) 4 & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 19 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{19.} Calcule el valor de ``$a$'' en la siguiente igualdad:
+\[
+\frac{1}{a} = \sqrt[\pi/2]{i^{\left(\frac{1+i}{1-i}\right)}}
+\]
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $e/2$ & D) $3e$ \\
+B) $e$ & E) $e^{\sqrt{3}}$ \\
+C) $2e$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 20 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{20.} Halle uno de los valores reales de ``$\alpha$'' de modo que $-4$ sea el mínimo de la función:
+\[
+f(x) = x^2 + \alpha x - \alpha - 1
+\]
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-6$ & D) $3$ \\
+B) $-1$ & E) $4$ \\
+C) $1$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 21 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{21.} El polinomio $p(x)$, de grado $6$, tiene raíz cúbica exacta, es decir existe un polinomio $q(x)$ tal que: $q^3(x) = p(x)$, además $p(0) = 16$. Si $(3x + 2)$ y $(x - 1)$, son factores de $p(x)$, determine el coeficiente principal de este polinomio (o sea el coeficiente de $x^6$).
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-54$ & D) $27$ \\
+B) $-27$ & E) $54$ \\
+C) $-9$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 22 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{22.} Un polinomio $P(x)$, se ha dividido por $(2x + 1)$ y $(x - 1)$, hallándose los residuos $6$ y $3$ respectivamente. Halle el resto de dividir $P(x)$ por $(2x + 1)(x - 1)$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-2x + 5$ & D) $-5x + 2$ \\
+B) $2x - 5$ & E) $3x - 2$ \\
+C) $5x - 2$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 23 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{23.} Sea $f(x) = x^2 - 4x$.
+
+Indicar los valores de verdad de las siguientes proposiciones:
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Si $\text{Dom}(f) = [0, \infty\rangle \Rightarrow f$ es creciente.
+    \item Si $\text{Dom}(f) = [1, \infty\rangle \Rightarrow f$ es creciente.
+    \item Si $\text{Dom}(f) = [2, \infty\rangle \Rightarrow f$ es creciente.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) FVV & D) FVF \\
+B) FFV & E) VFV \\
+C) VVV & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 24 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{24.} Calcule $(8 + i8\sqrt{3})^7$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $16^7 \left(\dfrac{1}{2} - i\dfrac{\sqrt{3}}{2}\right)$ & D) $8^7 \left(\dfrac{1}{2} - i\dfrac{\sqrt{3}}{2}\right)$ \\[12pt]
+B) $8^7 \left(\dfrac{1}{2} + i\dfrac{\sqrt{3}}{2}\right)$ & E) $16^7 \left(\dfrac{1}{2} + i\dfrac{\sqrt{3}}{2}\right)$ \\[12pt]
+C) $16^7 \left(\dfrac{\sqrt{3}}{2} - \dfrac{i}{2}\right)$ & \\
+\end{tabular}
+\vspace{0.45cm}
+% ==================== EJERCICIO 25 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{25.} Sea $ABC$ un triángulo obtuso en $B$ con $AB = 2\ell\text{ cm}$, $BC = 3\ell\text{ cm}$ y $AC = 4\ell\text{ cm}$ ($\ell > 0$). Determine la longitud (en $\text{cm}$) de la altura trazada desde el vértice $B$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{3}{4}\sqrt{15}\,\ell$ & D) $\dfrac{3}{8}\sqrt{15}\,\ell$ \\[10pt]
+B) $\dfrac{5}{8}\sqrt{15}\,\ell$ & E) $\dfrac{\sqrt{15}}{4}\,\ell$ \\[10pt]
+C) $\dfrac{1}{2}\sqrt{15}\,\ell$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 26 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{26.} En un octógono regular $ABCDEFGH$, inscrito en una circunferencia de radio $R$, halle la distancia del vértice $A$, al punto medio del lado $\overline{DE}$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{R}{2}\sqrt{10 - 3\sqrt{2}}$ & D) $\dfrac{R}{2}\sqrt{10 + 2\sqrt{2}}$ \\[10pt]
+B) $\dfrac{R}{2}\sqrt{10 - 2\sqrt{2}}$ & E) $\dfrac{R}{2}\sqrt{10 + 3\sqrt{2}}$ \\[10pt]
+C) $\dfrac{R}{2}\sqrt{10 + \sqrt{2}}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+% ==================== EJERCICIO 27 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{27.} Se tiene un triángulo rectángulo $ABC$ recto en $B$, de semiperímetro ``$p$'' y donde ``$h$'' es la longitud de la altura relativa a la hipotenusa.
+
+Calcule el área de la región triangular $ABC$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{ph^2}{2p + h}$ & D) $\dfrac{ph}{2p + h}$ \\[10pt]
+B) $\dfrac{hp^2}{2h + p}$ & E) $\dfrac{p^2 h^2}{2p^2 + h^2}$ \\[10pt]
+C) $\dfrac{hp^2}{2p + h}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 28 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{28.} En la figura se muestra una semicircunferencia de centro $O$ y radio $4\text{m}$, $M$ punto medio de $\overline{AB}$. Sabiendo que $m\widehat{AB} = 60^\circ$ y $m\widehat{BC} = 90^\circ$, calcule el área de la región triangular $MOC$ (en $\text{m}^2$).
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Coordenadas exactas: R = 3.2
+% A = 180 deg, B = 120 deg, C = 30 deg, D = 0 deg
+\coordinate (O) at (0,0);
+\coordinate (A) at (180:3.2);
+\coordinate (B) at (120:3.2);
+\coordinate (C) at (30:3.2);
+\coordinate (D) at (0:3.2);
+\coordinate (M) at ($(A)!0.5!(B)$);
+
+% Sombreado suave para el triángulo MOC
+\fill[blue!10] (M) -- (O) -- (C) -- cycle;
+
+% Semicircunferencia y diámetro AD
+\draw[thick] (D) arc (0:180:3.2);
+\draw[thick] (A) -- (D);
+
+% Cuerda AB y segmentos del triángulo MOC
+\draw[thick] (A) -- (B);
+\draw[thick, blue!70!black] (M) -- (O) -- (C) -- cycle;
+
+% Puntos destacados
+\fill[black] (O) circle (1.8pt);
+\fill[black] (M) circle (1.8pt);
+
+% Etiquetas de vértices
+\node[below] at (A) {\footnotesize $A$};
+\node[above left] at (B) {\footnotesize $B$};
+\node[above right] at (C) {\footnotesize $C$};
+\node[below] at (D) {\footnotesize $D$};
+\node[below] at (O) {\footnotesize $O$};
+\node[above left] at (M) {\footnotesize $M$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) 4 & D) 10 \\
+B) 6 & E) 12 \\
+C) 8 & \\
+\end{tabular}
+\vspace{0.45cm}
+% ==================== EJERCICIO 29 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{29.} Si $\alpha$ y $\theta$, son dos ángulos tales que $\alpha + \theta = 225^\circ$, calcular el valor de la siguiente expresión:
+\[
+\frac{\cot \alpha \cdot \cot \theta}{(1 + \cot \alpha)(1 + \cot \theta)}
+\]
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-1$ & D) $\dfrac{1}{4}$ \\[10pt]
+B) $-\dfrac{1}{2}$ & E) $\dfrac{1}{2}$ \\[10pt]
+C) $1$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 30 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{30.} Dado el gráfico mostrado, determine la expresión siguiente:
+\[
+\frac{\sqrt{34} \tan(180^\circ + \theta) \operatorname{sen}(270^\circ + \theta)}{5 \cos(90^\circ + \theta) \csc(180^\circ - \theta)}
+\]
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+% Coordenadas del trapecio rectángulo (base=3.2, altura izq=3.2, altura der=1.28)
+\coordinate (BL) at (0,0);
+\coordinate (BR) at (3.2,0);
+\coordinate (TL) at (0,3.2);
+\coordinate (TR) at (3.2,1.28);
+
+% Relleno suave
+\fill[blue!8] (BL) -- (BR) -- (TR) -- (TL) -- cycle;
+
+% Contorno
+\draw[thick] (BL) -- (BR) -- (TR) -- (TL) -- cycle;
+
+% Ángulos rectos en las esquinas inferiores
+\draw (0, 0.25) -- (0.25, 0.25) -- (0.25, 0);
+\draw (3.2, 0.25) -- (2.95, 0.25) -- (2.95, 0);
+
+% Arco trigonométrico exterior en sentido antihorario (desde el lado inclinado hasta el lado vertical izquierdo)
+\draw[thick, red!75!black, <-] (0, 2.72) arc (270:-30.96:0.48);
+\node at (-0.38, 3.85) {\footnotesize $\theta$};
+
+% Cotas de dimensión
+% Izquierda: 5m
+\draw (-0.45, 0) -- (-0.25, 0);
+\draw (-0.45, 3.2) -- (-0.25, 3.2);
+\draw (-0.35, 0) -- (-0.35, 3.2);
+\node[left] at (-0.4, 1.6) {\footnotesize $5\text{m}$};
+
+% Inferior: 5m
+\draw (0, -0.45) -- (0, -0.25);
+\draw (3.2, -0.45) -- (3.2, -0.25);
+\draw (0, -0.35) -- (3.2, -0.35);
+\node[below] at (1.6, -0.4) {\footnotesize $5\text{m}$};
+
+% Derecha: 2m
+\draw (3.45, 0) -- (3.65, 0);
+\draw (3.45, 1.28) -- (3.65, 1.28);
+\draw (3.55, 0) -- (3.55, 1.28);
+\node[right] at (3.6, 0.64) {\footnotesize $2\text{m}$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-1$ & D) $5$ \\
+B) $2$ & E) $\sqrt{34}$ \\
+C) $3$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 31 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{31.} Dada la función:
+\[
+f(x) = (\operatorname{sen} x)\sqrt{1 - \operatorname{sen}^2 x}, \quad x \in \langle -\infty; +\infty \rangle
+\]
+Determine su valor máximo y su valor mínimo. Dar como respuesta la suma de estos valores.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-\dfrac{1}{4}$ & D) $\dfrac{1}{2}$ \\[10pt]
+B) $-\dfrac{1}{2}$ & E) $\dfrac{1}{4}$ \\[10pt]
+C) $0$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 32 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{32.} Calcule el valor de:
+\[
+L = \operatorname{sen}(2\arctan 3)
+\]
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{1}{5}$ & D) $\dfrac{4}{5}$ \\[10pt]
+B) $\dfrac{2}{5}$ & E) $1$ \\[10pt]
+C) $\dfrac{3}{5}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large RAZONAMIENTO VERBAL}\end{center}
+
+\vspace{0.25cm}
+
+\textbf{CONECTORES LÓGICOS}
+
+\vspace{0.25cm}
+
+Elija la opción que, al insertarse en los espacios dejados, exprese el sentido coherente y preciso del texto.
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 33 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{33.} El alcohol no debe combinarse con bebidas energéticas, \underline{\hspace{1.2cm}} disminuye el control de los impulsos \underline{\hspace{1.2cm}} estimula a que la persona beba más. \underline{\hspace{1.2cm}}, podría producir arritmia.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) pues - o sea - No obstante \\[3pt]
+B) no solo - sino - Sin embargo \\[3pt]
+C) si bien - no solo - Sino \\[3pt]
+D) porque - pero - Por lo tanto \\[3pt]
+E) ya que - y - Asimismo \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{PRECISIÓN LÉXICA EN CONTEXTO}
+
+\vspace{0.25cm}
+
+Elija la alternativa que, al sustituir la palabra subrayada, precise mejor el sentido del enunciado.
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 34 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{34.} Alertar a los jóvenes sobre los efectos nocivos del consumo de comida chatarra es \underline{básico}.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) necesario & D) adecuado \\
+B) forzoso & E) imperante \\
+C) real & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{INFORMACIÓN ELIMINADA}
+
+\vspace{0.25cm}
+
+Elija la alternativa que no corresponde al tema desarrollado en el párrafo.
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 35 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{35.} I. La metacognición es un concepto proveniente de un enfoque cognitivo. II. Se entiende como el conocimiento que el estudiante tiene sobre su propio aprendizaje y el control que ejerce sobre este. III. La toma de conciencia del autoaprendizaje se aborda desde la psicología cognitiva. IV. La metacognición trabaja con estrategias que preparan a los alumnos para tener el control de las tareas, su persona y el ambiente. V. Le permite al estudiante seleccionar las estrategias adecuadas para lograr sus objetivos.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V & D) IV \\
+B) I & E) II \\
+C) III & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{COHERENCIA Y COHESIÓN TEXTUAL}
+
+\vspace{0.25cm}
+
+Elija el orden correcto que deben seguir los enunciados para que el párrafo del texto evidencie coherencia y cohesión adecuadas.
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 36 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{36.} I. Asimismo, cada uno de estos aspectos tenía una escala temporal bien definida. II. El clima aquí cambia muy poco, pero su temperatura varía a través del año ($2\text{ }^\circ\text{C}$) en la base mensual. III. Los estudios climatológicos se interesan en la descripción de los estados atmosféricos típicos en un lugar. IV. Estas investigaciones se describieron en cuatro aspectos. V. En Cartagena, por ejemplo, el clima se define como marino tropical, sub-húmedo y seco.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\text{IV} - \text{III} - \text{V} - \text{I} - \text{II}$ \\[3pt]
+B) $\text{III} - \text{IV} - \text{I} - \text{V} - \text{II}$ \\[3pt]
+C) $\text{V} - \text{II} - \text{III} - \text{IV} - \text{I}$ \\[3pt]
+D) $\text{V} - \text{III} - \text{IV} - \text{I} - \text{II}$ \\[3pt]
+E) $\text{III} - \text{I} - \text{IV} - \text{II} - \text{V}$ \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 37 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{37.} I. Estos son algunos de los más importantes delitos de corrupción previstos actualmente en nuestro ordenamiento jurídico. II. El delito de abuso de autoridad, entonces, prescribirá a los seis años; el de peculado, a los doce años; el de malversación de fondos, a los seis años. III. Prescribirán, segundo, en un tiempo igual al máximo de la pena prevista para el delito. IV. Las reglas de prescripción aplicables a los delitos de corrupción son las reglas generales aplicables a todos los delitos. V. Prescribirán, primero, cuando el tiempo transcurrido supere en una mitad el plazo ordinario de prescripción.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\text{IV} - \text{V} - \text{III} - \text{II} - \text{I}$ \\[3pt]
+B) $\text{I} - \text{V} - \text{III} - \text{II} - \text{IV}$ \\[3pt]
+C) $\text{V} - \text{III} - \text{I} - \text{IV} - \text{II}$ \\[3pt]
+D) $\text{I} - \text{V} - \text{III} - \text{IV} - \text{II}$ \\[3pt]
+E) $\text{IV} - \text{II} - \text{V} - \text{III} - \text{I}$ \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 38 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{38.} I. Si estos valores se viven en la práctica, definirán el comportamiento ético de los empleados. II. Los valores, en este sentido, constituyen la base para la misión, la estrategia y las actividades de organización. III. Estos valores expresan, además, un compromiso con la conducta ética. IV. Muchos de estos valores reflejan ideas como la administración de recursos, la rendición de cuentas, entre otros. V. Los valores son un conjunto de conductas positivas que benefician a cualquier organización.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\text{II} - \text{III} - \text{V} - \text{I} - \text{IV}$ \\[3pt]
+B) $\text{V} - \text{I} - \text{IV} - \text{III} - \text{II}$ \\[3pt]
+C) $\text{V} - \text{II} - \text{IV} - \text{III} - \text{I}$ \\[3pt]
+D) $\text{II} - \text{IV} - \text{III} - \text{V} - \text{I}$ \\[3pt]
+E) $\text{II} - \text{III} - \text{V} - \text{IV} - \text{I}$ \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{ANALOGÍA}
+
+\vspace{0.25cm}
+
+Considerando como referencia la base, escrita en mayúscula, elija la opción que presenta una relación análoga similar.
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 39 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{39.} PARSIMONIA \quad : \quad SOBRIEDAD \quad ::
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) inercia \qquad\quad : impulso \\[3pt]
+B) eficacia \qquad\quad : copiocidad \\[3pt]
+C) opulencia \qquad : riqueza \\[3pt]
+D) desavenencia \quad : hostilidad \\[3pt]
+E) aplomo \qquad\quad : serenidad \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{INCLUSIÓN DE ENUNCIADO}
+
+\vspace{0.25cm}
+
+Elija el enunciado que, al insertarse en el espacio dejado, se articula con el sentido global del texto.
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 40 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{40.} I. Los usuarios de computadora producen una infinidad de información digital. II. Los científicos buscan revolucionar los sistemas de almacenamiento digital imitando un sistema natural: el ADN. III. \underline{\hspace{2.8cm}}. IV. Los científicos afirman que un gramo ($0,04\text{ onzas}$) de ADN artificial podría almacenar de tres millones de discos durante cientos de años. V. Este sistema podría almacenar toda la información digital del planeta.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Todavía no hay ejecución de almacenamiento en el ADN. \\[3pt]
+B) Ya han logrado almacenar distintos formatos en ADN artificial. \\[3pt]
+C) Faltan estudios para que se ejecute el proyecto del ADN. \\[3pt]
+D) Los científicos no cuentan con el respaldo económico para ello. \\[3pt]
+E) El ADN, sin embargo, no puede ser reproducido artificialmente. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 41 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{41.} I. La superficie terrestre varía conforme a una serie de acciones externas. II. \underline{\hspace{2.8cm}}. III. Este fenómeno se conoce con el nombre de erosión.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) La erosión se origina por distintas causas, tales como el arrastre de los glaciares o el fluir de los ríos. \\[3pt]
+B) Estas acciones disgregan y desgastan la materia de unas determinadas zonas y la transportan a otras. \\[3pt]
+C) En las regiones secas, la erosión se debe en su totalidad a la acción del viento que transporta arena. \\[3pt]
+D) Los materiales son transportados después hasta el mar y forman los deltas en las desembocaduras. \\[3pt]
+E) Las partículas extraídas se depositan en forma de sedimentos en las depresiones orográficas. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+
+
+% ==================== EJERCICIO 42 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{DEFINICIONES}
+
+\vspace{0.25cm}
+
+\textbf{42.} Elija la opción que corresponde a la presente definición.
+
+\underline{\hspace{1.8cm}}: Anunciar por revelación, ciencia o conjetura, algo que ha de suceder.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Prever & D) Deducir \\
+B) Augurar & E) Predecir \\
+C) Advertir & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{PLAN DE REDACCIÓN}
+
+\vspace{0.25cm}
+
+Elija la secuencia correcta que deben seguir los enunciados para que la estructura global del texto resulte adecuadamente organizada.
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 43 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{43.} \textbf{BIODIVERSIDAD}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item La diversidad de especies es máxima en los bosques tropicales y arrecifes.
+    \item Existen, por ejemplo, varios cientos de variedades de maíz en el mundo.
+    \item La diversidad genética comprende el conjunto de variedades de plantas y animales.
+    \item Biodiversidad es la diversidad de especies vivientes y de sus características genéticas.
+    \item El número real de estas es difícil de determinar.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\text{I}-\text{III}-\text{II}-\text{V}-\text{IV}$ & D) $\text{V}-\text{III}-\text{I}-\text{IV}-\text{II}$ \\
+B) $\text{IV}-\text{I}-\text{V}-\text{III}-\text{II}$ & E) $\text{I}-\text{V}-\text{IV}-\text{III}-\text{II}$ \\
+C) $\text{III}-\text{V}-\text{II}-\text{IV}-\text{I}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 44 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{44.} \textbf{CORREO ELECTRÓNICO NO DESEADO}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Generalmente, se trata de publicidad engañosa y promoción de pornografía.
+    \item Estos infectan el ordenador de quien los abre.
+    \item Algunos mensajes, no obstante, incluyen virus informáticos.
+    \item Otro correo de tipo fraudulento es aquel que intenta conseguir información bancaria.
+    \item El correo electrónico no deseado se refiere a la recepción de correos no solicitados que llegan a nuestro buzón.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\text{I}-\text{V}-\text{II}-\text{IV}-\text{III}$ & D) $\text{V}-\text{I}-\text{III}-\text{II}-\text{IV}$ \\
+B) $\text{V}-\text{III}-\text{IV}-\text{I}-\text{II}$ & E) $\text{I}-\text{IV}-\text{III}-\text{V}-\text{II}$ \\
+C) $\text{I}-\text{III}-\text{V}-\text{II}-\text{IV}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+\textbf{ANTONIMIA CONTEXTUAL}
+
+\vspace{0.25cm}
+
+Elija la alternativa cuya palabra expresa el sentido contrario de la oración.
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 45 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{45.} El investigador decidió \underline{desistir} en presentar su artículo científico para su publicación.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) descubrir & D) anticipar \\
+B) proseguir & E) detener \\
+C) concurrir & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\textbf{COMPRENSIÓN DE LECTURA}
+
+\vspace{0.25cm}
+
+Lea atentamente el texto y responda correctamente a las preguntas planteadas.
+
+\vspace{0.25cm}
+
+\begin{center}\textbf{Texto 1}\end{center}
+
+\vspace{0.25cm}
+
+Hay una tendencia, quizá exacerbada con el
+advenimiento de las ciencias genómicas, a pen-
+sar que todo está en los genés y que la deter-
+minación de los genes es absoluta. Hay pensa-
+dores, como Richard Dawkins, que abogan por
+esa interpretación, que no es científica. Se pue-
+de ejercer esa racionalidad y llevar las conse-
+cuencias de que nuestros genes nos controlan,
+pero eso nos llevaría a una especie de nihilis-...
+mo. Si ellos nos controlan y nosotros somos una
+especie de receptáculo administrado por ellos,
+¿qué somos nosotros? Por otro lado, siempre.
+se ha pensado en los microorganismos como
+patógenos, pero la mayor parte de los que te-
+nemos son organismos que conviven mutualis-
+tamente con nosotros: hay beneficio mutuo. Se
+habla de los organismos complejos desde que
+aparecieron los seres multicelulares hace 600
+millones de años. Ha habido tiempo para es-
+tablecer diálogos muy importantes y aquí casi
+seríamos dawkinianos. A lo mejor no son los
+genes los que nos controlan, sino nuestros mi-
+croorganismos..
+
+\vspace{0.35cm}
+
+% ==================== EJERCICIO 46 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{46.} El texto se refiere, principalmente,
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) a las consecuencias de la argumentación anticientífica de Richard Dawkins sobre la genética humana. \\[3pt]
+B) al impacto nihilista de toda teoría determinista basada en la idea del control sobre la conducta humana. \\[3pt]
+C) al beneficio mutuo resultado del mutualismo entre los genes humanos y los microorganismos multicelulares. \\[3pt]
+D) a la interpretación del determinismo de los genes y la posibilidad de un determinismo de los microorganismos. \\[3pt]
+E) al desarrollo de las ciencias genómicas y su influencia en nuestra manera de relacionar a los genes con la conducta humana. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 47 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{47.} Se infiere del texto que, si pretendemos explicar el control de los microorganismos en una especie de nuevo determinismo absoluto, entonces
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) el nuevo nihilismo resultante tendría menos influencia. \\[3pt]
+B) tal interpretación carecería también de sustento científico. \\[3pt]
+C) sería posible comprender mejor la naturaleza humana. \\[3pt]
+D) nadie sería capaz de modificar su propia conducta. \\[3pt]
+E) ningún microorganismo sería considerado como patógeno. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{Texto 2}\end{center}
+
+\vspace{0.25cm}
+
+Existe una forma de falsificar la ciencia que
+resulta muy peligrosa: consiste en presentar la
+no ciencia e incluso la anticiencia como si fuese
+ciencia; y en ocasiones, también, en presentar
+a la auténtica ciencia como no científica. Ejem-
+plos difundidos de pseudociencia son la para-
+psicología, el psicoanálisis, la biología creacio-
+nista (por oposición a la biología evolutiva), la
+microeconomía clásica y el comunismo científi-
+co. Ejemplos menos populares, pero igualmen-
+te flagrantes, son la cosmología creacionista
+y los difundidos discursos sobre catástrofes y
+caos que no están acompañados por fórmu-
+las matemáticas. La pseudociencia es peligrosa
+porque hace pasar la especulación desenfrena-
+da por resultados de investigaciones científicas;
+define una mala idea de la actitud científica;
+es accesible a millones de personas (mientras
+que la auténtica ciencia es difícil y, por ende,
+intelectualmente elitista); se ha convertido en
+un negocio multimillonario a costa de la cre-
+dulidad popular; posee el apoyo de poderosos
+grupos de presión (en ocasiones iglesias o par-.
+tidos políticos enteros) y goza de la simpatía
+de los medios de comunicación masiva.
+
+\vspace{0.35cm}
+
+% ==================== EJERCICIO 48 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{48.} Si los discursos sobre catástrofes estuvieran acompañados consistentemente por fórmulas matemáticas, entonces
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) la especulación sin control sería su principal característica. \\[3pt]
+B) aún seguirían siendo catalogados como seudocientíficos. \\[3pt]
+C) se tendría argumentos para desconfiar de la matemática. \\[3pt]
+D) habría buenas razones para atribuirles estatus científico. \\[3pt]
+E) gozarían de mayor popularidad entre la opinión pública. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 49 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{49.} ¿Cuál es el tema central del texto?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) El lamentable carácter elitista de la ciencia \\[3pt]
+B) La simpatía de la que goza la pseudociencia \\[3pt]
+C) La pseudociencia como una actividad inocua \\[3pt]
+D) El éxito en la promoción de la pseudociencia \\[3pt]
+E) La naturaleza perniciosa de la pseudociencia \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 50 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{50.} Se deduce que la especulación desenfrenada supone
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) poca inversión pública en ciencia. \\[3pt]
+B) oposición de los grupos de presión. \\[3pt]
+C) elitismo entre quienes la practican. \\[3pt]
+D) ausencia del control experimental. \\[3pt]
+E) una buena actitud del científico. \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large HUMANIDADES}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 51 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{51.} Indique qué hormona es la responsable de la mezcla de emoción, miedo y ansiedad que tienen los postulantes cuando están rindiendo un examen de admisión a la UNI.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Melatonina \\[3pt]
+B) Tiroxina \\[3pt]
+C) Insulina \\[3pt]
+D) Adrenalina \\[3pt]
+E) Testosterona \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 52 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{52.} Filósofo que señala la existencia de dos fuerzas cósmicas que ordenan el mundo: el Amor y el Odio.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Anaxágoras \\[3pt]
+B) Parménides \\[3pt]
+C) Tales de Mileto \\[3pt]
+D) Anaximandro \\[3pt]
+E) Empédocles \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+% ==================== EJERCICIO 53 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{53.} Dadas las siguientes afirmaciones en relación al sistema financiero.
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item COFIDE es parte del sistema financiero No Bancario.
+    \item Los bonos y acciones son parte del mercado de capitales.
+    \item Según la oportunidad de negociación los mercados financieros pueden ser directos e indirectos.
+\end{enumerate}
+Señale la alternativa correcta.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) II y III \\
+B) Solo II & E) I, II y III \\
+C) I y II & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 54 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{54.} Las exportaciones son una de las formas de comercio internacional; cuando el Perú hace envíos de espárragos a Francia, señale si son
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Exportaciones tradicionales
+    \item Exportaciones básicas
+    \item Exportaciones no tradicionales
+\end{enumerate}
+La alternativa correcta es
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) Solo I y II \\
+B) Solo II & E) Solo II y III \\
+C) Solo III & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 55 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{55.} El incremento de la capacidad productiva en el sistema económico se realiza a través de
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) el ahorro \\[3pt]
+B) la inversión \\[3pt]
+C) la comercialización \\[3pt]
+D) el financiamiento \\[3pt]
+E) el gasto de gobierno \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 56 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{56.} Decir que el conocimiento se funda en los fenómenos, más no en los hechos fundamentales es una postura
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) dogmática \\[3pt]
+B) racionalista \\[3pt]
+C) subjetiva \\[3pt]
+D) positivista \\[3pt]
+E) idealista \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 57 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{57.} En el Perú que institución es la encargada de preservar la estabilidad monetaria y regular la cantidad de dinero circulante? Marque la alternativa correcta.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Banco de la Nación \\[3pt]
+B) Superintendencia de Bolsa de Valores \\[3pt]
+C) Banco Central de Reserva del Perú \\[3pt]
+D) Superintendencia de Banca y Seguros y AFPs \\[3pt]
+E) Ministerio de Economía y Finanzas \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large INGLÉS}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 58 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{58.} Indique la alternativa que debe insertarse en los siguientes espacios para hacer uso correcto del tiempo pasado.
+
+\textit{A: How much did the hotel cost last weekend?}
+
+\textit{B: \underline{\hspace{2.8cm}}}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) It costs S/ 500 \\[3pt]
+B) It cost S/ 500 \\[3pt]
+C) It's cost S/ 500 \\[3pt]
+D) It didn't costs S/ 500 \\[3pt]
+E) It did costs S/ 500 \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 59 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{59.} ¿Cuál de las preposiciones debemos insertar para que la oración esté escrita correctamente?
+
+\textit{The accident was my fault, so I had to pay for the damage \underline{\hspace{1.8cm}} the other car.}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) on & D) to \\
+B) for & E) at \\
+C) in & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 60 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{60.} Indique la alternativa que debe insertarse en el espacio dejado para dar sentido a la oración.
+
+\textit{It was a boring day. Our friend \underline{\hspace{1.8cm}} anything.}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) didn't \\[3pt]
+B) wasn't do \\[3pt]
+C) didn't do \\[3pt]
+D) don't do \\[3pt]
+E) weren't do \\[3pt]
+\end{tabular}
+\vspace{0.45cm}
+
+\end{document}

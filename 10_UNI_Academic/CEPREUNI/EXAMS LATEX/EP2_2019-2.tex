@@ -1,0 +1,1346 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{babel, decorations.pathmorphing, calc} % Prevents '>' conflict between Spanish babel and TikZ arrows
+\usepackage{enumitem}
+\usepackage{multirow}
+
+% High-fidelity CEPRE-UNI margins
+\geometry{top=2.0cm, bottom=2.5cm, left=2.0cm, right=2.0cm, columnsep=1.2cm, footskip=1.0cm}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.2}
+
+% Authentic CEPRE-UNI Footer with Horizontal Rule and Boxed Page Number
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.8pt}
+\fancyfoot[L]{\textit{\small CEPRE UNI \quad SEGUNDO EXAMEN PARCIAL 2019-II}}
+\fancyfoot[R]{\fbox{\makebox[0.55cm][c]{\textbf{\thepage}}}}
+
+\begin{document}
+\setcounter{page}{1}
+
+
+\vspace{0.25cm}
+
+\begin{center}
+    \textbf{\large FÍSICA}
+\end{center}
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 01 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{01.} Tres masas de $100\text{ g}$, $200\text{ g}$ y $100\text{ g}$ están colocadas en los puntos $(2,2)$, $(1,1)$ y $(4,0)$, respectivamente. Las coordenadas $x$, $y$ del centro de masa de este sistema de partículas (en m), respectivamente son:
+
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Ejes
+    \draw[->, thick] (-0.3, 0) -- (5.2, 0) node[below] {\footnotesize $x(\text{m})$};
+    \draw[->, thick] (0, -0.3) -- (0, 3.2) node[left] {\footnotesize $y(\text{m})$};
+    % Marcas en ejes
+    \foreach \x in {1,2,3,4} {
+        \draw (\x, 0.08) -- (\x, -0.08) node[below] {\footnotesize \x};
+    }
+    \foreach \y in {1,2} {
+        \draw (0.08, \y) -- (-0.08, \y) node[left] {\footnotesize \y};
+    }
+    % Líneas punteadas de coordenadas
+    \draw[dashed, gray] (0, 2) -- (2, 2) -- (2, 0);
+    \draw[dashed, gray] (0, 1) -- (1, 1) -- (1, 0);
+    % Masas
+    \fill[blue!70!black] (2, 2) circle (0.11) node[above right, black] {\footnotesize $100\text{ g}$};
+    \fill[red!70!black] (1, 1) circle (0.14) node[above right, black] {\footnotesize $200\text{ g}$};
+    \fill[blue!70!black] (4, 0) circle (0.11) node[above, yshift=3pt, black] {\footnotesize $100\text{ g}$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1; 2$ & D) $0,5; 1,5$ \\
+B) $2; 1$ & E) $1,5; 1$ \\
+C) $2; 0,5$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 02 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{02.} La frecuencia de oscilación de un sistema masa-resorte es $\nu$ con una masa $m$. Determine la masa que debería tener el sistema para que la frecuencia de oscilaciones sea $2\nu$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{m}{4}$ & D) $2m$ \\[6pt]
+B) $\dfrac{m}{2}$ & E) $4m$ \\[6pt]
+C) $m$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 03 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{03.} En la figura se muestra una onda en una cuerda en los instantes $t_1 = 0$ y $t_2 = 2\text{ ms}$. Determine la velocidad de propagación (en $\text{m/s}$) de la onda en la cuerda.
+
+$T > t_2$, donde $T$ es el periodo.
+
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Onda 1 (t1 = 0 s)
+    \begin{scope}[yshift=2.2cm]
+        \draw[->, thick] (-0.2, 0) -- (6.8, 0) node[right] {\footnotesize $x(\text{cm})$};
+        \draw[->, thick] (0, -1.0) -- (0, 1.3) node[left] {\footnotesize $y(\text{cm})$};
+        \draw[thick, blue!75!black, smooth, samples=100, domain=0:6.2] plot (\x, {0.85*sin(deg(\x*pi/2))});
+        \foreach \x/\lbl in {1/2, 2/4, 3/6, 4/8, 5/10, 6/12} {
+            \draw (\x, 0.08) -- (\x, -0.08);
+            \node[below, fill=white, inner sep=1pt] at (\x, -0.1) {\scriptsize \lbl};
+        }
+        \node[left] at (0, -0.18) {\scriptsize $0$};
+        \node[above] at (5.5, 0.95) {\footnotesize $t_1 = 0\text{ s}$};
+    \end{scope}
+    % Onda 2 (t2 = 2 ms)
+    \begin{scope}[yshift=0cm]
+        \draw[->, thick] (-0.2, 0) -- (6.8, 0) node[right] {\footnotesize $x(\text{cm})$};
+        \draw[->, thick] (0, -1.0) -- (0, 1.3) node[left] {\footnotesize $y(\text{cm})$};
+        \draw[thick, red!75!black, smooth, samples=100, domain=0:6.2] plot (\x, {-0.85*sin(deg(\x*pi/2))});
+        \foreach \x/\lbl in {1/2, 2/4, 3/6, 4/8, 5/10, 6/12} {
+            \draw (\x, 0.08) -- (\x, -0.08);
+            \node[below, fill=white, inner sep=1pt] at (\x, -0.1) {\scriptsize \lbl};
+        }
+        \node[left] at (0, -0.18) {\scriptsize $0$};
+        \node[above] at (5.5, 0.95) {\footnotesize $t_2 = 2\text{ ms}$};
+    \end{scope}
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $2$ & D) $15$ \\
+B) $8$ & E) $20$ \\
+C) $10$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 04 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{04.} Un envase contiene una capa de agua de $2\text{ cm}$ de altura y una capa de aceite de $3\text{ cm}$ de altura. Calcule la presión manométrica (en $\text{Pa}$) que hay en la superficie de separación aceite-agua.
+
+Densidad del aceite $= 0,6\text{ g/cm}^3$.
+
+Densidad del agua $= 1\text{ g/cm}^3$.
+
+$g = 9,81\text{ m/s}^2$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $58,86$ & D) $235,44$ \\
+B) $117,72$ & E) $294,31$ \\
+C) $176,58$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 05 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{05.} Se lanza un cuerpo desde el suelo, con una rapidez de $10\text{ m/s}$ verticalmente hacia arriba. A una altura de $5\text{ m}$ su energía cinética es de $3,61\text{ J}$. Calcule la masa del cuerpo. No considere la fuerza de rozamiento del aire.
+
+$g = 9,81\text{ m/s}^2$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1,9$ & D) $7,6$ \\
+B) $3,8$ & E) $9,5$ \\
+C) $5,7$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 06 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{06.} En el dibujo, la masa del bloque A es 4 veces la masa del bloque B. En el inicio el sistema se mueve con rapidez inicial $V_0$ y después de cierto tiempo se detiene. El trabajo realizado por la fuerza gravitatoria es de $10\text{ J}$ y de la fuerza de fricción es de $-16\text{ J}$. Calcule aproximadamente la aceleración, en $\text{m/s}^2$ con la que se mueven los bloques.
+
+$g = 9,81\text{ m/s}^2$
+
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Superficie horizontal y vertical (mesa/pared)
+    \fill[gray!15] (0, 0) -- (3.8, 0) -- (3.8, -2.5) -- (3.5, -2.5) -- (3.5, -0.3) -- (0, -0.3) -- cycle;
+    \draw[thick] (0, 0) -- (3.8, 0) -- (3.8, -2.5);
+    % Achurado de superficie
+    \foreach \x in {0.2, 0.5, ..., 3.5} {
+        \draw (\x, 0) -- (\x-0.18, -0.22);
+    }
+    \foreach \y in {-0.3, -0.6, ..., -2.4} {
+        \draw (3.8, \y) -- (3.58, \y-0.18);
+    }
+    % Polea en la esquina
+    \draw[thick] (3.8, 0) -- (4.05, 0.25);
+    \fill[gray!30] (4.05, 0.25) circle (0.22);
+    \draw[thick] (4.05, 0.25) circle (0.22);
+    \fill (4.05, 0.25) circle (0.04);
+    % Bloque A
+    \fill[blue!15] (1.0, 0.02) rectangle (2.3, 0.85);
+    \draw[thick] (1.0, 0.02) rectangle (2.3, 0.85);
+    \node at (1.65, 0.435) {\textbf{A}};
+    % Cuerda
+    \draw[thick] (2.3, 0.47) -- (4.05, 0.47);
+    \draw[thick] (4.27, 0.25) -- (4.27, -1.2);
+    % Bloque B
+    \fill[orange!20] (4.02, -1.75) rectangle (4.52, -1.2);
+    \draw[thick] (4.02, -1.75) rectangle (4.52, -1.2);
+    \node at (4.27, -1.475) {\footnotesize \textbf{B}};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,14$ & D) $3,21$ \\
+B) $1,18$ & E) $4,11$ \\
+C) $2,27$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\begin{center}
+    \textbf{\large QUÍMICA}
+\end{center}
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 07 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{07.} La siguiente gráfica muestra la variación de la presión de vapor ($P_V$) de los líquidos A, B y C en función de la temperatura. Al respecto, señale la alternativa que presenta la secuencia correcta después de determinar si las proposiciones dadas son verdaderas (V) o falsas (F).
+
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Ejes
+    \draw[->, thick] (0, 0) -- (5.5, 0) node[below] {\footnotesize $t(^\circ\text{C})$};
+    \draw[->, thick] (0, 0) -- (0, 4.3) node[left, align=center] {\footnotesize $P_V$\\[-2pt]\scriptsize mmHg};
+    % Línea 760 mmHg
+    \draw[dashed, gray!80!black] (0, 3.2) -- (4.6, 3.2);
+    \node[left] at (0, 3.2) {\scriptsize $760$};
+    % Curvas A, B, C
+    \draw[thick, red!75!black] (0.4, 0.35) .. controls (1.6, 0.6) and (2.1, 1.8) .. (2.4, 3.6) node[above] {\footnotesize A};
+    \draw[thick, blue!75!black] (0.4, 0.25) .. controls (2.2, 0.5) and (2.9, 1.8) .. (3.3, 3.6) node[above] {\footnotesize B};
+    \draw[thick, green!55!black] (0.4, 0.15) .. controls (2.9, 0.4) and (3.8, 1.8) .. (4.3, 3.6) node[above] {\footnotesize C};
+    % Marca T1
+    \draw (2.5, 0.08) -- (2.5, -0.08) node[below] {\footnotesize $T_1$};
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item A es más volátil que B y C.
+    \item A $T_1$, la tensión superficial de C es mayor que la de A y B.
+    \item La temperatura de ebullición normal de A es mayor que la de B y C.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) VVV & D) FVV \\
+B) VVF & E) FFV \\
+C) VFV & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 08 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{08.} Dadas las siguientes proposiciones referidas a los sólidos cristalinos, ¿cuáles son correctas?
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+\item En los compuestos iónicos, las fuerzas de atracción entre las partículas son electrostáticas.
+\item Las partículas que constituyen un sólido pueden ser átomos, iones o moléculas.
+\item La forma que adoptan, depende del recipiente donde se encuentran.
+\end{enumerate}
+\end{minipage}
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) I y II \
+B) Solo II & E) II y III \
+C) Solo III & \
+\end{tabular}
+\vspace{0.45cm}
+
+% --- EJERCICIO 09 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{09.} Indique usted la alternativa que contiene al grupo de compuestos que pertenecen a una misma función química.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\text{Ni(OH)}_3$; $\text{HIO}_3$; $\text{NaHSnO}_2$ \\[3pt]
+B) $\text{Cr}_2(\text{SO}_4)_3$; $\text{Na}_2\text{CO}_3$; $\text{NaClO}$ \\[3pt]
+C) $\text{H}_3\text{AsO}_4$; $\text{K}_2\text{CrO}_4$; $\text{NaNO}_3$ \\[3pt]
+D) $\text{KNO}_2$; $\text{Cr}_2\text{O}_3$; $\text{KClO}_3$ \\[3pt]
+E) $\text{KNaS}$; $\text{SnCl}_4$; $\text{Cu(NO}_3)_2$ \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 10 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{10.} Los productos de la fermentación se usan para incrementar el volumen del pan. Si la temperatura de fermentación, a $1\text{ atm}$, es $27\text{ }^\circ\text{C}$. ¿Cuántos litros de gas $\text{CO}_2$ se produce en la fermentación de $1800\text{ gramos}$ de glucosa?
+
+\[
+\text{C}_6\text{H}_{12}\text{O}_{6(\text{s})} \xrightarrow{27\text{ }^\circ\text{C}} 2\,\text{C}_2\text{H}_5\text{OH}_{(\ell)} + 2\,\text{CO}_{2(\text{g})}
+\]
+
+Masa atómica molar: $\text{H} = 1$; $\text{C} = 12$; $\text{O} = 16$
+
+$R = 0,082\,\dfrac{\text{atm}\,\text{L}}{\text{mol}\,\text{K}}$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $123$ & D) $492$ \\
+B) $246$ & E) $984$ \\
+C) $369$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 11 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{11.} El óxido de hierro (III) reacciona con el monóxido de carbono, obteniéndose hierro, según la reacción:
+
+\[
+\text{Fe}_2\text{O}_{3(\text{s})} + 3\,\text{CO}_{(\text{g})} \longrightarrow 2\,\text{Fe}_{(\text{s})} + 3\,\text{CO}_{2(\text{g})}.
+\]
+
+Si $150\text{ g}$ de $\text{Fe}_2\text{O}_3$ reaccionan con suficiente cantidad de $\text{CO}$, se obtienen $1,56\text{ moles}$ de hierro. ¿Cuál es el porcentaje de rendimiento o eficiencia de la reacción?
+
+Masa atómica molar: $\text{O} = 16$; $\text{Fe} = 56$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $70,0$ & D) $83,2$ \\
+B) $78,2$ & E) $90,0$ \\
+C) $80,0$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 12 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{12.} Se presenta el diagrama de fase de un compuesto desconocido. Si el punto ``O'' es el punto triple. Indique cuál de las proposiciones son correctas:
+
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Ejes
+    \draw[->, thick] (0, 0) -- (5.5, 0) node[below, pos=0.5, yshift=-4pt] {\footnotesize Temperatura ($^\circ\text{C}$)};
+    \draw[->, thick] (0, 0) -- (0, 4.2) node[above, rotate=90, pos=0.5, yshift=6pt] {\footnotesize Presión (atm)};
+    % Curvas de equilibrio
+    \draw[thick, blue!75!black] (0.5, 0.4) .. controls (1.5, 0.7) and (2.2, 1.3) .. (2.6, 2.0);
+    \draw[thick, red!75!black] (2.6, 2.0) .. controls (3.0, 2.6) and (3.3, 3.2) .. (3.5, 3.8);
+    \draw[thick, green!55!black] (2.6, 2.0) .. controls (3.3, 2.3) and (4.0, 2.7) .. (4.7, 3.4);
+    % Puntos O, B, x, y
+    \fill (2.6, 2.0) circle (0.07) node[above left] {\footnotesize $O$};
+    \node[right] at (3.5, 3.6) {\footnotesize $B$};
+    \fill (1.1, 1.5) circle (0.05) node[right] {\footnotesize $x$};
+    \fill (3.1, 1.5) circle (0.05) node[right] {\footnotesize $y$};
+\end{tikzpicture}
+\end{center}
+
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item En la curva OB existe un equilibrio de dos fases.
+    \item El cambio de estado, para pasar del punto $x$ al punto $y$, se denomina fusión.
+    \item En el punto $y$, el compuesto es un líquido.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Solo I & D) I y II \\
+B) Solo II & E) I y III \\
+C) Solo III & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 13 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{13.} Se tiene una baraja de $52$ cartas. Determine la probabilidad de que al extraer una carta sea espada o as.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{1}{13}$ & D) $\dfrac{4}{13}$ \\[8pt]
+B) $\dfrac{2}{13}$ & E) $\dfrac{5}{13}$ \\[8pt]
+C) $\dfrac{3}{13}$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 14 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{14.} Se tiene $100$ panetones y se observa que $64$ tienen pasas y los restantes no. ¿Cuál es la probabilidad de que al escoger $5$ panetones a la vez, se obtenga $3$ panetones con pasas y $2$ sin pasas?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,2234$ & D) $0,3486$ \\
+B) $0,2413$ & E) $0,4485$ \\
+C) $0,2591$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 15 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{15.} Un ama de casa ha comprado en una bodega igual número de kilogramos de azúcar a $3,50\text{ soles}$, de frijoles a $8,50\text{ soles}$ y de arroz a $4,50\text{ soles}$. Si el importe total ha sido de $594\text{ soles}$. ¿Cuántos kilogramos compró de cada producto?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $16$ & D) $32$ \\
+B) $26$ & E) $36$ \\
+C) $28$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 16 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{16.} Dados los siguientes datos:
+\[
+6\,;\; 8\,;\; 13\,;\; 4\,;\; 12\,;\; 12\,;\; 8\,;\; 7\,;\; 4\,;\; 13\,;\; 15\,;\; 7\,;\; 8
+\]
+la suma de la media, moda y mediana es:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $21$ & D) $24$ \\
+B) $22$ & E) $25$ \\
+C) $23$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+% --- EJERCICIO 17 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{17.} En los resultados de un examen se observó lo siguiente:
+
+El $72\%$ de los evaluados tiene a lo más nota $15$. El $47\%$ de los evaluados tiene una nota menor a $11$. La nota mínima aprobatoria es $11$. ¿Qué porcentaje de los aprobados tiene a lo más la nota $15$?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $48\%$ & D) $42\%$ \\
+B) $47,17\%$ & E) $41,3\%$ \\
+C) $46\%$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 18 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{18.} Se cumple que $\overline{(2a)bad}_{(5)} = \overline{7ad}_{(9)}$, determine la suma de las bases en las cuales $\overline{ab(a+b)a}$ se escribe con cuatro cifras.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $37$ & D) $70$ \\
+B) $57$ & E) $77$ \\
+C) $65$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 19 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{19.} Sean $P(x)$ y $Q(x)$ polinomios que verifican lo siguiente:
+\begin{align*}
+P(x) \cdot Q(x) &= (2x+3)^3(x-2)^3(x+2)^5 \\
+\text{MCM}(P(x), Q(x)) &= (2x+3)^2(x+2)^3(x-2)^3
+\end{align*}
+Entonces el número de factores primos distintos que tiene el $\text{MCD}$ es:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1$ & D) $4$ \\
+B) $2$ & E) $5$ \\
+C) $3$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 20 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{20.} ¿Qué lugar ocupa en el desarrollo del cociente notable $\dfrac{x^{40} - y^{20}}{x^2 - y}$ el término que tiene como grado absoluto $36$?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) primero & D) cuarto \\
+B) segundo & E) quinto \\
+C) tercero & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 21 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{21.} Simplifique:
+\[
+\frac{(a+b+c)(a-b+c)}{(a+c+bi)^2 + (a+c-bi)^2}
+\]
+donde: $a, b$ y $c \in \mathbb{R}$, $i = \sqrt{-1}$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{1}{5}$ & D) $\dfrac{1}{3}$ \\[8pt]
+B) $\dfrac{2}{7}$ & E) $\dfrac{1}{2}$ \\[8pt]
+C) $\dfrac{1}{4}$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 22 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{22.} Halle la parte imaginaria del complejo definido por:
+\[
+Z = (1+2i)^2 + (1+3i)^2 + (1+4i)^2 + \dots + [1+(n+1)i]^2
+\]
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $n$ & D) $n(n+3)$ \\
+B) $n+1$ & E) $(n+1)(n+2)$ \\
+C) $n(n-1)$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 23 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{23.} Indique la alternativa correcta después de determinar si cada proposición es verdadera (V) o falsa (F) según el orden dado.
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Existen funciones que no poseen mínimo pero en valor absoluto sí poseen mínimo.
+    \item Si $f$ es una función impar, entonces la función $g = |f|$ es par.
+    \item Sean $A = \{1, 2, 3, 5, 7\}$, $B = \{1, 3, 6, 7, 8, 9\}$, definamos $f = \{(2,1), (3,6), (5,7), (7,7)\} \subset A \times B$, entonces $f$ es una función.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) VVV & D) FVF \\
+B) VVF & E) FFF \\
+C) VFF & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 24 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{24.} Sea $f : [a; b] \longrightarrow [-1; 5]$
+
+donde $f(x) = \sqrt[3]{x - 1}$ es biyectiva.
+
+Halle el valor de $a + b$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $124$ & D) $127$ \\
+B) $125$ & E) $128$ \\
+C) $126$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+% --- EJERCICIO 25 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{25.} En la siguiente figura, $\widehat{BC}$ y $\widehat{DE}$ son arcos de dos circunferencias concéntricas cuyas longitudes son $x$, $y$ respectivamente. Si $\dfrac{y}{x} = k$ (dato). Halle $\overline{BD}$, sabiendo que el radio de la circunferencia mayor mide $R$.
+
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Centro A y radios
+    \coordinate (A) at (0, 0);
+    \coordinate (B) at (2.8, 0);
+    \coordinate (D) at (4.4, 0);
+    \coordinate (C) at ({2.8*cos(42)}, {2.8*sin(42)});
+    \coordinate (E) at ({4.4*cos(42)}, {4.4*sin(42)});
+    % Segmentos
+    \draw[thick] (A) -- (D);
+    \draw[thick] (A) -- (E);
+    % Arcos concéntricos
+    \draw[thick, blue!75!black] (B) arc (0:42:2.8) node[midway, right, xshift=1pt, black] {\footnotesize $x$};
+    \draw[thick, red!75!black] (D) arc (0:42:4.4) node[midway, right, xshift=1pt, black] {\footnotesize $y$};
+    % Puntos y etiquetas
+    \fill (A) circle (0.05) node[left] {\footnotesize $A$};
+    \fill (B) circle (0.05) node[below] {\footnotesize $B$};
+    \fill (D) circle (0.05) node[below] {\footnotesize $D$};
+    \fill (C) circle (0.05) node[above left] {\footnotesize $C$};
+    \fill (E) circle (0.05) node[above left] {\footnotesize $E$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\left(\dfrac{k-2}{k}\right)R$ & D) $\left(\dfrac{k-1}{k+1}\right)R$ \\[10pt]
+B) $\left(\dfrac{k}{k+1}\right)R$ & E) $kR$ \\[10pt]
+C) $\left(\dfrac{k-1}{k}\right)R$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 26 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{26.} En la figura mostrada, calcule el valor del área máxima (en $\text{m}^2$) de la región sombreada, sabiendo que $AM = 20\text{ m}$.
+
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Coordenadas
+    \coordinate (A) at (0, 0);
+    \coordinate (B) at (1.5, 2.0);
+    \coordinate (C) at (4.17, 0);
+    \coordinate (M) at (5.4, 0);
+    % Región sombreada (triángulo BCM)
+    \fill[blue!20] (B) -- (C) -- (M) -- cycle;
+    % Líneas del triángulo
+    \draw[thick] (A) -- (B) -- (M) -- cycle;
+    \draw[thick] (B) -- (C);
+    % Ángulo 53°
+    \draw[red!75!black] (0.55, 0) arc (0:53:0.55);
+    \node at (0.85, 0.35) {\scriptsize $53^\circ$};
+    % Etiquetas de vértices
+    \node[below left] at (A) {\footnotesize $A$};
+    \node[above] at (B) {\footnotesize $B$};
+    \node[below] at (C) {\footnotesize $C$};
+    \node[below right] at (M) {\footnotesize $M$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $20$ & D) $23$ \\
+B) $21$ & E) $24$ \\
+C) $22$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+
+% --- EJERCICIO 27 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{27.} En la figura mostrada, $T$ es punto de tangencia, $m\widehat{TC} = m\widehat{DE}$ y $AB = 4\text{ cm}$, $BT = 5\text{ cm}$. Calcule $\overline{AC}$ (en $\text{cm}$).
+
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68, rotate=-6]
+    % Circunferencia centrada en (0,0) con radio R = 1.5
+    \def\R{1.5}
+    \coordinate (O) at (0, 0);
+    % Punto de tangencia T y recta tangente vertical (rotada -6 grados)
+    \coordinate (T) at (-1.5, 0);
+    \coordinate (Tbottom) at (-1.5, -1.05);
+    \coordinate (B) at (-1.5, 2.05);
+    \coordinate (A) at (-1.5, 3.05);
+    % Puntos C, D, E sobre la circunferencia (A-C-E y B-C-D colineales)
+    \coordinate (C) at (-0.1307, 1.4943);
+    \coordinate (D) at (1.1351, 0.9806);
+    \coordinate (E) at (1.4656, -0.3193);
+    % Circunferencia
+    \draw[thick] (O) circle (\R);
+    % Recta tangente por A, B, T
+    \draw[thick, red!75!black] (A) -- (Tbottom);
+    % Secantes ACE y BCD, y cuerda TE
+    \draw[thick, blue!75!black] (A) -- (E);
+    \draw[thick] (B) -- (D);
+    \draw[thick] (T) -- (E);
+    % Puntos y etiquetas
+    \fill (A) circle (0.045) node[above left] {\footnotesize $A$};
+    \fill (B) circle (0.045) node[left] {\footnotesize $B$};
+    \fill (T) circle (0.045) node[left] {\footnotesize $T$};
+    \fill (C) circle (0.045) node[above right] {\footnotesize $C$};
+    \fill (D) circle (0.045) node[right] {\footnotesize $D$};
+    \fill (E) circle (0.045) node[right] {\footnotesize $E$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $2$ & D) $5$ \\
+B) $3$ & E) $6$ \\
+C) $4$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+
+% --- EJERCICIO 28 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{28.} En un polígono convexo regular cuyo número de lados es mayor que $3$, se cumple que el número de triángulos formados al unir un vértice del polígono con los otros vértices es al número de triángulos formados al unir un punto interior con todos los vértices del polígono como el número de ángulos rectos contenido en la suma de ángulos interiores es al número total de diagonales del polígono, halle el número de lados de dicho polígono:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $8$ & D) $5$ \\
+B) $7$ & E) $4$ \\
+C) $6$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 29 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{29.} Considerando que $x > 0$, a partir de la ecuación:
+\[
+\arctan(x) + \operatorname{arcsec}\left(\frac{2}{x}\right) = \frac{\pi}{2}
+\]
+Determine el valor de $x$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\sqrt{2}$ & D) $\sqrt{7}$ \\
+B) $\sqrt{3}$ & E) $\sqrt{10}$ \\
+C) $\sqrt{5}$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 30 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{30.} Si $\sqrt{5}\tan^2\theta - \tan\theta - \sqrt{5} = 0$, calcule el valor de $\tan(2\theta)$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-2\sqrt{5}$ & D) $\sqrt{5}$ \\
+B) $-\sqrt{5}$ & E) $2\sqrt{5}$ \\
+C) $-1$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 31 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{31.} Sabiendo que $\operatorname{sen}x + \cos x = A$ y $\operatorname{sen}^3 x + \cos^3 x = B$, determine $\operatorname{sen}(2x)$ en términos de $A$ y $B$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{2A - B}{B}$ & D) $\dfrac{2(A - B)}{A}$ \\[8pt]
+B) $\dfrac{2A - B}{A}$ & E) $\dfrac{2(B - A)}{B}$ \\[8pt]
+C) $\dfrac{2B - A}{B}$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 32 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{32.} Determine el valor de $\operatorname{sen}\theta$, que hace máximo a la expresión:
+\[
+F(\theta) = -4\operatorname{sen}^2\theta + 3\operatorname{sen}\theta + 2
+\]
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{1}{8}$ & D) $\dfrac{4}{8}$ \\[8pt]
+B) $\dfrac{2}{8}$ & E) $\dfrac{5}{8}$ \\[8pt]
+C) $\dfrac{3}{8}$ & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\begin{center}
+    \textbf{\large RAZONAMIENTO VERBAL}
+\end{center}
+
+\vspace{0.25cm}
+
+\textbf{INCLUSIÓN DE ENUNCIADO}
+
+\vspace{0.25cm}
+
+Elija el enunciado que, al insertarse en el espacio dejado, cohesione adecuadamente el sentido global del texto.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 33 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{33.} \textbf{I.} La propuesta psicológica de Piaget se enfoca en el origen del conocimiento. \textbf{II.} Esta teoría versa sobre el descubrimiento de los tipos de conocimiento. \textbf{III.} Para Piaget, existe una gran gama de formas de conocimiento con grandes problemas. \textbf{IV.} \underline{\hspace{3.2cm}} \textbf{V.} Entonces, a Piaget solo le interesa cómo se acrecientan los conocimientos.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Piaget propone que el conocimiento carece de predeterminación. \\[3pt]
+B) Piaget explica la inteligencia como un proceso con diversas fases evolutivas. \\[3pt]
+C) El estudio de la esencia es considerado por Piaget una empresa innecesaria. \\[3pt]
+D) Piaget se opone a algunas concepciones del conocimiento básico. \\[3pt]
+E) La propuesta psicológica de Piaget se conoce como epistemología genética. \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 34 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{34.} \textbf{I.} Los planetas son cuerpos que se desplazan en órbitas elípticas alrededor del Sol y en torno a sí mismos. \textbf{II.} Por lo general, la distancia de cada planeta al Sol viene a ser el doble de la anterior. \textbf{III.} Los planetas se caracterizan por poseer satélites que giran a su alrededor. \textbf{IV.} \underline{\hspace{3.2cm}} \textbf{V.} Mercurio y Venus son aquellos que no poseen satélites de manera natural.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) La Tierra posee un satélite que es denominado el quinto más grande. \\[3pt]
+B) Ante esa afirmación, se exceptúa a dos planetas que no los poseen. \\[3pt]
+C) Mercurio no tiene atmósfera, mientras que Venus tiene una muy espesa. \\[3pt]
+D) Existen dos planetas que orbitan de manera muy cercana alrededor del Sol. \\[3pt]
+E) Hay dos planetas, entre algunos otros, que son denominados rocoso y sólidos. \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{COHERENCIA Y COHESIÓN TEXTUAL}
+
+\vspace{0.25cm}
+
+Elija la alternativa con el orden correcto que deben seguir los enunciados para que el texto resulte coherente y cohesivo.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 35 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{35.} \textbf{I.} En la actualidad, los mayores productores de café son los países latinos. \textbf{II.} Encabezan la lista de productores Brasil, Colombia y México. \textbf{III.} El café está dotado de una gran capacidad de adaptación a nuevos medios. \textbf{IV.} Desde 1936, existe la Oficina Panamericana del Café creada por estos países para promover su consumo. \textbf{V.} Se extendió por América, África occidental y Asia suroriental a partir de Arabia.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I-IV-II-V-III & D) I-II-III-V-IV \\
+B) IV-I-II-III-V & E) III-V-I-II-IV \\
+C) III-I-IV-II-V & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 36 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{36.} \textbf{I.} La formación de aleaciones conduce a la constitución de soluciones sólidas. \textbf{II.} La finalidad de las aleaciones es mejorar la propiedad de los metales que las forman. \textbf{III.} Otros tipos de aleaciones se realizan con base en aluminio y magnesio. \textbf{IV.} La aleación es una sustancia obtenida por la incorporación de uno o varios elementos en un metal. \textbf{V.} Las aleaciones más frecuentes son las de hierro, cobre y plomo.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V-I-II-III-IV & D) IV-I-III-V-II \\
+B) IV-V-III-II-I & E) IV-III-V-I-II \\
+C) IV-II-I-V-III & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 37 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{37.} \textbf{I.} Este órgano es móvil por los diecisiete músculos estriados inervados por el hipogloso mayor. \textbf{II.} En la deglución, las papilas que la recubren contienen botones sensoriales que aseguran la gustación. \textbf{III.} Sin este órgano el hombre no sería capaz de producir fonos. \textbf{IV.} La lengua es un órgano muscular situado en la cavidad bucal. \textbf{V.} Este interviene en la deglución y la articulación de sonidos.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I-III-II-V-IV & D) IV-II-III-V-I \\
+B) V-III-I-II-IV & E) III-I-V-II-IV \\
+C) IV-I-V-II-III & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{COMPRESIÓN DE LECTURA}
+
+\vspace{0.25cm}
+
+Después de realizar una lectura atenta, responda las preguntas que figuran al pie de cada texto.
+
+\vspace{0.25cm}
+
+\textbf{Texto 1}
+
+\vspace{0.25cm}
+
+La creciente comercialización internacional del pescado ha sido, y es, en efecto, uno de los factores que está arruinando muchas pesquerías, tanto en el interior de los continentes, como en las costas. La entrada de nuevas formas de pesca industrial, vinculadas con este impulso comercial, no solo genera graves problemas de sobreexplotación, sino que fomenta la crisis de la pesca artesanal que abastecía el consumo local de pescado de millones de familias en las comunidades ribereñas. (En Bangladesh, por ejemplo en tan solo dos décadas, la masiva comercialización internacional del pescado, al tiempo que ha multiplicado el volumen de capturas, ha provocado, paradójicamente, que la ración \textit{per capita} del pescado en la zona se haya reducido a la tercera parte.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 38 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{38.} De acuerdo con la lectura, ¿cuál es la predicción acertada?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) La pesca industrial ocasionará la crisis de la pesca artesanal en el Perú. \\[3pt]
+B) Los problemas de sobreexplotación serán generados por la pesca artesanal. \\[3pt]
+C) La masiva comercialización internacional de pescado disminuirá la pobreza. \\[3pt]
+D) El consumo local de pescado en Perú aumentará a más raciones diarias. \\[3pt]
+E) La pesca en el Perú aumentará la ración \textit{per capita} de la población. \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 39 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{39.} El sentido contextual de la palabra PARADÓJICA es
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) negativa. \\[3pt]
+B) distanciada. \\[3pt]
+C) contradictoria. \\[3pt]
+D) definitiva. \\[3pt]
+E) desvinculada. \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{Texto 2}
+
+\vspace{0.25cm}
+
+El manejo de los residuos sólidos comprende toda actividad técnica y operativa que involucra manipuleo, acondicionamiento, transporte, transferencia, tratamiento, disposición final o cualquier otro procedimiento técnico. Esto se gestiona a través de diez etapas que son interdependientes: la minimización, en la que se promueve las prácticas de las 3R (reducir, reusar y reciclar); la segregación que consiste en agrupar los residuos sólidos para ser manejados de forma especial; el almacenamiento, que se define como la acumulación temporal; la recolección, que involucra el recojo de los residuos para transferirlos apropiadamente; el reaprovechamiento, del cual se obtiene un beneficio; la comercialización o compra y/o venta; el transporte, definido como el desplazamiento desde la fuente hasta la estación de transferencia; la transferencia, lugar en el cual se descargan y almacenan temporalmente; el tratamiento, que es el proceso, método o técnica que permite modificar la característica física, química o biológica, a fin de reducir o eliminar su potencial peligro; y la disposición final, cuyos procesos sirven para tratar o disponer los residuos sólidos de manera sanitaria y ambientalmente segura.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 40 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{40.} El tema central es
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) los residuos sólidos y su naturaleza. \\[3pt]
+B) el manejo de los residuos sólidos. \\[3pt]
+C) las etapas de gestión de los insumos. \\[3pt]
+D) la práctica ecológica de reutilización. \\[3pt]
+E) el consumo de productos industriales. \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+% --- EJERCICIO 41 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{41.} Es incompatible con la lectura afirmar que los residuos sólidos
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) permanecen inalterables durante el proceso de manejo. \\[3pt]
+B) pueden implicar una fase de transferencia apropiada. \\[3pt]
+C) son acumulados de manera temporal durante la recolección. \\[3pt]
+D) pueden generar beneficios en la etapa de aprovechamiento. \\[3pt]
+E) son desplazados o transportados en el proceso de manejo. \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 42 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{42.} Se deduce del texto que el incumplimiento de una de las fases o etapas referidas en el texto
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) aseguraría el éxito del proceso de manipulación. \\[3pt]
+B) evidenciaría problemas graves solo en el desplazamiento. \\[3pt]
+C) reduciría la peligrosidad de algunos materiales sólidos. \\[3pt]
+D) implicaría un manejo de residuos sólidos defectuosos. \\[3pt]
+E) determinaría la ejecución de la práctica óptima de las 3R. \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{DEFINICIONES}
+
+\vspace{0.25cm}
+
+Elija la alternativa acorde con la definición presentada.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 43 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{43.} \underline{\hspace{2.5cm}}: Agujerear una cosa atravesándola.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Perforar & D) Traspasar \\
+B) Penetrar & E) Introducir \\
+C) Romper & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{ANALOGÍAS}
+
+\vspace{0.25cm}
+
+Tomando como referencia la base escrita en mayúscula, elija la opción que presenta una relación análoga similar.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 44 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{44.} \textbf{ESTRÉS : TENSIÓN ::}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Depresión : agresividad \\[3pt]
+B) Esquizofrenia : patología \\[3pt]
+C) Ansiedad : angustia \\[3pt]
+D) Fibromialgia : irritabilidad \\[3pt]
+E) Bipolaridad : suicidio \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{PRECISIÓN LÉXICA EN CONTEXTO}
+
+\vspace{0.25cm}
+
+Elija la palabra que, al sustituir la palabra subrayada, exprese de manera precisa el sentido de la oración.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 45 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{45.} El encargado se ocupó del asunto con \underline{velocidad}.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) soltura & D) celeridad \\
+B) ligereza & E) agilidad \\
+C) viveza & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{ANTONIMIA CONTEXTUAL}
+
+\vspace{0.25cm}
+
+Elija la alternativa cuya palabra expresa lo contrario del término subrayado.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 46 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{46.} Algunos congresistas \underline{afrentaron} al presidente del Perú.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) estimaron & D) aceptaron \\
+B) admiraron & E) encomiaron \\
+C) ovacionaron & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{CONECTORES LÓGICO-TEXTUALES}
+
+\vspace{0.25cm}
+
+Elija la alternativa que, al insertarse en el espacio dejado, cohesione correctamente el enunciado.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 47 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{47.} \underline{\hspace{2.5cm}} en ese plantel se promueve el arte, no todos los estudiantes lo valoran.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Puesto que & D) Entonces \\
+B) Aunque & E) Si \\
+C) Es decir & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\textbf{INFORMACIÓN ELIMINADA}
+
+\vspace{0.25cm}
+
+Elija la alternativa cuya información no forma parte del tema desarrollado en el texto.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 48 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{48.} \textbf{I.} La galaxia a la que pertenece nuestro sistema solar tiene el aspecto de un disco aplanado. \textbf{II.} La galaxia tiene unos $5000$ años luz de espesor con un gran abultamiento central. \textbf{III.} La concentración disminuye del centro hacia el borde del disco. \textbf{IV.} También existe una amplia corona gaseosa oscura alrededor del disco. \textbf{V.} Se conocen decenas de millones de galaxias en el universo.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) III & D) V \\
+B) IV & E) I \\
+C) II & \\
+\end{tabular}
+
+\vspace{0.45cm}
+\textbf{PLAN DE REDACCIÓN}
+
+\vspace{0.25cm}
+
+Elija la secuencia correcta que deben seguir los enunciados para que la estructura global del texto esté organizada adecuadamente.
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 49 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{49.} \textbf{EL SADISMO, UNA EXPRESIÓN SEXUAL}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Este disfrute puede ser de naturaleza sexual y consensuada.
+    \item Cuando es el caso de que es de mutuo acuerdo entre las parejas, se considera una de las parafilias que se engloban bajo el acrónimo inglés BDSM (dominación, sumisión, sadismo y masoquismo).
+    \item En caso contrario, puede ser indicativo de trastorno mental o el resultado de sentimientos humanos negativos o perversos.
+    \item El odio, la venganza e incluso ciertas concepciones arcaicas de la justicia o superioridad se consideran emociones negativas.
+    \item El sadismo alude a la obtención de placer al realizar actos de crueldad o dominio sobre otro ser humano.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V-IV-I-II-III & D) V-IV-III-I-II \\
+B) IV-V-III-I-II & E) V-I-II-III-IV \\
+C) IV-V-I-II-III & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 50 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{50.} \textbf{TROMBA O MANGA MARINA}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item Es difícil detectar trombas y estudiarlas.
+    \item Una tromba es un enorme remolino de viento y agua.
+    \item Las trombas suelen durar entre 10 minutos y una hora.
+    \item Los estudios meteorológicos sobre trombas son pocos.
+    \item Las trombas tienen una duración menor que la de los tornados.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I-III-V-IV-II & D) II-V-III-I-IV \\
+B) II-III-I-V-IV & E) I-IV-II-III-V \\
+C) I-V-IV-III-II & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\begin{center}
+    \textbf{\large HUMANIDADES}
+\end{center}
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 51 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{51.} Corriente filosófica que sostiene que la única fuente del conocimiento humano es la experiencia.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Idealismo & D) Renacimiento \\
+B) Racionalismo & E) Empirismo \\
+C) Gnoseología & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 52 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{52.} Sostuvo que el Sol era solo una masa de hierro candente y la luna, una roca que refleja la luz del Sol.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Anaxágoras & D) Pitágoras \\
+B) Parménides & E) Tales de Mileto \\
+C) Anaximandro & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 53 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{53.} Lóbulo cerebral encargado de procesar información visual
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Occipital & D) Parietal \\
+B) Temporal & E) Prefrontal \\
+C) Frontal & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 54 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{54.} En el mercado de cierto bien, se ha observado que, cuando se reduce el ingreso de los compradores, se incrementa la demanda por ese bien. De acuerdo con este comportamiento, se puede afirmar que dicho bien es
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) superior. & D) giffen. \\
+B) normal. & E) neutro. \\
+C) inferior. & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 55 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{55.} Respecto de la demanda, a partir de la observación de las dos imágenes, elija la alternativa adecuada.
+
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+    % Gráfico izquierdo: Carmen (curva pronunciada / inelástica)
+    \begin{scope}[xshift=0cm]
+        \draw[->, thick] (0, 0) -- (2.6, 0) node[below] {\scriptsize \textbf{Q}};
+        \draw[->, thick] (0, 0) -- (0, 2.8) node[left] {\scriptsize \textbf{P}};
+        \draw[very thick, blue!75!black] (0.55, 2.45) .. controls (0.62, 1.35) and (0.90, 0.70) .. (1.28, 0.25) node[right, yshift=3pt, black] {\scriptsize \textbf{d}};
+        \node[below, align=center] at (1.3, -0.35) {\scriptsize \textbf{CARMEN}\\[-2pt]\tiny \textbf{Demanda por pantalones}};
+    \end{scope}
+    % Gráfico derecho: Guillermo (curva suave / elástica)
+    \begin{scope}[xshift=3.8cm]
+        \draw[->, thick] (0, 0) -- (2.6, 0) node[below] {\scriptsize \textbf{Q}};
+        \draw[->, thick] (0, 0) -- (0, 2.8) node[left] {\scriptsize \textbf{P}};
+        \draw[very thick, red!75!black] (0.18, 1.05) .. controls (0.95, 0.72) and (1.65, 0.50) .. (2.35, 0.35);
+        \node[above] at (1.85, 0.48) {\scriptsize \textbf{d}};
+        \node[below, align=center] at (1.3, -0.35) {\scriptsize \textbf{GUILLERMO}\\[-2pt]\tiny \textbf{Demanda por pantalones}};
+    \end{scope}
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Carmen es muy sensible frente al cambio del precio. \\[3pt]
+B) Guillermo es poco sensible al cambio en el precio. \\[3pt]
+C) Si el precio sube, Carmen reduce fuertemente su demanda. \\[3pt]
+D) Si el precio baja, Guillermo aumenta fuertemente su demanda. \\[3pt]
+E) Si el precio baja, Guillermo aumenta ligeramente su demanda. \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+
+
+% --- EJERCICIO 56 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{56.} Por su duración, los bienes pueden ser
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) muebles - inmuebles. \\[3pt]
+B) fungibles - infungibles. \\[3pt]
+C) materiales - inmateriales. \\[3pt]
+D) de consumo - de capital. \\[3pt]
+E) sustitutos - complementarios. \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+% --- EJERCICIO 57 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{57.} Necesidades caracterizadas por presentarse más de una a la vez.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Satisfactorias & D) Concurrentes \\
+B) Limitadas & E) Sustituibles \\
+C) Complementarias & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\begin{center}
+    \textbf{\large INGLÉS}
+\end{center}
+
+\vspace{0.25cm}
+
+% --- EJERCICIO 58 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{58.} ¿Cuál de las alternativas debe insertarse en el siguiente espacio para que la oración resulte adecuadamente expresada?
+
+\vspace{0.15cm}
+\textit{Will Mary and John go \underline{\hspace{2.5cm}} this summer?}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) swim & D) to swimming \\
+B) to swim & E) for swim \\
+C) swimming & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 59 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{59.} En la siguiente oración, ordene los adjetivos para que la secuencia este expresada correctamente.
+
+\vspace{0.15cm}
+\textit{The woman was taking a \underline{\hspace{2.5cm}} bag.}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) French red small plastic. \\[3pt]
+B) plastic French small red \\[3pt]
+C) red small French plastic \\[3pt]
+D) small red French plastic \\[3pt]
+E) small French red plastic \\[3pt]
+\end{tabular}
+
+\vspace{0.45cm}
+
+% --- EJERCICIO 60 ---
+\noindent\begin{minipage}{\linewidth}
+\textbf{60.} ¿Cuál de las opciones debe insertarse en el siguiente espacio para que la oración adquiera sentido adecuado?
+
+\vspace{0.15cm}
+\textit{I had an accident and it was my fault, so I had to pay for the damage \underline{\hspace{2.5cm}} the other car's owner.}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) of & D) with \\
+B) to & E) at \\
+C) for & \\
+\end{tabular}
+
+\vspace{0.45cm}
+
+\end{document}

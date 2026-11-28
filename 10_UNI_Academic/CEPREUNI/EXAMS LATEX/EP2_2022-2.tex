@@ -1,0 +1,1342 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath, amssymb}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{babel, decorations.pathmorphing, calc} % Prevents '>' conflict between Spanish babel and TikZ arrows
+\usepackage{enumitem}
+\usepackage{multirow}
+
+% High-fidelity CEPRE-UNI margins
+\geometry{top=2.0cm, bottom=2.5cm, left=2.0cm, right=2.0cm, columnsep=1.2cm, footskip=1.0cm}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.2}
+
+% Authentic CEPRE-UNI Footer with Horizontal Rule and Boxed Page Number
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.8pt}
+\fancyfoot[L]{\textit{\small Segundo Examen Parcial CEPREUNI 2022-2}}
+\fancyfoot[R]{\fbox{\makebox[0.55cm][c]{\textbf{\thepage}}}}
+
+\begin{document}
+\setcounter{page}{1}
+
+\begin{center}\textbf{\large FÍSICA}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 1 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{1.} Un mol de un gas ideal monoatómico realiza un proceso cíclico como se indica en la siguiente gráfica: $P - V$. En el punto $A$, la temperatura del gas es $300\text{ K}$ y en el proceso $A \rightarrow B$, el gas absorbe $200\text{ cal}$.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+  % Axes
+  \draw[->, thick] (0,0) -- (0,3.2) node[left] {$P$};
+  \draw[->, thick] (0,0) -- (4.8,0) node[right] {$V\ (\ell)$};
+  
+  % Shaded cycle area
+  \fill[blue!10] (1.1,0.9) rectangle (3.6,2.5);
+  
+  % Cycle path with arrows
+  \draw[thick, blue!75!black] (1.1,0.9) -- (1.1,2.5);
+  \draw[->, thick, blue!75!black] (1.1,0.9) -- (1.1,1.8);
+  
+  \draw[thick, blue!75!black] (1.1,2.5) -- (3.6,2.5);
+  \draw[->, thick, blue!75!black] (1.1,2.5) -- (2.45,2.5);
+  
+  \draw[thick, blue!75!black] (3.6,2.5) -- (3.6,0.9);
+  \draw[->, thick, blue!75!black] (3.6,2.5) -- (3.6,1.6);
+  
+  \draw[thick, blue!75!black] (3.6,0.9) -- (1.1,0.9);
+  \draw[->, thick, blue!75!black] (3.6,0.9) -- (2.25,0.9);
+  
+  % Dashed projections
+  \draw[dashed, gray] (1.1,0.9) -- (1.1,0) node[below, black] {$5$};
+  \draw[dashed, gray] (3.6,0.9) -- (3.6,0) node[below, black] {$10$};
+  
+  % Vertices
+  \fill (1.1,0.9) circle (2pt) node[left] {$A$};
+  \fill (1.1,2.5) circle (2pt) node[left] {$B$};
+  \fill (3.6,2.5) circle (2pt) node[right] {$C$};
+  \fill (3.6,0.9) circle (2pt) node[right] {$D$};
+\end{tikzpicture}
+\end{center}
+
+Calcule aproximadamente, en joul, el trabajo efectuado por el gas en un ciclo. ($1\text{ cal} = 4,184\text{ J}$)
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $237,21$ & D) $622,66$ \\
+B) $342,15$ & E) $821,11$ \\
+C) $557,86$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 2 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{2.} Las velocidades de tres partículas cuyas masas son: $m_1 = 3\text{ kg}$, $m_2 = 6\text{ kg}$ y $m_3 = 9\text{ kg}$, son $\vec{v}_1 = 3\hat{i} + 4\hat{j}\text{ m/s}$, $\vec{v}_2 = -\hat{i} + 2\hat{j}\text{ m/s}$ y $\vec{v}_3 = -2\hat{j}\text{ m/s}$. Determine el momento lineal en $\text{kg.m/s}$, del centro de masa del sistema de partículas.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\left(\hat{i} - 2\hat{j}\right)$ & D) $4\left(\hat{i} - 3\hat{j}\right)$ \\
+B) $\left(\hat{i} + 4\hat{j}\right)$ & E) $8\left(-\hat{i} + 4\hat{j}\right)$ \\
+C) $3\left(\hat{i} + 2\hat{j}\right)$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 3 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{3.} Determine la densidad del líquido $X$ en $\text{kg/m}^3$ inmiscible al agua, el cual es vertido en uno de los extremos de un tubo en forma de U, abierto por ambos lados tal como se muestra en la figura. Donde $h = 20\text{ mm}$ y $H = 60\text{ mm}$. ($g = 9,81\text{ m/s}^2$)
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+  % Liquid X (left column)
+  \fill[yellow!35!orange!20] (-1.3,1.2) rectangle (-0.8,3.2);
+  
+  % Water (bottom U-bend and right column)
+  \fill[cyan!25] (-1.3,1.2) -- (-1.3,0.9) arc (180:360:1.05 and 0.9) -- (0.8,2.5) -- (1.3,2.5) -- (1.3,0.9) arc (360:180:1.3 and 1.15) -- (-1.3,1.2);
+  
+  % Tube outer and inner walls
+  \draw[thick] (-1.3,3.8) -- (-1.3,0.9) arc (180:360:1.3 and 1.15) -- (1.3,3.8);
+  \draw[thick] (-0.8,3.8) -- (-0.8,0.9) arc (180:360:0.8 and 0.65) -- (0.8,3.8);
+  
+  % Liquid interfaces
+  \draw[thick] (-1.3,3.2) -- (-0.8,3.2);
+  \draw[thick] (-1.3,1.2) -- (-0.8,1.2);
+  \draw[thick] (0.8,2.5) -- (1.3,2.5);
+  
+  % Reference dashed lines
+  \draw[dashed, gray] (-1.6,3.2) -- (-0.2,3.2);
+  \draw[dashed, gray] (-1.6,1.2) -- (1.6,1.2);
+  \draw[dashed, gray] (-0.6,2.5) -- (1.6,2.5);
+  
+  % Dimension arrows h and H
+  \draw[<->, >=stealth] (-0.4,2.5) -- (-0.4,3.2) node[midway, right] {\footnotesize $h$};
+  \draw[<->, >=stealth] (0.4,1.2) -- (0.4,2.5) node[midway, left] {\footnotesize $H$};
+  
+  % Labels with pointers
+  \node[left] at (-1.8,2.7) {\footnotesize Líquido x};
+  \draw[->, >=stealth] (-1.8,2.7) -- (-1.1,2.7);
+  
+  \node[right] at (1.7,2.1) {\footnotesize Agua};
+  \draw[->, >=stealth] (1.7,2.1) -- (1.1,2.1);
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $250\text{ kg/m}^3$ & D) $750\text{ kg/m}^3$ \\
+B) $1333\text{ kg/m}^3$ & E) $500\text{ kg/m}^3$ \\
+C) $800\text{ kg/m}^3$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 4 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{4.} Un estudiante construye un péndulo simple de longitud $L$ para medir intervalos de $1$ segundo. Si ahora desea medir intervalos de $1$ décima de segundo. Calcule cuál debe ser la longitud $L'$ del nuevo péndulo.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $L' = \dfrac{L}{100}$ & D) $L' = 10L$ \\[8pt]
+B) $L' = \dfrac{L}{10}$ & E) $L' = 100L$ \\[8pt]
+C) $L' = \sqrt{10}L$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 5 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{5.} Dos placas metálicas con coeficientes de dilatación lineal $\alpha_1$ y $\alpha_2$ ($\alpha_1 < \alpha_2$) tienen la misma área $A_0$ a la temperatura $T$. Determine el valor del incremento en la temperatura ($\Delta T$) necesaria para que la diferencia entre sus áreas sea $A_0/10$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1/20(\alpha_2 - \alpha_1)$ & D) $1/3(\alpha_2 - \alpha_1)$ \\
+B) $1/10(\alpha_2 - \alpha_1)$ & E) $1/2(\alpha_2 - \alpha_1)$ \\
+C) $1/5(\alpha_2 - \alpha_1)$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 6 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{6.} A una cuerda de densidad de masa lineal $\mu = 0,5\text{ kg/m}$ se le somete a una tensión de $45\text{ N}$, generándose en la cuerda ondas senoidales de $120\text{ Hz}$. Calcule aproximadamente, la velocidad de propagación de las ondas (en $\text{m/s}$).
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $3,4$ & D) $15,4$ \\
+B) $9,5$ & E) $19,4$ \\
+C) $12,6$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large QUÍMICA}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 7 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{7.} Balancee la siguiente ecuación de oxidación - reducción y determine la diferencia entre la suma de los coeficientes de los productos y la suma de los coeficiente de los reactantes.
+
+\[
+\text{HNO}_{3(\text{ac})} + \text{H}_2\text{S}_{(\text{ac})} \longrightarrow \text{NO}_{(\text{g})} + \text{H}_2\text{O}_{(\ell)} + \text{S}_{(\text{s})}
+\]
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1$ & D) $5$ \\
+B) $3$ & E) $9$ \\
+C) $4$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 8 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{8.} Las fórmulas correctas de los compuestos: bromito de estroncio, fosfato de sodio y yoduro de mercurio(I) son:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\text{Sr(BrO}_2)_2, \text{Na}_3\text{PO}_4, \text{Hg}_2\text{I}_2$ \\[3pt]
+B) $\text{Sr BrO}_2, \text{Na}_2\text{PO}_4, \text{HgI}$ \\[3pt]
+C) $\text{Sr(BrO}_3)_2, \text{Na}_3\text{PO}_4, \text{Hg}_2\text{I}$ \\[3pt]
+D) $\text{Sr(BrO}_2)_2, \text{Na}_2\text{PO}_4, \text{HgI}_2$ \\[3pt]
+E) $\text{Sr(BrO)}_2, \text{Na}_3\text{PO}_4, \text{Hg}_2\text{I}_2$ \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 9 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{9.} La cafeína es un estimulante presente en el café que contiene una composición centesimal de: $48,85\%$ de carbono, $5,07\%$ de hidrógeno, $28,86\%$ de nitrógeno y $17,22\%$ de oxígeno. Determine la fórmula molecular de la cafeína, si este tiene una masa molar de $194\text{ g/mol}$.
+
+Masas atómicas: $\text{H}=1$, $\text{C}=12$, $\text{N}=14$, $\text{O}=16$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\text{C}_4\text{H}_5\text{N}_2\text{O}$ \\[3pt]
+B) $\text{C}_4\text{H}_{10}\text{N}_4\text{O}_2$ \\[3pt]
+C) $\text{C}_8\text{H}_{12}\text{N}_4\text{O}_2$ \\[3pt]
+D) $\text{C}_4\text{H}_6\text{N}_2\text{O}_2$ \\[3pt]
+E) $\text{C}_8\text{H}_{10}\text{N}_4\text{O}_2$ \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 10 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{10.} Indique la alternativa que contiene la relación correcta:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\text{FeHPO}_4$ \quad : Sal Oxisal Neutra \\[3pt]
+B) $\text{BaO}_2$ \qquad : Óxido básica \\[3pt]
+C) $\text{HC}\ell\text{O}$ \quad\;\; : Ácido oxácido \\[3pt]
+D) $\text{FeO}$ \qquad\;\; : Óxido Ácido \\[3pt]
+E) $\text{B}_2\text{O}$ \qquad\;\; : Peróxido \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 11 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{11.} ¿Cuál de las siguientes relaciones fórmula-nombre es incorrecta?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\text{HC}\ell_{(\text{g})}$: Cloruro de hidrógeno \\[3pt]
+B) $\text{NaC}\ell\text{O}$: Hipoclorito de sodio \\[3pt]
+C) $\text{BaO}_2$: Óxido de bario \\[3pt]
+D) $\text{HNO}_3$: Ácido nítrico \\[3pt]
+E) $\text{NaHCO}_3$: Hidrógeno carbonato de sodio \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 12 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{12.} El fosfato de calcio, una sal oxisal, es la principal forma en que el calcio se encuentra en la leche bovina. Marque la alternativa con la fórmula correcta de este compuesto.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\text{CaPO}_4$ \\[3pt]
+B) $\text{Ca}_2(\text{PO}_4)_3$ \\[3pt]
+C) $\text{Ca}_3(\text{PO}_4)_2$ \\[3pt]
+D) $\text{Ca}_3\text{PO}_4$ \\[3pt]
+E) $\text{Ca}_2\text{PO}_4$ \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large ARITMÉTICA}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 13 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{13.} El diagrama circular adjunto muestra la preferencia de $n$ alumnos de un colegio sobre sus deportes favoritos, si $50$ alumnos prefieren ajedrez. Halle $n$.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+  % Shaded Ajedrez sector: 0 to 60 deg
+  \fill[gray!28] (0,0) -- (0:2.0) arc (0:60:2.0) -- cycle;
+  
+  % Circle outline
+  \draw[thick] (0,0) circle (2.0);
+  
+  % Radial lines
+  \draw[thick] (0,0) -- (0:2.0);
+  \draw[thick] (0,0) -- (60:2.0);
+  \draw[thick] (0,0) -- (90:2.0);
+  \draw[thick] (0,0) -- (135:2.0);
+  \draw[thick] (0,0) -- (202:2.0);
+  \draw[thick] (0,0) -- (245:2.0);
+  
+  % Chord forming the equilateral triangle in the Ajedrez sector
+  \draw[thick] (0:2.0) -- (60:2.0);
+  
+  % Equal tick marks on the three sides of the equilateral triangle
+  \draw[thick] (0:1.0) ++(0,-0.1) -- ++(0,0.2);
+  \draw[thick] (60:1.0) ++(150:0.1) -- ++(-30:0.2);
+  \draw[thick] ($(0:2.0)!0.5!(60:2.0)$) ++(30:0.1) -- ++(210:0.2);
+  
+  % Sector labels
+  \node[rotate=60] at (30:1.05) {\scriptsize Ajedrez};
+  \node at (113:1.25) {\footnotesize Básquet};
+  \node at (168:1.15) {\footnotesize Voleybol};
+  \node[rotate=28] at (224:1.25) {\footnotesize Otros};
+  \node at (302:1.15) {\footnotesize Fútbol};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $200$ & D) $300$ \\
+B) $250$ & E) $320$ \\
+C) $280$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+
+% ==================== EJERCICIO 14 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{14.} Si $\overline{mmm} = 2160_m$
+
+Entonces el valor de $N = \overline{m1m} + \overline{2m} + \overline{m3}$ es:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $811$ & D) $817$ \\
+B) $813$ & E) $819$ \\
+C) $815$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 15 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{15.} ¿El número $255$ en cuántas bases se escribe con tres cifras?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $5$ & D) $8$ \\
+B) $6$ & E) $9$ \\
+C) $7$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 16 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{16.} Se tiene $n$ urnas en cada una de las cuales hay $n$ bolas rojas y $n+1$ bolas azules. Si al extraer al azar una bola de una de las urnas, la probabilidad de que la bola extraída sea azul es $(1,9)^{-1}$. Halle $5n+3$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $33$ & D) $48$ \\
+B) $38$ & E) $53$ \\
+C) $43$ & \\
+\end{tabular}
+\vspace{0.45cm}
+% ==================== EJERCICIO 17 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{17.} Al calcular el promedio de las notas de $30$ alumnos se obtuvo un error, porque no se consideró una nota N, se volvió a calcular el promedio de los $30$ alumnos y se obtuvo otro error, porque se considero $2$ veces la nota N.
+
+El 1er promedio fue de $10,4$ y el 2do promedio fue de $11,2$.
+
+Halle la diferencia de las notas del último promedio obtenido y del promedio correcto.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0,2$ & D) $0,8$ \\
+B) $0,4$ & E) $1,0$ \\
+C) $0,6$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large ÁLGEBRA}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 18 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{18.} Sea $a \in \mathbb{R}$. Se sabe que la gráfica del polinomio
+\[
+P(x) = ax^n
+\]
+pasa por los pares $(-1,-3)$ y $(2,\ 96)$. Halle $(a + n)$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $5$ & D) $8$ \\
+B) $6$ & E) $9$ \\
+C) $7$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 19 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{19.} Sean:
+\begin{align*}
+f(x) &= x + 1 \\
+g(x) &= \sqrt{x} - 1
+\end{align*}
+Hallar $(f^{-1} \circ g^{-1})(x)$ y su dominio.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $x^2 + 2x, \ x \geq 1$ \\[3pt]
+B) $x^2 + 2x, \ x \geq 0$ \\[3pt]
+C) $x^2 + 2x, \ x \geq -1$ \\[3pt]
+D) $x^2 + 2x + 1, \ x \geq 0$ \\[3pt]
+E) $x^2 + 2x + 1, \ x \geq -1$ \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 20 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{20.} Sean $P, Q, R$ polinomios tales que los grados de $[P(x)]^3[Q(x)]^4[R(x)]^5$ y $[P(x)]^5[Q(x)]^4[R(x)]^4$ son $49$ y $51$ respectivamente. Además, el grado de $[P(x)]^4[R(x)]^7$ es $40$.
+
+Entonces la suma de los grados de dichos polinomios es
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $8$ & D) $14$ \\
+B) $10$ & E) $16$ \\
+C) $12$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 21 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{21.} Sea la función
+
+$f : \mathbb{R} \rightarrow \mathbb{R}$, $f(x) = kx, k\text{ constante } \neq 0$, determine el valor de
+\[
+p = \frac{f(2)f(5)}{f(7)f(9)}
+\]
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{5}{63}$ & D) $\dfrac{63}{10}$ \\[10pt]
+B) $\dfrac{10}{63}$ & E) $\dfrac{63}{5}$ \\[10pt]
+C) $\dfrac{15}{63}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 22 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{22.} A partir de una pieza cuadrada de hoja de cartón de $11\text{cm}$ de lado se corta en las esquinas cuadrados de longitud $x$ cm. Como se muestra, las esquinas se desechan y se forma una caja sin tapa y se pintó la superficie exterior e interior con un costo total de $\text{S/}16,80$ ; se sabe que pintar $1\text{cm}^2$ cuesta $\text{S/}0,08$. Hallar la suma de las cifras de $x$.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+  % Left: Cardboard sheet (2.4 x 2.4) with corner cutouts (0.45 x 0.45)
+  \draw[thick] (0,0) rectangle (2.4,2.4);
+  
+  % Shaded corner squares
+  \fill[teal!20] (0,0) rectangle (0.45,0.45);
+  \fill[teal!20] (1.95,0) rectangle (2.4,0.45);
+  \fill[teal!20] (0,1.95) rectangle (0.45,2.4);
+  \fill[teal!20] (1.95,1.95) rectangle (2.4,2.4);
+  
+  % Dashed inner fold lines
+  \draw[dashed, gray!80!black] (0.45,0) -- (0.45,2.4);
+  \draw[dashed, gray!80!black] (1.95,0) -- (1.95,2.4);
+  \draw[dashed, gray!80!black] (0,0.45) -- (2.4,0.45);
+  \draw[dashed, gray!80!black] (0,1.95) -- (2.4,1.95);
+  
+  % Corner square outlines
+  \draw (0,0) rectangle (0.45,0.45);
+  \draw (1.95,0) rectangle (2.4,0.45);
+  \draw (0,1.95) rectangle (0.45,2.4);
+  \draw (1.95,1.95) rectangle (2.4,2.4);
+  
+  % Labels 'x' at corners
+  \node[above] at (0.225,2.4) {\scriptsize $x$};
+  \node[left] at (0,2.175) {\scriptsize $x$};
+  \node[above] at (2.175,2.4) {\scriptsize $x$};
+  \node[right] at (2.4,2.175) {\scriptsize $x$};
+  \node[left] at (0,0.225) {\scriptsize $x$};
+  \node[below] at (0.225,0) {\scriptsize $x$};
+  \node[right] at (2.4,0.225) {\scriptsize $x$};
+  \node[below] at (2.175,0) {\scriptsize $x$};
+  
+  % Outer 11cm dimension lines
+  \draw[<->, >=stealth] (-0.42,0) -- (-0.42,2.4) node[midway, left] {\scriptsize $11\text{cm}$};
+  \draw (-0.5,0) -- (-0.1,0);
+  \draw (-0.5,2.4) -- (-0.1,2.4);
+  
+  \draw[<->, >=stealth] (0,-0.42) -- (2.4,-0.42) node[midway, below] {\scriptsize $11\text{cm}$};
+  \draw (0,-0.5) -- (0,-0.1);
+  \draw (2.4,-0.5) -- (2.4,-0.1);
+  
+  % Transformation arrow
+  \draw[->, >=stealth, thick] (2.85,1.2) -- (3.65,1.2);
+  
+  % Right: Open 3D box
+  % Back inner walls
+  \fill[gray!15] (4.0,0.8) -- (4.7,1.4) -- (4.7,1.95) -- (4.0,1.35) -- cycle;
+  \fill[gray!25] (4.7,1.4) -- (6.3,1.4) -- (6.3,1.95) -- (4.7,1.95) -- cycle;
+  
+  % Outer box walls
+  \draw[thick] (4.0,0.8) -- (5.6,0.8) -- (5.6,1.35) -- (4.0,1.35) -- cycle;
+  \draw[thick] (5.6,0.8) -- (6.3,1.4) -- (6.3,1.95) -- (5.6,1.35);
+  \draw[thick] (4.0,1.35) -- (4.7,1.95) -- (6.3,1.95);
+  
+  % Inner edges
+  \draw[thin] (4.7,1.95) -- (4.7,1.4) -- (4.0,0.8);
+  \draw[thin] (4.7,1.4) -- (6.3,1.4);
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $0$ & D) $4$ \\
+B) $2$ & E) $5$ \\
+C) $3$ & \\
+\end{tabular}
+\vspace{0.45cm}
+\begin{center}\textbf{\large GEOMETRÍA}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 23 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{23.} En un triángulo rectángulo $ABC$ recto en $B$, la medida de sus lados están en progresión aritmética de razón $1$, se toma el punto $M \in \overline{AC}$ tal que $AM = 1\text{cm}$. Halle la longitud de la ceviana $BM$ (en cm)
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{2}{3}\sqrt{10}$ & D) $\dfrac{3}{4}\sqrt{10}$ \\[10pt]
+B) $\dfrac{7}{10}\sqrt{10}$ & E) $\dfrac{4}{5}\sqrt{10}$ \\[10pt]
+C) $\dfrac{5}{7}\sqrt{10}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 24 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{24.} En la figura mostrada, se tiene semicircunferencias de centros $M$ y $N$. Calcule la medida del segmento $PQ$ (en cm), sabiendo que el radio del cuarto de circunferencia $OP$ es de $5\text{cm}$.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.68]
+  % Quarter circle radius R = 3.0 (representing 5 cm)
+  % Bottom semicircle: center M(1.5, 0), radius r1 = 1.5
+  % Vertical semicircle: center N(0, 2.0), radius r2 = 1.0
+  % External tangency point Q(0.6, 1.2)
+  
+  % Quarter circle arc
+  \draw[thick] (3.0,0) arc (0:90:3.0);
+  
+  % Axes OM and OP
+  \draw[thick] (0,0) -- (3.0,0);
+  \draw[thick] (0,0) -- (0,3.0);
+  
+  % Right-angle square at O
+  \draw (0.3,0) -- (0.3,0.3) -- (0,0.3);
+  
+  % Semicircle centered at M(1.5, 0)
+  \draw[thick, blue!75!black] (3.0,0) arc (0:180:1.5);
+  
+  % Semicircle centered at N(0, 2.0)
+  \draw[thick, teal!75!black] (0,1.0) arc (-90:90:1.0);
+  
+  % Segment PQ
+  \draw[thick, red!75!black] (0,3.0) -- (0.6,1.2);
+  
+  % Points M, N, Q
+  \fill (1.5,0) circle (2pt) node[below] {$M$};
+  \fill (0,2.0) circle (2pt) node[left] {$N$};
+  \fill (0.6,1.2) circle (2.2pt) node[right] {$Q$};
+  
+  % Labels O and P
+  \node[below left] at (0,0) {$O$};
+  \node[left] at (0,3.0) {$P$};
+\end{tikzpicture}
+\end{center}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\sqrt{5}$ & D) $\sqrt{8}$ \\
+B) $\sqrt{6}$ & E) $\sqrt{10}$ \\
+C) $\sqrt{7}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 25 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{25.} En un triángulo $\triangle ABC$ recto en $B$ y $AB = 2$. Desde un punto $M$ se traza $\overline{MN}$ perpendicular a $\overline{AC}$ que corta a $\overline{BC}$ en $P$ y a $\overline{AC}$ en $N$. Si $AN = 3$, $NC = 1$ y $MN = \sqrt{3}$, calcule $PM$
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{\sqrt{3}}{2}$ & D) $\dfrac{4\sqrt{3}}{3}$ \\[10pt]
+B) $\dfrac{\sqrt{3}}{3}$ & E) $2\sqrt{3}$ \\[10pt]
+C) $\dfrac{2\sqrt{3}}{3}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 26 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{26.} Se tienen dos circunferencias secantes de radios $10\text{m}$ y $17\text{m}$ respectivamente tal que la distancia entre los centros es de $21\text{m}$. ¿Cuál es la longitud de la cuerda común en m?
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $16$ & D) $19$ \\
+B) $17$ & E) $20$ \\
+C) $18$ & \\
+\end{tabular}
+\vspace{0.45cm}
+\begin{center}\textbf{\large TRIGONOMETRÍA}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 27 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{27.} Se tienen dos circunferencias concéntricas ($R=8\text{cm}, r=5\text{cm}$) con área de trapecio circular de $20,42\text{cm}^2$. Calcule el ángulo en radianes.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $1,043$ & D) $1,046$ \\
+B) $1,044$ & E) $1,047$ \\
+C) $1,045$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 28 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{28.} Calcule aproximadamente $\text{sen}(\alpha + \beta)$, dados $\alpha = \text{arc cot}\left(-\frac{36}{37}\right)$ y $\beta = \text{arc tan}\left(-\frac{13}{27}\right)$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $-0,95$ & D) $0,89$ \\
+B) $-0,86$ & E) $-0,69$ \\
+C) $0,99$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 29 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{29.} Halle dominio, rango y periodo de $y = f(x) = 6\,\text{sen}\,x\cos x + 1$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Dom: $\mathbb{R}$, Rango: $[-2; 2]$, Periodo: $2\pi$ \\[3pt]
+B) Dom: $\mathbb{R}$, Rango: $[-2; 4\rangle$, Periodo: $2\pi$ \\[3pt]
+C) Dom: $\mathbb{R}$, Rango: $[-2; 4]$, Periodo: $\pi$ \\[3pt]
+D) Dom: $\mathbb{R}$, Rango: $\langle -2; 4\rangle$, Periodo: $\pi$ \\[3pt]
+E) Dom: $\mathbb{R}$, Rango: $\langle 0; 4\rangle$, Periodo: $\pi$ \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 30 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{30.} Determine el periodo principal de $f(x) = \sqrt{1 + \cos(2x)} + \sqrt{1 - \cos(2x)}$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) $\dfrac{\pi}{2}$ & D) $2\pi$ \\[10pt]
+B) $\pi$ & E) $4\pi$ \\[10pt]
+C) $\dfrac{3\pi}{2}$ & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 31 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{31.} Resuelva la inecuación $\cos x \geq \frac{\sqrt{2}}{2}$ para $0^\circ \leq x \leq 360^\circ$.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $[0^\circ, 30^\circ] \cup [60^\circ, 180^\circ]$ \\[3pt]
+B) $[0^\circ, 45^\circ] \cup [180^\circ, 360^\circ]$ \\[3pt]
+C) $[0^\circ, 45^\circ] \cup [210^\circ, 360^\circ]$ \\[3pt]
+D) $[0^\circ, 45^\circ] \cup [315^\circ, 360^\circ]$ \\[3pt]
+E) $[0^\circ, 75^\circ] \cup [315^\circ, 360^\circ]$ \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 32 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{32.} Resuelva la inecuación $\cos x \leq \text{sen}\,x$ (conjunto solución con unión $\bigcup$).
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) $\left[\dfrac{\pi}{3}, \dfrac{5\pi}{4}\right]$ \\[10pt]
+B) $\left[\dfrac{\pi}{4} + 2\pi, \dfrac{5\pi}{8}\right]$ \\[10pt]
+C) $\displaystyle\bigcup_{k}\left[\dfrac{\pi}{4} + 2k\pi, 2k\pi + \dfrac{5\pi}{4}\right], \ k \in \mathbb{Z}$ \\[10pt]
+D) $\displaystyle\bigcup_{k}\left[\dfrac{\pi}{8} + k\pi, k\pi + \dfrac{3\pi}{8}\right], \ k \in \mathbb{Z}$ \\[10pt]
+E) $\displaystyle\bigcup_{k}\left[\dfrac{\pi}{4} + 2k\pi, k\pi + 5\pi\right], \ k \in \mathbb{Z}$ \\
+\end{tabular}
+\vspace{0.45cm}
+
+
+
+
+% ==================== EJERCICIO 33 ====================
+\noindent\begin{minipage}{\linewidth}
+\begin{center}\textbf{\large RAZONAMIENTO VERBAL}\end{center}
+
+\vspace{0.25cm}
+\textbf{33.} \textbf{Texto:} 
+
+A partir de una lectura atenta,
+responda las preguntas que se
+formulan al pie del texto.
+En la cultura griega, el universo
+cs concebido como cosmos: conjunto
+ordenado en el que todo sigue su
+curso estrictamente, sin principios ni fin.
+Los mitos griegos explican cómo se ha
+llegado a construir dicho orden, es decir,
+explican esa armonía en la que el bien
+acaba siempre por imponerse sobre el
+mal y la justicia sobre la injusticia.
+Dentro de este conjunto ordenado, el
+ser humano es concebido como un ser
+racional capacitado para decir lo que son
+las cosas y para decir, en cada momento,
+lo que le conviene llevar a la práctica.
+De este modo, el ser humano es capaz
+de descubrir el orden que rige el mundo
+y de integrarse en el microcosmos.
+\vspace{0.25cm}
+
+Determine el tema central del texto:
+\vspace{0.25cm}
+\end{minipage}
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) el descubrimiento del pensamiento simbólico. \\[3pt]
+B) la concepción del hombre en la cultura griega. \\[3pt]
+C) el sentido mítico religioso del hombre antiguo. \\[3pt]
+D) las explicaciones religiosas del mundo antiguo. \\[3pt]
+E) la importancia del cosmos en el pensamiento crítico. \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 34 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{34.} \textbf{Texto:}
+El cáncer es un conjunto de más de 200
+enfermedades diferentes caracterizadas
+por un crecimiento celular incontrolado.
+Se estima que una de cada tres personas
+desarrollará un cáncer a lo largo de
+su vida, y eu la actualidad representa
+la primera causa de muerte en la
+mayor parte de los países europeos,
+habiendo superado a las enfermedades
+cardiovasculares. Esto hace que su
+estudio constituya una prioridad, con el
+objeto de desarrollar nuevos métodos
+de diagnóstico precoz, tratamientos
+específicos o medidas de prevención.
+El cáncer surge por la acumulación
+progresiva de mutaciones en nuestro
+genoma. A lo largo de nuestra vida,
+los más de 100 billones de células que
+constituyen nuestro organismo van
+acumulando mutaciones. Cada día se
+producen cientos de mutaciones en
+una célula, alterando la secuencia de
+algunas de las más de 6 mil millones de
+bases que constituye nuestro genoma
+diploide. Por suerte, la mayor parte de
+ellas son corregidas por los sistemas de
+reparación del DNA, un conjunto de
+cientos de proteínas que se encargan de
+detectar, eliminar y corregir la mayor
+parte de esas mutaciones. Sin embargo,
+estos sistemas no son infalibles, por lo
+que algunas de estas mutaciones no son
+reparadas y quedan fijadas en el genoma.
+
+\vspace{0.25cm}
+Identifique el tema principal del texto:
+\end{minipage}
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) la acumulación progresiva de mutaciones del genoma. \\[3pt]
+B) el crecimiento celular incontrolado de algunas células.. \\[3pt]
+C) el cáncer como la primera causa de muerte de los países. \\[3pt]
+D) nuevos métodos para diagnosticar y prevenir el cáncer. \\[3pt]
+E) una breve descripción, causas y diagnostico del cáncer. \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 35 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{35.} \textbf{Texto:} 
+
+Estudios recientes de la Organización
+Mundial de la Salud indican que las
+campañas gubernamentales en favor
+del uso del agua potable no han sido
+suficientes para disminuir el desperdicio
+casero del recurso. Por ejemplo, un
+estadounidense emplea más agua
+durante cinco minutos de baño que en
+regiones subdesarrolladas en todo el
+día. Tan solo en Colombia, el 75% del
+consumo do agua en el hogar so produco
+en el cuarto del baño.
+Bajo esto contexto, diseñadores
+industriales ambientalistas han invertido
+recursos en investigaciones para fabricar
+dispositivos hídricos ahorradores que
+se populariceu entre los consumidores,
+cuyo creciente interés por la tecnología
+podría ser la mejor estrategia que dirija
+su atención a este problema de ecología
+doméstica,
+Con el fin de promover lo anterior,
+existen certámenes internacionales
+anuales como la Greener Gadgets Design
+Competition y el Recce Bathoroom
+Innovation Award, de los cuales han
+surgido desde grifos digitales que
+indican temperatura, presión, tiempo
+y litros utilizados en cada enjuague,
+lasta lavaplatos automáticos a base de
+aire caliente. Dichas muestras recientes
+permiten optimizar el uso hogareño del
+líquido, al que se destina el 8% del agua
+potable en el mundo.
+\vspace{0.25cm}
+
+Identifique el tema central del presente texto:
+\end{minipage}
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) el inconveniente del consumo de agua en el cuarto de baño. \\[3pt]
+B) la preocupación de los ambientalistas por el ahorro del recurso hídrico. \\[3pt]
+C) la celebración de certámenes internacionales anuales sobre el agua. \\[3pt]
+D) el problema de escasez del agua y el uso de la tecnología para su ahorro. \\[3pt]
+E) la inversión de recursos en investigaciones por los diseñadores industriales. \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 36 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{36.} \textbf{Texto:} 
+
+Después de una lectura atenta,
+responda las preguntas que se
+formulan después del siguiente
+texto.
+Texto
+Los implantes cocleares, cuyo estudio
+prospectivo fuo iniciado por el doctor
+Noel L. Cohen, son dispositivos
+electrónicos que sirven para estimular
+los elementos neuronales de la cóclen
+u ofdo interno con función residual, en¸
+individuos que sufren sordera profunda
+de tipo neurosensorial y que no reciben
+ningún beneficio de los audífonos
+convencionales. La cóclea normalmente
+transduce la señal auditiva y la convierto
+en señales electroquímicas codificadas
+cuyos impulsos se transmiten por el
+nervio auditivo a la corteza cerebral.
+Los audífonos y los implantes cocleares
+difiereu fundamentalmente. Los
+primeros amplifican la señal y la
+transmiten al oído medio y externo.
+Los implantes transducen el sonido en
+señales eléctricas que hacen llegar a
+las células del nervio coclear. En la
+sordera de tipo neurosensorial el daño
+usualmente se debe a la alteración
+funcional de las células receptoras
+o ciliadas del órgano de Corti, por
+causas congénitas o adquiridas. En esos
+casos, sin embargo, quedan neuronas
+proximales cuya función residual podrá
+ser estimulada por el medio de los
+electrodos intracocleares implantados
+quirúrgicamente a través de la ventaua
+redonda.
+
+Determine la causa por la que sufren este mal los individuos con sordera neurosensorial:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) la disfunción de las células auditivas receptoras de señales. \\[3pt]
+B) la carencia de los electrodos intracocleares auditivos. \\[3pt]
+C) el deterioro de las neuronas proximales con función residual. \\[3pt]
+D) el uso indiscriminado de muchos audífonos convencionales. \\[3pt]
+E) la ausencia de la señal auditiva externa a través del oído medio. \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 37 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{37.} Elija el enunciado que, al insertarse en el espacio dejado, se articule con el sentido global del texto.
+
+I. La resonancia magnética es una de las pocas técnicas que permiten ver a través del hueso. II. \underline{\hspace{2.5cm}}. III. Resulta útil para detectar anormalidades en los tejidos blandos. IV. Se pueden hacer diagnósticos imposibles de realizar con otras técnicas. V. La resonancia magnética no supone riesgos para el paciente, porque no emplea radiación peligrosa.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Se puede estudiar la composición de los huesos y sus irregularidades. \\[3pt]
+B) La radiación que emplea la resonancia magnética daña los tejidos. \\[3pt]
+C) La resonancia magnética es una técnica complementaria a la tomografía. \\[3pt]
+D) Esto la convierte en una excelente herramienta para examinar el cerebro. \\[3pt]
+E) La resonancia magnética es una técnica de diagnóstico por imagen. \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 38 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{38.} Elija el enunciado que, al insertarse en el espacio dejado, cohesione adecuadamente el sentido global del texto.
+
+I. La sociedad ha cambiado mucho y la educación también. II. \underline{\hspace{3.5cm}}. III. No se puede enseñar como antes a un alumno que está acostumbrado a interactuar con las nuevas tecnologías. IV. Los alumnos ahora necesitan estímulos cada medio segundo o pierden la atención. V. Los alumnos no solo son diversos entre sí sino que son diferentes a los docentes.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Se enseña las nuevas tecnologías de la información. \\[3pt]
+B) La escuela, sin embargo, sigue anclada en el pasado. \\[3pt]
+C) Los docentes, en cambio, se mantienen actualizados. \\[3pt]
+D) La sociedad no acepta los nuevos enfoques educativos. \\[3pt]
+E) La educación, por tanto, atraviesa una crisis mundial. \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 39 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{39.} Elija la opción que, al insertarse en el espacio en blanco, complete mejor la información global del texto.
+
+I. \underline{\hspace{3.0cm}}. II. Cuando los huevos eclosionan, las tortugas recién nacidas se encaminan hacia el océano. III. Inician, entonces, una asombrosa travesía que, en total, puede cubrir una distancia de $12\,900\text{ km}$. IV. Años después, ya adultas, las hembras vuelven a la misma playa donde nacieron para poner sus propios huevos. V. Esto se debe a su sistema de navegación, que les permite determinar su posición detectando el ángulo y la intensidad del campo magnético de la Tierra.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Las tortugas migran desde su zona de alimentación hasta las costas donde anidan. \\[3pt]
+B) La tortuga marina es un reptil que nace con un diente especial llamado curúncula. \\[3pt]
+C) Las tortugas marinas pasan el $90\%$ de su vida en el océano y el $10\%$ en la arena. \\[3pt]
+D) Las tortugas marinas ponen sus huevos en una playa distinta de donde nacieron. \\[3pt]
+E) Tras poner sus huevos y enterrarlos, la tortuga marina hembra abandona el nido. \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 40 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{40.} Elija la alternativa que, al insertarse en los espacios dejados, dé sentido coherente y preciso al texto.
+
+El pan blanco refleja más radiación que el negro, precisamente, \underline{\hspace{1.2cm}} presenta un aspecto menos oscuro. \underline{\hspace{1.2cm}}, el pan negro, al ser calentado absorbe una mayor radiación, \underline{\hspace{1.2cm}} se tuesta más rápidamente.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) porque -- Por el contrario -- entonces \\[3pt]
+B) ya que -- Ergo -- en vista de que \\[3pt]
+C) inclusive -- No obstante -- puesto que \\[3pt]
+D) en realidad -- Así -- por lo tanto \\[3pt]
+E) por esta razón -- En efecto -- ya que \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 41 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{41.} Elija la alternativa que presenta la secuencia correcta que deben seguir los enunciado para que el sentido global del texto sea coherente.
+
+\begin{center}
+\textbf{ADICCIÓN A LAS DROGAS}
+\end{center}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item La adicción a las drogas lleva a los jóvenes a renunciar a su vida.
+    \item El abuso de las drogas daña el metabolismo y el sistema nervioso.
+    \item La adicción, además, los hace entrar en la delincuencia.
+    \item El consumo de drogas puede causar adicción fácilmente.
+    \item Las drogas pueden causar la muerte.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I-III-V-IV-II & D) V-II-IV-I-III \\
+B) II-IV-I-III-V & E) IV-I-III-II-V \\
+C) III-II-V-I-IV & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 42 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{42.} Elija la secuencia correcta que deben seguir los enunciados para que la estructura global del texto esté organizada adecuadamente.
+
+\begin{center}
+\textbf{VENTAJAS DE LA ALIMENTACIÓN MEDIANTE EL SENO MATERNO}
+\end{center}
+\begin{enumerate}[label=\Roman*., leftmargin=*, itemsep=4pt, topsep=6pt]
+    \item ¿Quiere prevenir un problema de infección en su bebé?
+    \item Una infección que se previene gracias a la alimentación mediante el seno materno es la gastroenteritis.
+    \item También, algunos estudios señalan que hay una menor incidencia de infección respiratoria en niños alimentados al seno.
+    \item La solución puede ser tan simple como darle el seno materno en lugar del biberón.
+    \item Por lo tanto, alimentar a bebés con botellas y tetillas contaminadas aumenta el riesgo de infección.
+\end{enumerate}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) II-I-IV-V-III & D) I-II-III-IV-V \\
+B) I-IV-II-III-V & E) V-IV-II-III-I \\
+C) II-IV-I-III-V & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 43 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{43.} Teniendo como referencia la relación del par base, elija la alternativa que mantiene dicha relación análoga similar.
+
+INFALIBLE : INEQUÍVOCO ::
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) inédito : vanguardista \\[3pt]
+B) intolerante : indulgente \\[3pt]
+C) incuestionable : indiscutible \\[3pt]
+D) inhabitado : concurrido \\[3pt]
+E) inexplorado : ignoto \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 44 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{44.} Elija la alternativa que se ajusta adecuadamente a la definición presentada.
+
+\underline{\hspace{2.5cm}}: Desdoblar, extender lo que está plegado.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Demostrar & D) Desplegar \\
+B) Desenvolver & E) Tender \\
+C) Abrir & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 45 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{45.} Elija la palabra que, al sustituir a la palabra subrayada, exprese de manera precisa el sentido de la oración.
+
+El artista \underline{hará} un cuadro de acuerdo a su inspiración.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) producirá & D) fabricará \\
+B) confeccionará & E) inventará \\
+C) pintará & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 46 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{46.} Elija la información no pertinente con el tema desarrollado en el párrafo.
+
+I. Las ideologías son un conjunto de ideas, hábitos e imágenes que se expresan en prácticas y costumbres sociales. II. Las ideologías son mecanismos de adaptación social que intentan establecer un orden en el mundo. III. Las ideologías ordenan el conjunto de significaciones y sentidos que los seres humanos han desarrollado. IV. Así, las ideologías vertebran y jerarquizan los elementos de las culturas. V. Las culturas populares tienen carácter subordinado y subalterno.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I & D) IV \\
+B) II & E) V \\
+C) III & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 47 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{47.} Elija la alternativa que presenta el orden correcto que deben seguir los enunciados para que la estructura global del texto resulte coherente y cohesivo.
+
+I. La patente la hace pública el Estado a los 18 meses. II. Después de los 20 años, pierdes parcialmente el derecho de propiedad. III. El primer paso para convertirse en inventor es tener una idea. IV. El derecho exclusivo dura 20 años donde nadie explota el invento. V. La acertada idea debe ser patentada y reconocida por el Estado.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) I-IV-II-III-V & D) III-V-I-IV-II \\
+B) II-V-III-I-IV & E) IV-I-II-III-V \\
+C) V-III-II-IV-I & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 48 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{48.} Elija el orden correcto que debe seguir los enunciados para que el texto sea coherente y cohesivo.
+
+I. El griego Euclides se dedicó a la descripción de la geometría plana y bidimensional.
+
+II. En el antiguo Egipto, la geometría surgió como una ciencia práctica relacionada a la agricultura.
+
+III. Finalmente, en el siglo XIX se desarrollo la geometría no euclideana, que se basa en el espacio curvo.
+
+IV. Fue en Grecia, sin embargo, donde se convirtió en una ciencia abstracta.
+
+V. Posteriormente, se desarrolló la geometría euclideana, que se basaba en el postulado de las paralelas.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) II-IV-I-III-V & D) III-II-V-I-IV \\
+B) II-IV-I-V-III & E) II-V-III-I-IV \\
+C) I-IV-II-III-V & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 49 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{49.} Elija el orden correcto que debe seguir los enunciados para que el texto sea coherente y cohesivo.
+
+I. Además, se ha convertido en una de las voces más importantes en cuanto al control internacional de estos tipos de armas.
+
+II. En este medio de información, se ha publicado ininterrumpidamente hasta nuestros días y ahora es el principal medio difusor de noticias sobre energía atómica y política nuclear.
+
+III. El reloj apareció por primera vez en 1947 como portada de \textit{Bulletin of the Atomic Scientists}, revista creada en 1946 por científicos.
+
+IV. Estos hombres de ciencia habían formado parte del proyecto Manhattan, plan estadounidense cuyo propósito fue la creación de una bomba atómica.
+
+V. La revista tenía la misión de alertar al mundo sobre el daño y las consecuencias de la energía nuclear.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) V-III-II-IV-I & D) II-I-IV-III-V \\
+B) III-IV-V-II-I & E) III-V-IV-I-II \\
+C) I-IV-V-II-III & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 50 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{50.} Elija la alternativa que, al sustituir el término subrayado, exprese el antónimo de la siguiente oración.
+
+La \underline{abnegación} de las madres hacia sus hijos es encomiable.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) indiferencia \\[3pt]
+B) avaricia \\[3pt]
+C) ambición \\[3pt]
+D) ingratitud \\[3pt]
+E) codicia \\
+\end{tabular}
+\vspace{0.45cm}
+\begin{center}\textbf{\large HUMANIDADES}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 51 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{51.} Las palabras derivadas se componen de lexema y morfemas derivativos.
+
+Indique aquella palabra que se convirtió en un adjetivo al utilizar un prefijo.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Predecir \\[3pt]
+B) Monocolor \\[3pt]
+C) Plomizo \\[3pt]
+D) Pluricelular \\[3pt]
+E) Rehacer \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 52 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{52.} En el Perú, las terrazas aluviales, por su composición, son principalmente de uso
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) agrícola. \\[3pt]
+B) ganadero. \\[3pt]
+C) industrial. \\[3pt]
+D) arquitectónico. \\[3pt]
+E) hidroenergético. \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 53 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{53.} Indique a qué tipo de bienes corresponde el agua de los ríos, la energía solar y el viento
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Económicos \\[3pt]
+B) Fungibles \\[3pt]
+C) Complementarios \\[3pt]
+D) Libres \\[3pt]
+E) Intermedios \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 54 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{54.} Marque la alternativa correcta sobre las teorías de la procedencia del hombre americano.
+
+\vspace{0.2cm}
+\begin{tabular}{p{2.6cm} p{3.3cm}}
+I. Oceánica\newline Paul Rivet & a. La migración se logró cruzando la Antártida hasta la Patagonia. \\[6pt]
+II. Asiática\newline A. Hrdlicka & b. La migración multiétnica se logró alcanzar al cruzar el O.Pacífico en piraguas. \\[6pt]
+III. Australiana\newline A.Mendes C. & c. Bandas paleomongoloides cruzando el Itsmo de Beringia durante la Glaciación. \\
+\end{tabular}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) Ia - IIc - IIIb & D) Ia - IIb - IIIc \\
+B) Ic - IIa - IIIb & E) Ib - IIa - IIIc \\
+C) Ib - IIc - IIIa & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 55 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{55.} Filósofo griego, quien fundó su propia escuela llamada de los peripatéticos.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Platón \\[3pt]
+B) Aristóteles \\[3pt]
+C) Pirrón \\[3pt]
+D) Sócrates \\[3pt]
+E) San Agustín \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 56 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{56.} Elija la alternativa que contenga a representates de la literatura griega del siglo XV a.c al V d.c.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Esquilo - Sófocles - Edipo \\[3pt]
+B) Homero - Esquilo - Virgilio \\[3pt]
+C) Sófocles - Edipo - Virgilio \\[3pt]
+D) Esquilo - Eurípides - Dante \\[3pt]
+E) Homero - Esquilo - Sófocles \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 57 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{57.} Que todos los postulantes a la universidad recuerden la tabla de multiplicación es una memoria de tipo
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{2.9cm} p{2.9cm}}
+A) sensorial. & D) de reconocimiento. \\
+B) repetitiva. & E) de largo plazo. \\
+C) asociativa. & \\
+\end{tabular}
+\vspace{0.45cm}
+
+% ==================== EJERCICIO 58 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{58.} Elija la alternativa que presenta significado connotativo.
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) Tu mirada mató al joven aquella noche. \\[3pt]
+B) Me desagrada que sea más alto que yo. \\[3pt]
+C) Muchos alumnos asistieron a la asesoría. \\[3pt]
+D) Ayer me entristeció leer la fatídica nota. \\[3pt]
+E) Ya no seré Papa, sino un gran peregrino. \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large INGLÉS}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 59 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{59.} Choose the best option to complete the sentence. \textit{I didn't watch the news \underline{\hspace{2.2cm}}, but I heard it \underline{\hspace{2.2cm}}.}
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) in television - in the radio \\[3pt]
+B) on television - on the radio \\[3pt]
+C) at television - at the radio \\[3pt]
+D) television - radio \\[3pt]
+E) by television - by the radio \\
+\end{tabular}
+\vspace{0.45cm}
+
+\begin{center}\textbf{\large ACTUALIDAD}\end{center}
+
+\vspace{0.25cm}
+
+% ==================== EJERCICIO 60 ====================
+\noindent\begin{minipage}{\linewidth}
+\textbf{60.} Marque la alternativa que corresponde a la respuesta correcta. El pleno del congreso autorizó al actual presidente de la república, Pedro Castillo Terrones, salir del territorio nacional del 7 al 12 de junio a fin de participar en la ciudad de Los Ángeles, California, Estados Unidos de América en:
+\end{minipage}
+
+\vspace{0.25cm}
+\begin{tabular}{p{6.2cm}}
+A) La Asamblea General de la OEA. \\[3pt]
+B) La 6ta Cumbre de Jefes de Estado y Gobierno de la CELAC. \\[3pt]
+C) La IX Cumbre de las Américas. \\[3pt]
+D) La 76 Asamblea General de las Naciones Unidas. \\[3pt]
+E) El VI Gabinete Binacional Latinoamericano. \\
+\end{tabular}
+\vspace{0.45cm}
+
+\end{document}
